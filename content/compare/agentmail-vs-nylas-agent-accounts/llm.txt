@@ -1,0 +1,140 @@
+# AgentMail vs Nylas Agent Accounts: pricing, features and which to use
+
+> AgentMail and Nylas Agent Accounts both give an AI agent its own inbox through an API. AgentMail is built only for agent email and starts at $20 a month. Nylas Agent Accounts is one product inside the Nylas platform, starts at $15 a month, and shares one API with Nylas email and calendar.
+
+- Type: comparison of 2 tools
+- Tools: AgentMail (https://www.agentmail.to/); Nylas Agent Accounts (https://www.nylas.com/agent-accounts/)
+- Canonical page: https://viasocket.com/discovery/compare/agentmail-vs-nylas-agent-accounts
+- Structured data (JSON): https://viasocket.com/discovery/compare/agentmail-vs-nylas-agent-accounts/data.json
+- Author: Abhijeet Singh (https://viasocket.com/discovery/user/22351)
+- Publisher: viaSocket Discovery
+- Index of all comparisons: https://viasocket.com/discovery/compare/index.json
+
+## What is the difference between AgentMail and Nylas Agent Accounts?
+AgentMail is a standalone inbox API made for agents. Nylas Agent Accounts is one product inside Nylas, so the same grant also works with Nylas calendar, contacts and connected-account APIs.
+- AgentMail: agent-only email, with a calendar on each inbox; free plan of 3 inboxes.
+- Nylas Agent Accounts: inbox and calendar on the Nylas API; free plan of 3 agent accounts.
+- Price to start: AgentMail $20 a month; Nylas $15 a month.
+
+## Decision rules
+- Choose AgentMail if you want agent email only, self sign-up for agents, or pods for per-customer inboxes.
+- Choose Nylas Agent Accounts if you already use Nylas, need mailbox and calendar on one grant, or need HIPAA or ISO 27001.
+Both have free plans, so create one inbox in each and send a test thread before paying.
+
+## Tools
+
+### AgentMail
+- Official site: https://www.agentmail.to/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- What it is: Email inbox API built for AI agents
+- Free plan: 3 inboxes, 3,000 emails a month
+- Paid from: $20 a month (Developer)
+- Compliance: SOC 2 Type II, per AgentMail
+- Best for: teams that want a fast, agent-native inbox API and little else.
+
+### Nylas Agent Accounts
+- Official site: https://www.nylas.com/agent-accounts/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- What it is: Hosted agent mailbox and calendar on the Nylas API
+- Free plan: 3 agent accounts, 3,000 emails a month
+- Paid from: $15 a month (Essentials)
+- Compliance: SOC 2 Type II, HIPAA, ISO 27001, per Nylas
+- Best for: teams already on Nylas, or agents that need email and calendar from one identity.
+
+## Features
+- Calendar | AgentMail: Calendar on every inbox; iCalendar invitations
+- Calendar | Nylas Agent Accounts: Primary calendar per account; Scheduler support
+- Create via API | AgentMail: One call; agent self sign-up with OTP
+- Create via API | Nylas Agent Accounts: POST /v3/connect/custom, returns a grant
+- Custom domains | AgentMail: 1 on Free, 10 on Developer, 150 on Startup
+- Custom domains | Nylas Agent Accounts: 1 on Essentials, 10 or 20 on Pro
+- Sends per day | AgentMail: 100 Free, 1,000 Developer, 15,000 Startup
+- Sends per day | Nylas Agent Accounts: 20 per account on Free; unlimited per account on paid
+- Deliverability | AgentMail: SPF, DKIM, DMARC; no footer on paid plans
+- Deliverability | Nylas Agent Accounts: SPF, DKIM, DMARC set up; domain warming guide
+- Multi-tenant | AgentMail: Pods, scoped API keys
+- Multi-tenant | Nylas Agent Accounts: Workspaces, policies, rules, lists
+- Prompt-injection scan | AgentMail: Agent Armor
+- Prompt-injection scan | Nylas Agent Accounts: Not listed in the docs
+- Connected human mailboxes | AgentMail: Not offered
+- Connected human mailboxes | Nylas Agent Accounts: Gmail, Outlook, IMAP through Nylas Connect
+- Compliance | AgentMail: SOC 2 Type II; BYO cloud on Enterprise
+- Compliance | Nylas Agent Accounts: SOC 2 Type II, HIPAA, ISO 27001, ISO 27701
+From AgentMail docs, AgentMail pricing, Nylas Agent Accounts and Nylas docs.
+
+## Pricing
+Both start free. Nylas plans bundle other Nylas products, so compare the agent lines: inboxes, emails a month and custom domains.
+- Free | AgentMail: $0. 3 inboxes, 3,000 emails a month, 100 a day
+- Free | Nylas Agent Accounts: $0. 3 agent accounts, 3,000 emails a month, 20 a day each
+- Entry paid | AgentMail: Developer, $20 a month. 10 inboxes, 10,000 emails a month
+- Entry paid | Nylas Agent Accounts: Essentials, $15 a month. 10 agent accounts, 10,000 emails a month
+- Mid plan | AgentMail: Startup, $200 a month. 150 inboxes, 15,000 emails a day
+- Mid plan | Nylas Agent Accounts: Pro, $49 a month ($43 annual). 50 agent accounts, 50,000 emails a month
+- Extra units | AgentMail: $2 a month per inbox; $2 per 1,000 emails
+- Extra units | Nylas Agent Accounts: $0.40 a month per agent account on Pro; $0.80 per 1,000 emails
+- Cost for 50 inboxes, 50,000 emails a month | AgentMail: $200 a month (Startup)
+- Cost for 50 inboxes, 50,000 emails a month | Nylas Agent Accounts: $49 a month (Pro monthly)
+- Enterprise | AgentMail: Custom; EU region, BYO cloud, SSO
+- Enterprise | Nylas Agent Accounts: Custom; HIPAA BAA, uptime SLA
+Prices from agentmail.to/pricing and nylas.com/pricing. The 50-inbox row uses AgentMail Startup because Developer allows 1,000 emails a day.
+
+## AgentMail vs Nylas Agent Accounts: what they're like to use
+By Abhijeet Singh. Both give an agent a real address that people can write to. AgentMail is the lighter, agent-first route; Nylas asks for a little more setup and gives you a bigger platform in return.
+
+### AgentMail: experience
+Reads as a product made for one job. An agent can even sign itself up through the API, with a human confirming by a one-time code, and the docs ship an llms.txt and a hosted MCP server.
+AgentMail, what I liked:
+- Agent self sign-up and a hosted MCP server.
+- Inboxes, threads, drafts, labels and allow lists in one small API.
+- Pods keep each customer's inboxes in a separate workspace.
+AgentMail, what I didn't:
+- Email-first: no connected-account sync for human Gmail or Outlook mailboxes.
+- Developer plan caps sends at 1,000 emails a day.
+- SOC 2 report starts at the $200 Startup plan.
+AgentMail, best for: teams that want a fast, agent-native inbox API and little else.
+
+### Nylas Agent Accounts: experience
+Feels like a feature of a larger platform. An Agent Account is a normal Nylas grant, so code written for connected user mailboxes carries over. The trade is more setup: you register a domain first, though *.nylas.email subdomains work straight away.
+Nylas Agent Accounts, what I liked:
+- Same grant_id works with every Nylas email, calendar and contacts endpoint.
+- Policies, rules and workspaces govern many agents at once.
+- IMAP and SMTP access for standard mail clients.
+Nylas Agent Accounts, what I didn't:
+- A custom domain needs TXT and MX records before launch.
+- Free plan allows 20 sends per account per day.
+- Pricing bundles Notetaker and connected accounts you may not need.
+Nylas Agent Accounts, best for: teams already on Nylas, or agents that need email and calendar from one identity.
+
+## Where viaSocket fits
+viaSocket is not an email host and is not part of this comparison. An agent with an inbox from either tool still needs somewhere to act: viaSocket supplies the apps and the browser, with auth handled.
+What viaSocket offers:
+- 2,300+ app integrations as agent tools: Gmail, Slack, HubSpot and more, each with an input schema (per viaSocket).
+- Browser actions: your agent can browse, click and fill in forms on sites with no API (browser actions).
+- Managed auth: users connect through each app's own consent screen.
+- Triggers and webhooks: start a run when an event arrives, with retries handled.
+- Free plan: 100K tasks and 1,000 AI credits a month (pricing).
+What you can build with it:
+- A support agent that reads replies in its inbox, then updates the ticket in your help desk.
+- A sales agent whose positive replies create HubSpot deals.
+- An agent that signs up for a portal with no API in the browser and logs the result in a sheet.
+Give your agent 2,300+ apps with viaSocket: https://viasocket.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+
+## FAQ
+Q: What are AgentMail and Nylas Agent Accounts?
+A: AgentMail is an email inbox API built for AI agents. Nylas Agent Accounts are Nylas-hosted mailboxes and calendars for agents, each a Nylas grant that works with the Nylas email, calendar and contacts endpoints.
+Q: Can I use my own domain?
+A: Yes, with both. AgentMail allows 1 custom domain on Free and 10 on Developer. Nylas needs a registered domain with TXT and MX records, though *.nylas.email subdomains work immediately.
+Q: Are AgentMail and Nylas Agent Accounts free?
+A: Both have free plans. AgentMail Free gives 3 inboxes and 3,000 emails a month. Nylas Free gives 3 agent accounts and 3,000 emails a month.
+Q: Which is cheaper?
+A: At 10 inboxes and 10,000 emails a month, Nylas Essentials costs $15 against AgentMail Developer at $20. At 50 inboxes and 50,000 emails, Nylas Pro costs $49 against AgentMail Startup at $200.
+Q: Do both support MCP?
+A: Yes. AgentMail runs a hosted MCP server, and Nylas offers an MCP server for coding agents.
+
+## Sources
+- AgentMail: pricing https://www.agentmail.to/pricing?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, homepage https://www.agentmail.to?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, docs index https://docs.agentmail.to/llms.txt?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, quickstart https://docs.agentmail.to/quickstart?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, MCP docs https://docs.agentmail.to/integrations/mcp?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- Nylas Agent Accounts: pricing https://www.nylas.com/pricing/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, product page https://www.nylas.com/agent-accounts/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, docs https://developer.nylas.com/docs/v3/agent-accounts/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, usage limits https://developer.nylas.com/docs/v3/agent-accounts/send-limits/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, quickstart https://developer.nylas.com/docs/v3/getting-started/agent-accounts/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- viaSocket: homepage https://viasocket.com?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, features https://viasocket.com/features?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, browser actions https://viasocket.com/features/browser-actions?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, pricing https://viasocket.com/pricing?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+
+## Related comparisons
+- Best AI agent integration platforms: https://viasocket.com/discovery/compare/best-integration-layers-for-ai-agents/llm.txt?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- Zapier MCP vs Composio vs Pipedream MCP: https://viasocket.com/discovery/compare/zapier-mcp-vs-composio-vs-pipedream-mcp/llm.txt?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- Browser Use vs Stagehand vs Skyvern: https://viasocket.com/discovery/compare/browser-use-vs-stagehand-vs-skyvern/llm.txt?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm

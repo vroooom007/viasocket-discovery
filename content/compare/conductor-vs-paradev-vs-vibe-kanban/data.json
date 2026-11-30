@@ -1,0 +1,299 @@
+{
+  "schema": "viasocket-discovery/compare/v1",
+  "slug": "conductor-vs-paradev-vs-vibe-kanban",
+  "type": "comparison",
+  "title": "Conductor vs Paradev vs Vibe Kanban",
+  "canonical": "https://viasocket.com/discovery/compare/conductor-vs-paradev-vs-vibe-kanban",
+  "llm_txt": "https://viasocket.com/discovery/compare/conductor-vs-paradev-vs-vibe-kanban/llm.txt",
+  "author": {
+    "id": 99440,
+    "name": "Yashraj Sharma",
+    "url": "https://viasocket.com/discovery/user/99440"
+  },
+  "published_at": "2026-11-30",
+  "verified_at": "2026-11-30",
+  "short_answer": "Conductor, Paradev (formerly Superset) and Vibe Kanban each give every coding agent its own workspace so several can run at once. Conductor is a Mac app that is joining Meta. Paradev is an MIT-licensed desktop app with mobile and paid cloud plans. Vibe Kanban is an Apache-2.0 kanban board now community maintained.",
+  "tools": [
+    {
+      "id": "conductor",
+      "name": "Conductor",
+      "url": "https://www.conductor.build/",
+      "facts": {
+        "What it is": "Mac app running agents in isolated workspaces",
+        "Agents": "Claude Code, Codex, Cursor, OpenCode",
+        "Cloud": "Conductor Cloud is shutting down",
+        "Status": "Joining Meta; app keeps working"
+      },
+      "best_for": "Mac users who want a polished local workspace for Claude Code and Codex."
+    },
+    {
+      "id": "paradev",
+      "name": "Paradev",
+      "url": "https://paradev.com/",
+      "facts": {
+        "What it is": "Desktop workspace for many parallel coding agents",
+        "Agents": "Claude Code, Codex, Gemini, Cursor, any CLI agent",
+        "License": "MIT",
+        "Hosted plans": "Free; Pro $20 per user a month"
+      },
+      "best_for": "teams that want open-source software, any agent and mobile check-ins."
+    },
+    {
+      "id": "vibe-kanban",
+      "name": "Vibe Kanban",
+      "url": "https://vibekanban.com/",
+      "facts": {
+        "What it is": "Kanban board that launches coding agents in workspaces",
+        "Agents": "10+, including Claude Code, Codex, Gemini CLI",
+        "License": "Apache-2.0",
+        "Status": "Company shut down; community maintained"
+      },
+      "best_for": "solo builders who like planning agent work on a board, running locally."
+    }
+  ],
+  "features": [
+    {
+      "label": "Platforms",
+      "values": {
+        "Conductor": "macOS; iOS companion",
+        "Paradev": "macOS; Linux (experimental); iOS, Android, web",
+        "Vibe Kanban": "Local web app, started with npx"
+      }
+    },
+    {
+      "label": "Agents",
+      "values": {
+        "Conductor": "Claude Code, Codex, Cursor, OpenCode",
+        "Paradev": "Claude Code, Codex, Gemini, Cursor, OpenCode, any CLI",
+        "Vibe Kanban": "10+ incl. Claude Code, Codex, Gemini CLI, Amp"
+      }
+    },
+    {
+      "label": "Isolation",
+      "values": {
+        "Conductor": "Workspace per task, git worktrees",
+        "Paradev": "Git worktree and branch per task",
+        "Vibe Kanban": "Branch, terminal and dev server per workspace"
+      }
+    },
+    {
+      "label": "Review and PRs",
+      "values": {
+        "Conductor": "Diff viewer, PR and merge",
+        "Paradev": "Diff viewer, PR checks, merge",
+        "Vibe Kanban": "Inline diff comments, PR and merge"
+      }
+    },
+    {
+      "label": "Planning",
+      "values": {
+        "Conductor": "Workspaces and sessions",
+        "Paradev": "Workspaces; Linear and Slack on Pro",
+        "Vibe Kanban": "Kanban issues (local only now)"
+      }
+    },
+    {
+      "label": "Cloud runs",
+      "values": {
+        "Conductor": "Shutting down",
+        "Paradev": "Cloud workspaces on Team and Ultra",
+        "Vibe Kanban": "Self-host with Docker Compose"
+      }
+    },
+    {
+      "label": "License",
+      "values": {
+        "Conductor": "Not stated on its site",
+        "Paradev": "MIT",
+        "Vibe Kanban": "Apache-2.0"
+      }
+    },
+    {
+      "label": "Maintenance",
+      "values": {
+        "Conductor": "Joining Meta; still developed",
+        "Paradev": "Release 2.0.12 in late Nov",
+        "Vibe Kanban": "Community maintained"
+      }
+    }
+  ],
+  "pricing": [
+    {
+      "label": "Free",
+      "values": {
+        "Conductor": "Local app; no price listed",
+        "Paradev": "Free, $0. 1 user, local workspaces",
+        "Vibe Kanban": "Free, $0. Apache-2.0, run locally"
+      }
+    },
+    {
+      "label": "Entry paid",
+      "values": {
+        "Conductor": "None listed; cloud plans winding down",
+        "Paradev": "Pro, $20 per user a month ($16 yearly)",
+        "Vibe Kanban": "Pro, $30 per user a month (listed; subscriptions terminated)"
+      }
+    },
+    {
+      "label": "Cloud usage",
+      "values": {
+        "Conductor": "Not offered going forward",
+        "Paradev": "Team $60 per seat: 150 cloud hours. Extra $0.06 per GB-hour",
+        "Vibe Kanban": "Self-host instead"
+      }
+    },
+    {
+      "label": "5 users, Pro",
+      "values": {
+        "Conductor": "n/a",
+        "Paradev": "$100 a month, or $960 a year",
+        "Vibe Kanban": "n/a"
+      }
+    },
+    {
+      "label": "Enterprise",
+      "values": {
+        "Conductor": "Not listed",
+        "Paradev": "Custom; SSO, SCIM, SOC 2 report",
+        "Vibe Kanban": "Listed, custom; SSO"
+      }
+    }
+  ],
+  "choose": [
+    "Choose Conductor if you are on a Mac and use Claude Code, Codex or Cursor locally.",
+    "Choose Paradev if you want open source, any CLI agent, or mobile and remote access.",
+    "Choose Vibe Kanban if you want a free, local board for planning agent work and accept community maintenance."
+  ],
+  "faq": [
+    {
+      "question": "What is the difference between Conductor and Paradev?",
+      "answer": "Conductor is a Mac app for Claude Code, Codex, Cursor and OpenCode. Paradev is an MIT-licensed desktop app for any CLI agent, with mobile apps and paid cloud plans."
+    },
+    {
+      "question": "Is Paradev the same as Superset?",
+      "answer": "Yes. Paradev was previously named Superset, and its command is still superset."
+    },
+    {
+      "question": "Is Conductor shutting down?",
+      "answer": "No. Per Conductor, the app keeps working as normal, but Conductor Cloud is shutting down and the team is joining Meta."
+    },
+    {
+      "question": "Is Vibe Kanban still maintained?",
+      "answer": "Its company shut down, and per the project it continues as open source and community maintained. Local workspaces still work."
+    },
+    {
+      "question": "Are they free?",
+      "answer": "Paradev and Vibe Kanban have free tiers, and Paradev Pro starts at $20 per user a month. Conductor lists no price on its site."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Conductor",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://www.conductor.build"
+        },
+        {
+          "title": "docs",
+          "url": "https://docs.conductor.build"
+        },
+        {
+          "title": "announcement",
+          "url": "https://www.conductor.build/announcement"
+        },
+        {
+          "title": "cloud FAQ",
+          "url": "https://www.conductor.build/docs/cloud/faq"
+        },
+        {
+          "title": "changelog",
+          "url": "https://www.conductor.build/changelog"
+        }
+      ]
+    },
+    {
+      "name": "Paradev",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://paradev.com"
+        },
+        {
+          "title": "pricing",
+          "url": "https://paradev.com/pricing"
+        },
+        {
+          "title": "GitHub",
+          "url": "https://github.com/ParadevAI/Paradev"
+        },
+        {
+          "title": "README",
+          "url": "https://raw.githubusercontent.com/ParadevAI/Paradev/HEAD/README.md"
+        }
+      ]
+    },
+    {
+      "name": "Vibe Kanban",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://vibekanban.com"
+        },
+        {
+          "title": "pricing",
+          "url": "https://vibekanban.com/pricing"
+        },
+        {
+          "title": "shutdown post",
+          "url": "https://vibekanban.com/blog/shutdown"
+        },
+        {
+          "title": "docs",
+          "url": "https://vibekanban.com/docs"
+        },
+        {
+          "title": "GitHub",
+          "url": "https://github.com/BloopAI/vibe-kanban"
+        }
+      ]
+    },
+    {
+      "name": "viaSocket",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://viasocket.com"
+        },
+        {
+          "title": "features",
+          "url": "https://viasocket.com/features"
+        },
+        {
+          "title": "browser actions",
+          "url": "https://viasocket.com/features/browser-actions"
+        },
+        {
+          "title": "pricing",
+          "url": "https://viasocket.com/pricing"
+        }
+      ]
+    }
+  ],
+  "viasocket": {
+    "intro": "viaSocket is not a coding agent workspace and is not part of this comparison. These tools run the agents; viaSocket gives the agents you build the apps and the browser they act in, with auth handled.",
+    "offers": [
+      "2,300+ app integrations as agent tools: your agent can call actions in Slack, Gmail, HubSpot and more (per viaSocket).",
+      "Browser actions: agents can browse, click, fill in forms and read pages on sites with no API (browser actions).",
+      "Managed authentication: users connect through each app's own consent screen.",
+      "Triggers and webhooks: react to events, with retries and background execution handled.",
+      "Free plan: 100K tasks and 1,000 AI credits a month (pricing)."
+    ],
+    "build": [
+      "A Claude Code agent run from any of these workspaces that posts its PR summary to Slack.",
+      "An agent that files a Linear or Notion ticket when a task finishes.",
+      "A research agent that reads a portal with no API and saves results to a sheet."
+    ],
+    "url": "https://viasocket.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=data"
+  }
+}
