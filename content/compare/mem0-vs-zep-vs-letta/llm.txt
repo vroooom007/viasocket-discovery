@@ -10,7 +10,7 @@ Mem0, Zep and Letta all give an AI agent memory, in different ways. Mem0 is a me
 ## At a glance
 - Mem0 (https://mem0.ai/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm): What it is: Memory layer for existing agents and apps; Free plan: 50,000 adds, 10,000 retrievals a month; Paid from: Custom, through sales; Self-host: Yes, Apache-2.0
 - Zep (https://www.getzep.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm): What it is: Managed context layer on a temporal graph; Free plan: 10,000 credits a month, 2 projects; Paid from: $125 a month (Flex); Self-host: Graphiti only, Apache-2.0
-- Letta (https://www.letta.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm): What it is: Runtime for stateful agents that manage memory; Free plan: 3 stateful agents, bring your own keys; Paid from: $20 a month (Pro or API plan); Self-host: Yes, Apache-2.0
+- Letta (https://www.letta.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm): What it is: Runtime for stateful agents that manage memory; Free plan: 3 stateful agents, bring your own keys; Paid from: $20 a month (Pro plan); Self-host: Yes, Apache-2.0
 
 ## Features
 - Approach: Mem0: Memory layer added to your agent | Zep: Temporal knowledge graph of facts | Letta: Agent runtime with self-edited memory
@@ -20,7 +20,7 @@ Mem0, Zep and Letta all give an AI agent memory, in different ways. Mem0 is a me
 - Time-aware facts: Mem0: Not a headline feature | Zep: Yes, timestamps and supersession | Letta: No temporal graph
 - Fits an existing agent: Mem0: Yes, drop-in API | Zep: Yes, via API | Letta: Agent runs inside Letta
 - Enterprise extras: Mem0: SSO, audit logs, on-prem | Zep: SOC 2 Type II, HIPAA BAA, BYOC | Letta: RBAC, SAML/OIDC SSO
-- GitHub stars: Mem0: 68.3k | Zep: 32.4k (Graphiti) | Letta: 25.3k
+- GitHub stars: Mem0: 69.6k | Zep: 33.2k (Graphiti) | Letta: 25.6k
 From Mem0 on GitHub, Graphiti on GitHub, Letta on GitHub, Mem0 pricing, Zep pricing and Letta pricing.
 
 ## Pricing
@@ -40,7 +40,7 @@ The lightest of the three to adopt. You keep your own agent and call a small API
 What I liked:
 - A small API: a few calls cover most use cases.
 - Apache-2.0 SDK plus a Docker server you can self-host.
-- Largest community of the three, at 68.3k GitHub stars.
+- Largest community of the three, at 69.6k GitHub stars.
 What I didn't:
 - Memories are vector embeddings, so they are hard to read or audit by eye.
 - No built-in forgetting or decay for stale facts.

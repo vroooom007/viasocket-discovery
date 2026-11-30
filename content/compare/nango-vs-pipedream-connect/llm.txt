@@ -18,7 +18,7 @@ Nango is an integration platform built around TypeScript functions you own, with
 - MCP: Nango MCP server; an agent session returns an MCP URL and a session token. Pipedream MCP server for agents.
 - Data sync: Nango scheduled, resumable syncs with checkpoints. Not listed for Pipedream Connect.
 - Developer interface: Nango TypeScript functions, setup calls shown with curl, agent example with the Vercel AI SDK. Pipedream @pipedream/sdk with TypeScript and JavaScript examples, plus a REST API.
-- Open source: Nango is under the Elastic License, which is source-available (13.0k GitHub stars). Pipedream's components registry is described as source-available.
+- Open source: Nango is under the Elastic License, which is source-available (13.3k GitHub stars). Pipedream's components registry is described as source-available.
 - Self-hosting: Nango free self-hosting is limited to API auth and proxy; full self-hosting and bring-your-own-cloud on Enterprise. Not listed for Pipedream Connect.
 - Security: Nango SOC 2 Type II and HIPAA with a BAA (per Nango); SAML SSO, SCIM, RBAC and audit trail. Pipedream SOC 2 Type 2 and GDPR on all plans; SSO, SCIM and HIPAA on Business.
 - Support: Nango in-app chat; private Slack on the Growth add-on and Enterprise. Pipedream community on Free, email on Startup, dedicated Slack on Business.
