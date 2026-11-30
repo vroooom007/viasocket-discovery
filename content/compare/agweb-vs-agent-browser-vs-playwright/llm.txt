@@ -15,7 +15,7 @@ All three are free and open source and let a coding agent read a page as a tree 
 ## Features
 - Interface: agweb: CLI plus macOS app | agent-browser: CLI, plus MCP over stdio | Playwright CLI and MCP: CLI with skills, or MCP server
 - Engine: agweb: WebKit | agent-browser: Chrome for Testing, others optional | Playwright CLI and MCP: Playwright browsers
-- Platform: agweb: macOS 15.4 or later | agent-browser: npm or Homebrew; Linux supported | Playwright CLI and MCP: Node.js 18 or 20 and up
+- Platform: agweb: macOS 15.4 or later | agent-browser: npm or Homebrew; Linux supported | Playwright CLI and MCP: Node.js 20 or newer
 - Page format: agweb: Snapshot tree with refs | agent-browser: Compact snapshot with refs | Playwright CLI and MCP: Accessibility snapshots
 - Many agents at once: agweb: Workspaces, one dashboard | agent-browser: One session per daemon | Playwright CLI and MCP: Named sessions
 - Saved logins: agweb: Named profiles, shared live | agent-browser: Session persistence option | Playwright CLI and MCP: Persistent profile flag

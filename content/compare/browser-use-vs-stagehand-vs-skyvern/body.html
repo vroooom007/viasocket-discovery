@@ -1,4 +1,4 @@
-<p class="answer"><strong>Short answer:</strong> Browser Use, Stagehand and Skyvern let AI agents drive a real browser. Browser Use is an MIT Python agent with a cloud at $0.02 a browser hour. Stagehand is Browserbase's MIT SDK that adds AI steps to Playwright-style code. Skyvern is an AGPL agent that reads the screen, and its cloud bills $0.03 an action.</p>
+<p class="answer"><strong>Short answer:</strong> Browser Use, Stagehand and Skyvern let AI agents drive a real browser. Browser Use is an MIT Python agent with a cloud at $0.06 a browser hour. Stagehand is Browserbase's MIT SDK that adds AI steps to Playwright-style code. Skyvern is an AGPL agent that reads the screen, and its cloud bills $0.03 an action.</p>
 
 <h2 id="glance">At a glance</h2>
 <div class="glance">
@@ -44,12 +44,12 @@
 <tbody>
 <tr><td>Free</td><td><b>$1</b> credit once, no card</td><td>Library free; <b>1</b> browser hour on Browserbase Free</td><td><b>14-day</b> trial, 30,000 credits</td></tr>
 <tr><td>Entry paid</td><td>Pay as you go, <b>$5</b> minimum top-up</td><td><b>Developer, $20</b> a month, 100 browser hours</td><td><b>Hobby, $29</b> a month, 30,000 credits</td></tr>
-<tr><td>Browser hour</td><td><b>$0.02</b>, plus proxy at $5/GB</td><td><b>$0.20</b> effective on Developer; $0.12 overage</td><td><b>$0.20</b> (200 credits)</td></tr>
+<tr><td>Browser hour</td><td><b>$0.06</b>, plus proxy at $5/GB</td><td><b>$0.20</b> effective on Developer; $0.12 overage</td><td><b>$0.20</b> (200 credits)</td></tr>
 <tr><td>Agent steps</td><td>Model cost <b>plus 20%</b></td><td>Your model tokens at market price</td><td><b>$0.03</b> an action, $0.015 cached</td></tr>
-<tr><td>100 browser hours</td><td><b>$2</b>, plus proxy and model</td><td><b>$20</b> on Developer, plus tokens</td><td><b>$20</b> in credits, inside Hobby ($29)</td></tr>
+<tr><td>100 browser hours</td><td><b>$6</b>, plus proxy and model</td><td><b>$20</b> on Developer, plus tokens</td><td><b>$20</b> in credits, inside Hobby ($29)</td></tr>
 <tr><td>Enterprise</td><td>Custom, on-prem available</td><td>Scale: custom, HIPAA BAA, SSO</td><td>Custom: SOC 2 report, HIPAA</td></tr>
 </tbody></table></div>
-<p class="src">Prices from <a href="https://browser-use.com/pricing?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=pricing" rel="nofollow noopener">browser-use.com/pricing</a>, <a href="https://www.browserbase.com/pricing?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=pricing" rel="nofollow noopener">browserbase.com/pricing</a>, <a href="https://www.skyvern.com/pricing?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=pricing" rel="nofollow noopener">skyvern.com/pricing</a> and <a href="https://www.skyvern.com/docs/cloud/account-settings/billing-usage.md?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=pricing" rel="nofollow noopener">Skyvern billing docs</a>. 100 hours: Browser Use 100 x $0.02; Browserbase Developer includes 100 hours; Skyvern 100 x 200 credits x $0.001.</p>
+<p class="src">Prices from <a href="https://browser-use.com/pricing?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=pricing" rel="nofollow noopener">browser-use.com/pricing</a>, <a href="https://www.browserbase.com/pricing?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=pricing" rel="nofollow noopener">browserbase.com/pricing</a>, <a href="https://www.skyvern.com/pricing?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=pricing" rel="nofollow noopener">skyvern.com/pricing</a> and <a href="https://www.skyvern.com/docs/cloud/account-settings/billing-usage.md?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=pricing" rel="nofollow noopener">Skyvern billing docs</a>. 100 hours: Browser Use 100 x $0.06; Browserbase Developer includes 100 hours; Skyvern 100 x 200 credits x $0.001.</p>
 
 <h2 id="experience">Browser Use vs Stagehand vs Skyvern: what they're like to use</h2>
 <p>All three put a language model in charge of a real browser. The difference is how each sees the page and how much control you keep: Browser Use and Stagehand work from the page structure, with Browser Use choosing each step and Stagehand following your script, while Skyvern reads screenshots to run whole workflows.</p>
@@ -60,7 +60,7 @@
 <ul>
 <li>MIT license and the largest community, at 120k GitHub stars.</li>
 <li>Works with OpenAI, Anthropic, Google or local models through Ollama.</li>
-<li>Lowest listed browser-hour rate, $0.02, before proxy and agent fees.</li>
+<li>Lowest listed browser-hour rate, $0.06, before proxy and agent fees.</li>
 </ul>
 <p><strong>What I didn't</strong></p>
 <ul>
@@ -130,7 +130,7 @@
 <h2 id="faq">FAQ</h2>
 <details><summary>What is the difference between Browser Use and Stagehand?</summary><p>Browser Use is an agent: you give it a goal and it decides each step. Stagehand is an SDK: you write the steps and use act, extract and observe where selectors would be fragile.</p></details>
 <details><summary>Is Skyvern open source?</summary><p>Yes, under AGPL-3.0, and it self-hosts with pip or Docker Compose. Skyvern notes that its managed cloud's anti-bot measures are not in the open-source repo.</p></details>
-<details><summary>How much does an AI browser agent cost to run?</summary><p>Browser time is cheap: $0.02 an hour on Browser Use Cloud, $0.20 effective on Browserbase Developer and $0.20 on Skyvern. Model tokens, or Skyvern's $0.03 per action, usually drive the bill.</p></details>
+<details><summary>How much does an AI browser agent cost to run?</summary><p>Browser time is cheap: $0.06 an hour on Browser Use Cloud, $0.20 effective on Browserbase Developer and $0.20 on Skyvern. Model tokens, or Skyvern's $0.03 per action, usually drive the bill.</p></details>
 <details><summary>Do they work with Claude Code or Cursor through MCP?</summary><p>Stagehand does through Browserbase's hosted MCP server, and Skyvern supports MCP clients such as Claude Code and Cursor. Browser Use lists an MCP server on its site.</p></details>
 <details><summary>Can I run them without a cloud account?</summary><p>Yes. All three run locally with your own browser and model key. The clouds add hosted browsers, proxies and CAPTCHA handling.</p></details>
 

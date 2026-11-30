@@ -18,7 +18,7 @@ Hume gives no migration guide, only a link to its Real World VoiceEQ comparison 
 - Voice cloning: ElevenLabs: Instant from Starter, Professional from Creator | Cartesia: Instant from Pro, from a 10-second clip | Deepgram: Not offered
 - Emotion control: ElevenLabs: Audio tags such as [whispers] | Cartesia: Emotion, speed, volume (emotion beta, English) | Deepgram: Inferred by Flux TTS; no controls
 - Latency claim: ElevenLabs: About 75 to 100ms (per ElevenLabs) | Cartesia: About 90ms (per Cartesia) | Deepgram: From 80ms, Flux TTS (per Deepgram)
-- Speech-to-text: ElevenLabs: Scribe v2, $0.22 an hour | Cartesia: Ink, included on Free | Deepgram: Core product, Nova-3
+- Speech-to-text: ElevenLabs: Scribe v2, $0.20 an hour | Cartesia: Ink, included on Free | Deepgram: Core product, Nova-3
 - Voice agents: ElevenLabs: ElevenAgents: phone, chat, WhatsApp; 31 languages | Cartesia: Managed Agents for phone calls | Deepgram: Voice Agent API over WebSocket
 - Compliance: ElevenLabs: SOC 2, GDPR; BAA on Enterprise | Cartesia: SOC 2 Type II; BAA on Enterprise | Deepgram: SOC 2, HIPAA BAA, GDPR EU endpoint
 From ElevenLabs TTS docs, ElevenLabs voices docs, ElevenLabs data residency, Cartesia docs, Cartesia emotion controls, Cartesia pricing, Deepgram TTS models and Deepgram pricing.
