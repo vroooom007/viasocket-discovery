@@ -1,0 +1,31 @@
+{
+  "title": "Pomerado vs ApiTap vs unsurf vs site2cli",
+  "description": "Pomerado builds MCP servers from a task and has a $0 to $50 Cloud; ApiTap, unsurf and site2cli are free. Features, licenses and limits compared.",
+  "canonical": "https://viasocket.com/discovery/compare/pomerado-vs-apitap-vs-unsurf-vs-site2cli",
+  "authorId": 95758,
+  "authorName": "Dhwanil Bhavsar",
+  "publishedAt": "2026-12-01",
+  "category": "Compare",
+  "h1": "Pomerado vs ApiTap vs unsurf vs site2cli: turning websites into APIs for agents",
+  "readMinutes": 6,
+  "type": "comparison",
+  "dateModified": "2026-12-01",
+  "tools": [
+    {
+      "name": "Pomerado",
+      "url": "https://pomerado.ai/"
+    },
+    {
+      "name": "ApiTap",
+      "url": "https://www.apitap.io/"
+    },
+    {
+      "name": "unsurf",
+      "url": "https://unsurf.coey.dev/"
+    },
+    {
+      "name": "site2cli",
+      "url": "https://github.com/lonexreb/site2cli"
+    }
+  ]
+}

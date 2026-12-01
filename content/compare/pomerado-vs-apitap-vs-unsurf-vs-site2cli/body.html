@@ -1,0 +1,177 @@
+<p class="answer"><strong>Short answer:</strong> Pomerado, ApiTap, unsurf and site2cli all turn a website into something an agent can call. Pomerado (MIT, 1.8k GitHub stars) has an AI agent build a login-aware MCP server from a plain-language task, with a Cloud plan at $0 or $50 a month. ApiTap, unsurf and site2cli are free open-source tools that capture a site's own API traffic.</p>
+
+<h2 id="alternatives">What is the difference between Pomerado, ApiTap, unsurf and site2cli?</h2>
+<p>Pomerado, ApiTap, unsurf and site2cli all turn a website into an API for AI agents. Pomerado has an AI agent explore the site and build an MCP server; the other three record a site's own API traffic and replay it.</p>
+<ul>
+<li><b>Pomerado:</b> MIT core, Cloud from $0 to $50 a month.</li>
+<li><b>ApiTap:</b> Apache 2.0, free, 12 MCP tools.</li>
+<li><b>unsurf:</b> MIT, Cloudflare-based, free to self-host.</li>
+<li><b>site2cli:</b> MIT, Python, free, writes OpenAPI and clients.</li>
+</ul>
+
+<h2 id="glance">At a glance</h2>
+<div class="glance">
+<div class="gc"><div class="hd"><img src="/discovery/compare-logos/pomerado.svg" alt="Pomerado logo" width="36" height="36"><b>Pomerado</b></div>
+<div><div class="lab">What it is</div>Agent-built MCP servers for sites without APIs</div>
+<div><div class="lab">Free plan</div>Cloud: 100 tool calls a day</div>
+<div><div class="lab">Paid from</div>$50 a month (Premium)</div>
+<div><div class="lab">License</div>MIT; GitHub stars 1.8k</div>
+<a class="btn" href="https://pomerado.ai/?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=glance" rel="noopener">Visit Pomerado</a></div>
+<div class="gc"><div class="hd"><img src="/discovery/compare-logos/apitap.png" alt="ApiTap logo" width="36" height="36"><b>ApiTap</b></div>
+<div><div class="lab">What it is</div>CLI and MCP server that replays a site's captured API</div>
+<div><div class="lab">Free plan</div>Free; no hosted plan listed</div>
+<div><div class="lab">Paid from</div>None listed</div>
+<div><div class="lab">License</div>Apache 2.0; GitHub stars 131</div>
+<a class="btn" href="https://www.apitap.io/?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=glance" rel="noopener">Visit ApiTap</a></div>
+<div class="gc"><div class="hd"><img src="/discovery/compare-logos/unsurf.svg" alt="unsurf logo" width="36" height="36"><b>unsurf</b></div>
+<div><div class="lab">What it is</div>Typed specs from scouted sites, run on Cloudflare</div>
+<div><div class="lab">Free plan</div>Free to self-host; hosted pricing not listed</div>
+<div><div class="lab">Paid from</div>None listed</div>
+<div><div class="lab">License</div>MIT; GitHub stars 21</div>
+<a class="btn" href="https://unsurf.coey.dev/?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=glance" rel="noopener">Visit unsurf</a></div>
+<div class="gc"><div class="hd"><img src="/discovery/compare-logos/site2cli.png" alt="site2cli logo" width="36" height="36"><b>site2cli</b></div>
+<div><div class="lab">What it is</div>Python tool that discovers a site's API and writes clients</div>
+<div><div class="lab">Free plan</div>Fully free; runs locally</div>
+<div><div class="lab">Paid from</div>None listed</div>
+<div><div class="lab">License</div>MIT; GitHub stars 66</div>
+<a class="btn" href="https://github.com/lonexreb/site2cli?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=glance" rel="noopener">Visit site2cli</a></div>
+</div>
+
+<h2 id="features">Pomerado vs ApiTap vs unsurf vs site2cli features</h2>
+<div class="scroll"><table>
+<thead><tr><th>Feature</th><th><span><img src="/discovery/compare-logos/pomerado.svg" alt="Pomerado logo" width="36" height="36"> Pomerado</span></th><th><span><img src="/discovery/compare-logos/apitap.png" alt="ApiTap logo" width="36" height="36"> ApiTap</span></th><th><span><img src="/discovery/compare-logos/unsurf.svg" alt="unsurf logo" width="36" height="36"> unsurf</span></th><th><span><img src="/discovery/compare-logos/site2cli.png" alt="site2cli logo" width="36" height="36"> site2cli</span></th></tr></thead>
+<tbody>
+<tr><td>Output</td><td>One MCP server per integration</td><td>Signed skill files; 12-tool MCP server</td><td>Typed spec, OpenAPI, MCP tools</td><td>OpenAPI 3.1, Python and JS clients, CLI, MCP</td></tr>
+<tr><td>How it learns a site</td><td>AI agent explores from a task description</td><td>You browse; traffic is recorded, or import OpenAPI</td><td>scout captures network and DOM</td><td>Browser capture, optional Claude analysis</td></tr>
+<tr><td>Login and 2FA</td><td>Handled in mint; Cloud saves logins</td><td>Encrypted store; human sign-in command</td><td>Runs in your signed-in tab</td><td>Chrome profile import, cookies, sessions</td></tr>
+<tr><td>Bot protection</td><td>Managed browser fleet in Cloud</td><td>Red tier needs a full browser</td><td>Not stated in README</td><td>Detection listed; reliability tracked in issue</td></tr>
+<tr><td>License</td><td>MIT (0.1.2 and earlier AGPL)</td><td>Apache 2.0 (earlier BSL)</td><td>MIT</td><td>MIT</td></tr>
+</tbody></table></div>
+<p class="src">From each tool's GitHub README and <a href="https://pomerado.ai?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=features" rel="nofollow noopener">pomerado.ai</a>.</p>
+
+<h2 id="pricing">Pomerado vs ApiTap vs unsurf vs site2cli pricing</h2>
+<p>Only Pomerado sells a hosted plan. The other three are free to run; your cost is infrastructure and any model key.</p>
+<div class="scroll"><table>
+<thead><tr><th>Plan</th><th><span><img src="/discovery/compare-logos/pomerado.svg" alt="Pomerado logo" width="36" height="36"> Pomerado</span></th><th><span><img src="/discovery/compare-logos/apitap.png" alt="ApiTap logo" width="36" height="36"> ApiTap</span></th><th><span><img src="/discovery/compare-logos/unsurf.svg" alt="unsurf logo" width="36" height="36"> unsurf</span></th><th><span><img src="/discovery/compare-logos/site2cli.png" alt="site2cli logo" width="36" height="36"> site2cli</span></th></tr></thead>
+<tbody>
+<tr><td>Free</td><td><b>$0.</b> Cloud: 100 tool calls a day, 10 new integrations a month</td><td><b>$0.</b> Open source</td><td><b>$0.</b> Self-host; hosted price not listed</td><td><b>$0.</b> Runs locally</td></tr>
+<tr><td>Entry paid</td><td><b>Premium, $50 a month.</b> 1,000 calls a day, 100 integrations a month</td><td>None listed</td><td>None listed</td><td>None listed</td></tr>
+<tr><td>Cost at 30,000 calls a month</td><td><b>$50</b> on Premium, about $0.0017 a call</td><td><b>$0</b> licence</td><td><b>$0</b> licence</td><td><b>$0</b> licence</td></tr>
+<tr><td>Enterprise</td><td><b>Business:</b> custom; unlimited accounts per site, audit logs, SLAs</td><td>None listed</td><td>None listed</td><td>None listed</td></tr>
+</tbody></table></div>
+<p class="src">Prices from <a href="https://pomerado.ai?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=pricing" rel="nofollow noopener">pomerado.ai</a>. The 30,000-call row is 1,000 calls a day over 30 days.</p>
+
+<h2 id="experience">Pomerado vs ApiTap vs unsurf vs site2cli: what they're like to use</h2>
+<p>The split is who does discovery: Pomerado lets an AI agent work the site out; the others capture what the site already exposes.</p>
+
+<h3 style="display:flex;align-items:center;gap:12px"><img src="/discovery/compare-logos/pomerado.svg" alt="Pomerado logo" width="36" height="36">Pomerado</h3>
+<p>The most productised. Describe a task, your agent calls <code>mint</code>, and Pomerado drives Chromium once and saves an MCP server. You pick read or write authority first.</p>
+<p><strong>What I liked</strong></p>
+<ul>
+<li>A task description is enough; no recording needed.</li>
+<li>Sign-in and two-factor prompts handled.</li>
+<li>Integrations are plain source you own.</li>
+</ul>
+<p><strong>What I didn't</strong></p>
+<ul>
+<li>Minting needs an OpenAI key and Node 24.21+.</li>
+<li>Hosting and saved logins sit in paid Cloud.</li>
+<li>82 open issues; canary release tag.</li>
+</ul>
+<p><strong>Best for:</strong> teams automating login-protected portals without writing scripts.</p>
+
+<h3 style="display:flex;align-items:center;gap:12px"><img src="/discovery/compare-logos/apitap.png" alt="ApiTap logo" width="36" height="36">ApiTap</h3>
+<p>A careful developer tool. Browse a site once, ApiTap saves the traffic as a signed skill file, and agents replay endpoints with <code>fetch()</code>.</p>
+<p><strong>What I liked</strong></p>
+<ul>
+<li>Credentials stay out of skill files.</li>
+<li>Route drift is flagged before calls fail.</li>
+<li>Each endpoint has a replayability tier.</li>
+</ul>
+<p><strong>What I didn't</strong></p>
+<ul>
+<li>Signed or anti-bot sites need a full browser.</li>
+<li>A person must browse the site first.</li>
+<li>Small community; no hosted plan.</li>
+</ul>
+<p><strong>Best for:</strong> developers who want a free, auditable local capture tool.</p>
+
+<h3 style="display:flex;align-items:center;gap:12px"><img src="/discovery/compare-logos/unsurf.svg" alt="unsurf logo" width="36" height="36">unsurf</h3>
+<p>A small Cloudflare Workers project. <code>scout</code> captures a site, <code>worker</code> replays it and <code>heal</code> re-scouts after changes.</p>
+<p><strong>What I liked</strong></p>
+<ul>
+<li>Hosted MCP endpoint, extension and daemon.</li>
+<li>Risk labels come from actions, not the model.</li>
+<li>Runs as you in your signed-in tab.</li>
+</ul>
+<p><strong>What I didn't</strong></p>
+<ul>
+<li>Smallest: 21 stars, 5 open issues.</li>
+<li>Shared directory runs on the author's account.</li>
+<li>Project site now leads with bug-repro proofs.</li>
+</ul>
+<p><strong>Best for:</strong> Cloudflare builders who want a self-hostable replay loop.</p>
+
+<h3 style="display:flex;align-items:center;gap:12px"><img src="/discovery/compare-logos/site2cli.png" alt="site2cli logo" width="36" height="36">site2cli</h3>
+<p>The widest scope. <code>site2cli discover</code> writes an OpenAPI spec and two clients, then adds scraping, crawling and monitoring.</p>
+<p><strong>What I liked</strong></p>
+<ul>
+<li>One command yields a spec, clients and report.</li>
+<li>Offline replay from a saved trace.</li>
+<li>Generates CLI commands and an MCP server.</li>
+</ul>
+<p><strong>What I didn't</strong></p>
+<ul>
+<li>Bot-protected sites remain an open tracking issue.</li>
+<li>HTML-table-only pages are not yet actions.</li>
+<li>29 open issues.</li>
+</ul>
+<p><strong>Best for:</strong> Python users who want free discovery, clients and scraping.</p>
+
+<h2 id="choose">Which to choose</h2>
+<ul>
+<li><b>Choose Pomerado</b> if the site has no API, sits behind a login with two-factor, and you want hosting and saved logins from a $0 or $50 plan.</li>
+<li><b>Choose ApiTap</b> if you want a free local tool with encrypted credentials and a replayability tier per endpoint.</li>
+<li><b>Choose unsurf</b> if you build on Cloudflare and want scout, replay and heal.</li>
+<li><b>Choose site2cli</b> if you use Python and want specs, generated clients and scraping in one free tool.</li>
+</ul>
+
+<h2 id="viasocket">Where viaSocket fits</h2>
+<p>viaSocket is an integration layer, not a website-to-API generator, so it sits beside these tools. For sites with no API it offers browser actions; for everything else, ready-made app actions.</p>
+<p><strong>What viaSocket offers</strong></p>
+<ul>
+<li><b>2,300+ app integrations as agent tools,</b> each with an input schema (<a href="https://viasocket.com?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=fits" rel="noopener">per viaSocket</a>).</li>
+<li><b>Browser actions:</b> browse, click, fill in forms and read pages on sites with no API (<a href="https://viasocket.com/features/browser-actions?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=fits" rel="noopener">details</a>).</li>
+<li><b>MCP support</b> for compatible clients (<a href="https://viasocket.com/features?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=fits" rel="noopener">features</a>).</li>
+<li><b>Managed authentication</b> for each customer.</li>
+<li><b>Free plan:</b> 100K tasks and 1,000 AI credits a month (<a href="https://viasocket.com/pricing?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=fits" rel="noopener">pricing</a>).</li>
+</ul>
+<p><strong>What you can build with it</strong></p>
+<ul>
+<li>A supplier-portal report pulled in the browser and logged to a sheet.</li>
+<li>One generated site tool for a gap, app actions for the rest.</li>
+<li>A lead flow that reads a directory site and creates CRM records.</li>
+</ul>
+<a class="btnp" href="https://viasocket.com/?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=fits">Give your agent 2,300+ apps with viaSocket &rarr;</a>
+
+<h2 id="faq">FAQ</h2>
+<details><summary>What do Pomerado, ApiTap, unsurf and site2cli do?</summary><p>Each turns a website into something an AI agent can call, by building an MCP server per task (Pomerado), replaying captured calls (ApiTap), scouting a typed spec (unsurf) or generating specs and clients (site2cli).</p></details>
+<details><summary>Which of them are free?</summary><p>All four have a free option. ApiTap, unsurf and site2cli list no prices. Pomerado's core is MIT and its Cloud has a $0 plan.</p></details>
+<details><summary>Which handles sites behind a login?</summary><p>Pomerado types the login during minting and handles two-factor prompts. ApiTap stores credentials encrypted. unsurf runs in your signed-in tab. site2cli imports a Chrome profile.</p></details>
+<details><summary>Do they support MCP?</summary><p>Yes. Pomerado serves each integration as an MCP server, ApiTap ships 12 MCP tools, unsurf has a hosted endpoint, and site2cli generates MCP tools.</p></details>
+
+<h2>Sources</h2>
+<ul class="srcs">
+<li>Pomerado: <a href="https://pomerado.ai?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="nofollow noopener">homepage and plans</a>, <a href="https://github.com/Pomerado/pomerado?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="nofollow noopener">GitHub</a>, <a href="https://docs.pomerado.ai?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="nofollow noopener">docs</a>, <a href="https://news.ycombinator.com/item?id=50455811&amp;utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="nofollow noopener">Launch HN</a></li>
+<li>ApiTap: <a href="https://www.apitap.io?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="nofollow noopener">homepage</a>, <a href="https://github.com/n1byn1kt/apitap?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="nofollow noopener">GitHub</a>, <a href="https://www.npmjs.com/package/@apitap/core?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="nofollow noopener">npm</a></li>
+<li>unsurf: <a href="https://unsurf.coey.dev?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="nofollow noopener">homepage</a>, <a href="https://github.com/acoyfellow/unsurf?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="nofollow noopener">GitHub</a>, <a href="https://www.npmjs.com/package/unsurf?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="nofollow noopener">npm</a></li>
+<li>site2cli: <a href="https://github.com/lonexreb/site2cli?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="nofollow noopener">GitHub</a>, <a href="https://pypi.org/project/site2cli/?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="nofollow noopener">PyPI</a>, <a href="https://github.com/lonexreb/site2cli/issues/32?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="nofollow noopener">bot protection issue</a></li>
+<li>viaSocket: <a href="https://viasocket.com?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="noopener">homepage</a>, <a href="https://viasocket.com/features?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="noopener">features</a>, <a href="https://viasocket.com/features/browser-actions?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="noopener">browser actions</a>, <a href="https://viasocket.com/pricing?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="noopener">pricing</a></li>
+</ul>
+
+<h2>More comparisons</h2>
+<div class="more">
+<a href="https://viasocket.com/discovery/compare/browser-use-vs-stagehand-vs-skyvern?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=more">Browser Use vs Stagehand vs Skyvern<small>Compare</small></a>
+<a href="https://viasocket.com/discovery/compare/browserbase-vs-steel-vs-hyperbrowser?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=more">Browserbase vs Steel vs Hyperbrowser<small>Compare</small></a>
+<a href="https://viasocket.com/discovery/compare/agweb-vs-agent-browser-vs-playwright?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=more">AgWeb vs agent-browser vs Playwright<small>Compare</small></a>
+</div>
