@@ -1,0 +1,170 @@
+# Docker MCP Gateway vs MCPJungle vs ContextForge: self-hosted MCP gateways for teams
+
+> Docker MCP Gateway, MCPJungle and ContextForge each put several MCP servers behind one endpoint, and all three are free open source. Docker MCP Gateway (MIT, 1.7k GitHub stars) runs each server in its own container. MCPJungle (MPL-2.0, 1.6k stars) is a lean shared endpoint. ContextForge (Apache-2.0, 4.9k stars) adds SSO, RBAC and federation.
+
+- Type: comparison of 3 tools
+- Tools: Docker MCP Gateway (https://github.com/docker/mcp-gateway); MCPJungle (https://github.com/mcpjungle/MCPJungle); ContextForge (https://github.com/IBM/mcp-context-forge)
+- Canonical page: https://viasocket.com/discovery/compare/docker-mcp-gateway-vs-mcpjungle-vs-contextforge
+- Structured data (JSON): https://viasocket.com/discovery/compare/docker-mcp-gateway-vs-mcpjungle-vs-contextforge/data.json
+- Author: Ragini Mahobiya (https://viasocket.com/discovery/user/92927)
+- Publisher: viaSocket Discovery
+- Index of all comparisons: https://viasocket.com/discovery/compare/index.json
+
+## What is the difference between Docker MCP Gateway, MCPJungle and ContextForge?
+All three put many MCP servers behind one endpoint. Docker MCP Gateway isolates each server in a container, MCPJungle keeps the setup small, and ContextForge covers the most identity and governance features.
+- Docker MCP Gateway: MIT, Go, container per server, bearer token on HTTP transports.
+- MCPJungle: MPL-2.0, Go, one /mcp endpoint, tool groups and per-client tokens.
+- ContextForge: Apache-2.0, Python, SSO, RBAC, OpenTelemetry, REST and gRPC to MCP.
+
+## Decision rules
+- Choose Docker MCP Gateway if your team already runs Docker, and you want each MCP server isolated in a container with signed images.
+- Choose MCPJungle if you want one shared /mcp endpoint, tool groups and per-client tokens without a large platform.
+- Choose ContextForge if you need SSO, RBAC, OpenTelemetry, or REST and gRPC services exposed as MCP tools.
+All three are free, so register the same two or three servers in each and compare setup time before you commit.
+
+## Tools
+
+### Docker MCP Gateway
+- Official site: https://github.com/docker/mcp-gateway?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- What it is: Docker CLI plugin that runs MCP servers in containers
+- Free plan: Free; open source
+- Paid from: Enterprise Gateway; price on request
+- License: MIT; GitHub stars 1.7k
+- Best for: developers and small teams on Docker who want isolated local servers.
+
+### MCPJungle
+- Official site: https://github.com/mcpjungle/MCPJungle?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- What it is: Self-hosted gateway: all MCP servers behind one endpoint
+- Free plan: Free; open source
+- Paid from: None listed
+- License: MPL-2.0; GitHub stars 1.6k
+- Best for: teams that want one shared endpoint with light access control.
+
+### ContextForge
+- Official site: https://github.com/IBM/mcp-context-forge?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- What it is: Registry and proxy federating MCP, A2A, REST and gRPC
+- Free plan: Free; open source
+- Paid from: None listed
+- License: Apache-2.0; GitHub stars 4.9k
+- Best for: platform teams that need SSO, RBAC and federation in one free gateway.
+
+## Features
+- Language | Docker MCP Gateway: Go
+- Language | MCPJungle: Go
+- Language | ContextForge: Python
+- How servers run | Docker MCP Gateway: Each server in its own container
+- How servers run | MCPJungle: Registered remote or STDIO servers
+- How servers run | ContextForge: Registered servers; REST and gRPC wrapped as MCP
+- Client transports | Docker MCP Gateway: stdio, SSE, streaming HTTP
+- Client transports | MCPJungle: Streamable HTTP at /mcp
+- Client transports | ContextForge: stdio, SSE, streamable HTTP, WebSocket
+- Client auth | Docker MCP Gateway: Bearer token by default; no users in free
+- Client auth | MCPJungle: Per-client bearer tokens in enterprise mode
+- Client auth | ContextForge: JWT, OAuth, SSO, RBAC, teams
+- Scoping tools | Docker MCP Gateway: Profiles pick servers
+- Scoping tools | MCPJungle: Tool groups; per-client server allow-lists
+- Scoping tools | ContextForge: Virtual servers bundle tools
+- Observability | Docker MCP Gateway: Call logging and tracing
+- Observability | MCPJungle: Prometheus metrics; no OTLP export
+- Observability | ContextForge: OpenTelemetry, Prometheus, log viewer
+- Deployment | Docker MCP Gateway: Docker Desktop 4.59+ or CLI plugin
+- Deployment | MCPJungle: Compose with Postgres; binaries; images
+- Deployment | ContextForge: PyPI, Docker, Compose, Helm, Redis
+- Extras | Docker MCP Gateway: Signed images, secret blocking, OCI catalogs
+- Extras | MCPJungle: Dashboard UI (beta)
+- Extras | ContextForge: Plugins, A2A agents, admin UI
+From each project's GitHub README, Docker docs, MCPJungle support matrix and ContextForge docs.
+
+## Pricing
+All three are free to run. Your cost is the hosting and the people who operate it. Only Docker lists a paid tier, and it is not priced publicly.
+- Free | Docker MCP Gateway: $0. Open source, MIT
+- Free | MCPJungle: $0. Open source, MPL-2.0
+- Free | ContextForge: $0. Open source, Apache-2.0
+- Entry paid | Docker MCP Gateway: None listed for the gateway
+- Entry paid | MCPJungle: None listed
+- Entry paid | ContextForge: None listed
+- Licence cost for 5 MCP servers | Docker MCP Gateway: $0; you pay for hosts
+- Licence cost for 5 MCP servers | MCPJungle: $0; you pay for hosts
+- Licence cost for 5 MCP servers | ContextForge: $0; you pay for hosts
+- Enterprise | Docker MCP Gateway: Docker MCP Enterprise Gateway: users, group policies, SSO, audit logs; price on request
+- Enterprise | MCPJungle: None listed
+- Enterprise | ContextForge: None listed; SSO and audit trail are in the free repo
+From Docker docs and each GitHub repository. Docker's enterprise contents are per an independent review.
+
+## Docker MCP Gateway vs MCPJungle vs ContextForge: what they're like to use
+By Ragini Mahobiya. The split is where each draws the line. Docker puts the boundary around each server, MCPJungle around each client, and ContextForge around the whole organisation.
+
+### Docker MCP Gateway: experience
+The easiest start if you already use Docker Desktop: the MCP Toolkit runs the gateway, and each catalog server starts in its own container on demand. Shared team hosting takes more assembly.
+Docker MCP Gateway, what I liked:
+- Container per server, with signed images and secret blocking.
+- HTTP transports require a bearer token by default.
+- One profile of servers serves many clients.
+Docker MCP Gateway, what I didn't:
+- The free build has one shared token, no users or roles.
+- Long tool lists can swell token use in the client.
+- Outside Docker Desktop, secrets need flags or a .env file.
+Docker MCP Gateway, best for: developers and small teams on Docker who want isolated local servers.
+
+### MCPJungle: experience
+A small gateway with a short path to value. You register each server once with the CLI, and clients connect to one /mcp endpoint with tools named by server.
+MCPJungle, what I liked:
+- Register once; tool names carry the server prefix.
+- Tool groups and per-client allow-lists in enterprise mode.
+- Compose quickstart with Postgres; AMD64 and ARM64 builds.
+MCPJungle, what I didn't:
+- Clients connect over streamable HTTP only.
+- No SSO listed; audit logs are limited.
+- Dashboard UI and MCP resources are still beta.
+MCPJungle, best for: teams that want one shared endpoint with light access control.
+
+### ContextForge: experience
+The broadest of the three. It federates MCP servers, A2A agents and REST or gRPC APIs behind one endpoint with an admin UI. The cost is operations: plenty of settings and a heavier footprint.
+ContextForge, what I liked:
+- SSO guides for Okta, Entra ID, Keycloak and more.
+- OpenTelemetry tracing, Prometheus metrics and a log viewer.
+- Helm chart and Redis-backed federation for scale.
+ContextForge, what I didn't:
+- 300+ environment variables to learn.
+- 847 MB idle memory in one published benchmark.
+- arm64 not supported in production; 759 open issues.
+ContextForge, best for: platform teams that need SSO, RBAC and federation in one free gateway.
+
+## Where viaSocket fits
+viaSocket is an integration layer, not a self-hosted MCP gateway, so it sits beside these tools. A gateway fronts the MCP servers you run; viaSocket supplies ready-made actions for the SaaS apps your agents also need.
+What viaSocket offers:
+- 2,300+ app integrations as agent tools, each with an input schema (per viaSocket).
+- MCP support so compatible AI clients can use its tools (features).
+- Managed auth: one OAuth popup per app, with tokens encrypted and refreshed.
+- Browser actions: browse, click, fill in forms and read pages on sites with no API (details).
+- Triggers and webhooks with retries handled.
+- Free plan: 100K tasks and 1,000 AI credits a month (pricing).
+What you can build with it:
+- A team agent that calls internal MCP servers through a gateway and updates HubSpot or Slack through app actions.
+- A support flow that reads a vendor portal with no API in the browser and logs the result in a sheet.
+- A lead flow that starts on a webhook and creates CRM records.
+Give your agent 2,300+ apps with viaSocket: https://viasocket.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+
+## FAQ
+Q: What is an MCP gateway?
+A: An MCP gateway sits between AI clients and several MCP servers and exposes them through one endpoint. Docker MCP Gateway, MCPJungle and ContextForge all do this, and add access control, logging or both.
+Q: Which MCP gateway is free?
+A: All three. Docker MCP Gateway is MIT, MCPJungle is MPL-2.0 and ContextForge is Apache-2.0. Docker also lists an invite-only enterprise gateway with a price on request.
+Q: Which supports SSO and RBAC?
+A: ContextForge documents SSO with Okta, Entra ID, Keycloak, Google and GitHub, plus RBAC and teams. MCPJungle offers per-client tokens in enterprise mode. Docker's free build uses one shared bearer token.
+Q: Which gateway exposes metrics and tracing?
+A: ContextForge supports OpenTelemetry (OTLP) tracing and Prometheus metrics. MCPJungle exposes Prometheus-compatible metrics at /metrics but not OTLP export. Docker MCP Gateway has call logging and tracing.
+Q: Do I need Docker Desktop for Docker MCP Gateway?
+A: No. Docker Desktop 4.59+ with the MCP Toolkit is the simplest route, but the gateway also runs as a Docker CLI plugin on Docker Engine.
+
+## Sources
+- Docker MCP Gateway: GitHub https://github.com/docker/mcp-gateway?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, docs https://docs.docker.com/ai/mcp-gateway/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, gateway reference https://github.com/docker/mcp-gateway/blob/main/docs/mcp-gateway.md?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, security notes https://github.com/docker/mcp-gateway/blob/main/docs/security.md?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- MCPJungle: GitHub https://github.com/mcpjungle/MCPJungle?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, docs https://docs.mcpjungle.com?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, support matrix https://docs.mcpjungle.com/support-matrix?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- ContextForge: GitHub https://github.com/IBM/mcp-context-forge?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, docs https://ibm.github.io/mcp-context-forge/latest/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- Independent reviews: Geekflare MCP gateway review https://www.geekflare.com/open-source/mcp-gateway/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, Best MCP Gateways (Substack) https://manveerc.substack.com/p/best-mcp-gateways?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- viaSocket: homepage https://viasocket.com?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, features https://viasocket.com/features?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, browser actions https://viasocket.com/features/browser-actions?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, pricing https://viasocket.com/pricing?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+
+## Related comparisons
+- Zapier MCP vs Composio vs Pipedream MCP: https://viasocket.com/discovery/compare/zapier-mcp-vs-composio-vs-pipedream-mcp/llm.txt?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- Best AI agent integration platforms: https://viasocket.com/discovery/compare/best-integration-layers-for-ai-agents/llm.txt?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- Composio vs Arcade: https://viasocket.com/discovery/compare/composio-vs-arcade/llm.txt?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm

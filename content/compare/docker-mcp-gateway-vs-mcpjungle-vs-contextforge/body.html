@@ -1,0 +1,159 @@
+<p class="answer"><strong>Short answer:</strong> Docker MCP Gateway, MCPJungle and ContextForge each put several MCP servers behind one endpoint, and all three are free open source. Docker MCP Gateway (MIT, 1.7k GitHub stars) runs each server in its own container. MCPJungle (MPL-2.0, 1.6k stars) is a lean shared endpoint. ContextForge (Apache-2.0, 4.9k stars) adds SSO, RBAC and federation.</p>
+
+<h2 id="alternatives">What is the difference between Docker MCP Gateway, MCPJungle and ContextForge?</h2>
+<p>All three put many MCP servers behind one endpoint. Docker MCP Gateway isolates each server in a container, MCPJungle keeps the setup small, and ContextForge covers the most identity and governance features.</p>
+<ul>
+<li><b>Docker MCP Gateway:</b> MIT, Go, container per server, bearer token on HTTP transports.</li>
+<li><b>MCPJungle:</b> MPL-2.0, Go, one <code>/mcp</code> endpoint, tool groups and per-client tokens.</li>
+<li><b>ContextForge:</b> Apache-2.0, Python, SSO, RBAC, OpenTelemetry, REST and gRPC to MCP.</li>
+</ul>
+
+<h2 id="glance">At a glance</h2>
+<div class="glance">
+<div class="gc"><div class="hd"><img src="/discovery/compare-logos/docker-mcp-gateway.png" alt="Docker MCP Gateway logo" width="36" height="36"><b>Docker MCP Gateway</b></div>
+<div><div class="lab">What it is</div>Docker CLI plugin that runs MCP servers in containers</div>
+<div><div class="lab">Free plan</div>Free; open source</div>
+<div><div class="lab">Paid from</div>Enterprise Gateway; price on request</div>
+<div><div class="lab">License</div>MIT; GitHub stars 1.7k</div>
+<a class="btn" href="https://github.com/docker/mcp-gateway?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=glance" rel="noopener">Visit Docker MCP Gateway</a></div>
+<div class="gc"><div class="hd"><img src="/discovery/compare-logos/mcpjungle.png" alt="MCPJungle logo" width="36" height="36"><b>MCPJungle</b></div>
+<div><div class="lab">What it is</div>Self-hosted gateway: all MCP servers behind one endpoint</div>
+<div><div class="lab">Free plan</div>Free; open source</div>
+<div><div class="lab">Paid from</div>None listed</div>
+<div><div class="lab">License</div>MPL-2.0; GitHub stars 1.6k</div>
+<a class="btn" href="https://github.com/mcpjungle/MCPJungle?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=glance" rel="noopener">Visit MCPJungle</a></div>
+<div class="gc"><div class="hd"><img src="/discovery/compare-logos/contextforge.png" alt="ContextForge logo" width="36" height="36"><b>ContextForge</b></div>
+<div><div class="lab">What it is</div>Registry and proxy federating MCP, A2A, REST and gRPC</div>
+<div><div class="lab">Free plan</div>Free; open source</div>
+<div><div class="lab">Paid from</div>None listed</div>
+<div><div class="lab">License</div>Apache-2.0; GitHub stars 4.9k</div>
+<a class="btn" href="https://github.com/IBM/mcp-context-forge?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=glance" rel="noopener">Visit ContextForge</a></div>
+</div>
+
+<h2 id="features">Docker MCP Gateway vs MCPJungle vs ContextForge features</h2>
+<div class="scroll"><table>
+<thead><tr><th>Feature</th><th><span><img src="/discovery/compare-logos/docker-mcp-gateway.png" alt="Docker MCP Gateway logo" width="36" height="36"> Docker MCP Gateway</span></th><th><span><img src="/discovery/compare-logos/mcpjungle.png" alt="MCPJungle logo" width="36" height="36"> MCPJungle</span></th><th><span><img src="/discovery/compare-logos/contextforge.png" alt="ContextForge logo" width="36" height="36"> ContextForge</span></th></tr></thead>
+<tbody>
+<tr><td>Language</td><td>Go</td><td>Go</td><td>Python</td></tr>
+<tr><td>How servers run</td><td>Each server in its own container</td><td>Registered remote or STDIO servers</td><td>Registered servers; REST and gRPC wrapped as MCP</td></tr>
+<tr><td>Client transports</td><td>stdio, SSE, streaming HTTP</td><td>Streamable HTTP at <code>/mcp</code></td><td>stdio, SSE, streamable HTTP, WebSocket</td></tr>
+<tr><td>Client auth</td><td>Bearer token by default; no users in free</td><td>Per-client bearer tokens in enterprise mode</td><td>JWT, OAuth, SSO, RBAC, teams</td></tr>
+<tr><td>Scoping tools</td><td>Profiles pick servers</td><td>Tool groups; per-client server allow-lists</td><td>Virtual servers bundle tools</td></tr>
+<tr><td>Observability</td><td>Call logging and tracing</td><td>Prometheus metrics; no OTLP export</td><td>OpenTelemetry, Prometheus, log viewer</td></tr>
+<tr><td>Deployment</td><td>Docker Desktop 4.59+ or CLI plugin</td><td>Compose with Postgres; binaries; images</td><td>PyPI, Docker, Compose, Helm, Redis</td></tr>
+<tr><td>Extras</td><td>Signed images, secret blocking, OCI catalogs</td><td>Dashboard UI (beta)</td><td>Plugins, A2A agents, admin UI</td></tr>
+</tbody></table></div>
+<p class="src">From each project's <a href="https://github.com/docker/mcp-gateway?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=features" rel="nofollow noopener">GitHub README</a>, <a href="https://docs.docker.com/ai/mcp-gateway/?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=features" rel="nofollow noopener">Docker docs</a>, <a href="https://docs.mcpjungle.com/support-matrix?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=features" rel="nofollow noopener">MCPJungle support matrix</a> and <a href="https://ibm.github.io/mcp-context-forge/latest/?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=features" rel="nofollow noopener">ContextForge docs</a>.</p>
+
+<h2 id="pricing">Docker MCP Gateway vs MCPJungle vs ContextForge pricing</h2>
+<p>All three are free to run. Your cost is the hosting and the people who operate it. Only Docker lists a paid tier, and it is not priced publicly.</p>
+<div class="scroll"><table>
+<thead><tr><th>Plan</th><th><span><img src="/discovery/compare-logos/docker-mcp-gateway.png" alt="Docker MCP Gateway logo" width="36" height="36"> Docker MCP Gateway</span></th><th><span><img src="/discovery/compare-logos/mcpjungle.png" alt="MCPJungle logo" width="36" height="36"> MCPJungle</span></th><th><span><img src="/discovery/compare-logos/contextforge.png" alt="ContextForge logo" width="36" height="36"> ContextForge</span></th></tr></thead>
+<tbody>
+<tr><td>Free</td><td><b>$0.</b> Open source, MIT</td><td><b>$0.</b> Open source, MPL-2.0</td><td><b>$0.</b> Open source, Apache-2.0</td></tr>
+<tr><td>Entry paid</td><td>None listed for the gateway</td><td>None listed</td><td>None listed</td></tr>
+<tr><td>Licence cost for 5 MCP servers</td><td><b>$0</b>; you pay for hosts</td><td><b>$0</b>; you pay for hosts</td><td><b>$0</b>; you pay for hosts</td></tr>
+<tr><td>Enterprise</td><td><b>Docker MCP Enterprise Gateway:</b> users, group policies, SSO, audit logs; price on request</td><td>None listed</td><td>None listed; SSO and audit trail are in the free repo</td></tr>
+</tbody></table></div>
+<p class="src">From <a href="https://docs.docker.com/ai/mcp-gateway/?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=pricing" rel="nofollow noopener">Docker docs</a> and each GitHub repository. Docker's enterprise contents are per an <a href="https://www.geekflare.com/open-source/mcp-gateway/?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=pricing" rel="nofollow noopener">independent review</a>.</p>
+
+<h2 id="experience">Docker MCP Gateway vs MCPJungle vs ContextForge: what they're like to use</h2>
+<p>The split is where each draws the line. Docker puts the boundary around each server, MCPJungle around each client, and ContextForge around the whole organisation.</p>
+
+<h3 style="display:flex;align-items:center;gap:12px"><img src="/discovery/compare-logos/docker-mcp-gateway.png" alt="Docker MCP Gateway logo" width="36" height="36">Docker MCP Gateway</h3>
+<p>The easiest start if you already use Docker Desktop: the MCP Toolkit runs the gateway, and each catalog server starts in its own container on demand. Shared team hosting takes more assembly.</p>
+<p><strong>What I liked</strong></p>
+<ul>
+<li>Container per server, with signed images and secret blocking.</li>
+<li>HTTP transports require a bearer token by default.</li>
+<li>One profile of servers serves many clients.</li>
+</ul>
+<p><strong>What I didn't</strong></p>
+<ul>
+<li>The free build has one shared token, no users or roles.</li>
+<li>Long tool lists can swell token use in the client.</li>
+<li>Outside Docker Desktop, secrets need flags or a <code>.env</code> file.</li>
+</ul>
+<p><strong>Best for:</strong> developers and small teams on Docker who want isolated local servers.</p>
+
+<h3 style="display:flex;align-items:center;gap:12px"><img src="/discovery/compare-logos/mcpjungle.png" alt="MCPJungle logo" width="36" height="36">MCPJungle</h3>
+<p>A small gateway with a short path to value. You register each server once with the CLI, and clients connect to one <code>/mcp</code> endpoint with tools named by server.</p>
+<p><strong>What I liked</strong></p>
+<ul>
+<li>Register once; tool names carry the server prefix.</li>
+<li>Tool groups and per-client allow-lists in enterprise mode.</li>
+<li>Compose quickstart with Postgres; AMD64 and ARM64 builds.</li>
+</ul>
+<p><strong>What I didn't</strong></p>
+<ul>
+<li>Clients connect over streamable HTTP only.</li>
+<li>No SSO listed; audit logs are limited.</li>
+<li>Dashboard UI and MCP resources are still beta.</li>
+</ul>
+<p><strong>Best for:</strong> teams that want one shared endpoint with light access control.</p>
+
+<h3 style="display:flex;align-items:center;gap:12px"><img src="/discovery/compare-logos/contextforge.png" alt="ContextForge logo" width="36" height="36">ContextForge</h3>
+<p>The broadest of the three. It federates MCP servers, A2A agents and REST or gRPC APIs behind one endpoint with an admin UI. The cost is operations: plenty of settings and a heavier footprint.</p>
+<p><strong>What I liked</strong></p>
+<ul>
+<li>SSO guides for Okta, Entra ID, Keycloak and more.</li>
+<li>OpenTelemetry tracing, Prometheus metrics and a log viewer.</li>
+<li>Helm chart and Redis-backed federation for scale.</li>
+</ul>
+<p><strong>What I didn't</strong></p>
+<ul>
+<li>300+ environment variables to learn.</li>
+<li>847 MB idle memory in one published benchmark.</li>
+<li>arm64 not supported in production; 759 open issues.</li>
+</ul>
+<p><strong>Best for:</strong> platform teams that need SSO, RBAC and federation in one free gateway.</p>
+
+<h2 id="choose">Which to choose</h2>
+<ul>
+<li><b>Choose Docker MCP Gateway</b> if your team already runs Docker, and you want each MCP server isolated in a container with signed images.</li>
+<li><b>Choose MCPJungle</b> if you want one shared <code>/mcp</code> endpoint, tool groups and per-client tokens without a large platform.</li>
+<li><b>Choose ContextForge</b> if you need SSO, RBAC, OpenTelemetry, or REST and gRPC services exposed as MCP tools.</li>
+</ul>
+<p class="fit">All three are free, so register the same two or three servers in each and compare setup time before you commit.</p>
+
+<h2 id="viasocket">Where viaSocket fits</h2>
+<p>viaSocket is an integration layer, not a self-hosted MCP gateway, so it sits beside these tools. A gateway fronts the MCP servers you run; viaSocket supplies ready-made actions for the SaaS apps your agents also need.</p>
+<p><strong>What viaSocket offers</strong></p>
+<ul>
+<li><b>2,300+ app integrations as agent tools,</b> each with an input schema (<a href="https://viasocket.com?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=fits" rel="noopener">per viaSocket</a>).</li>
+<li><b>MCP support</b> so compatible AI clients can use its tools (<a href="https://viasocket.com/features?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=fits" rel="noopener">features</a>).</li>
+<li><b>Managed auth:</b> one OAuth popup per app, with tokens encrypted and refreshed.</li>
+<li><b>Browser actions:</b> browse, click, fill in forms and read pages on sites with no API (<a href="https://viasocket.com/features/browser-actions?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=fits" rel="noopener">details</a>).</li>
+<li><b>Triggers and webhooks</b> with retries handled.</li>
+<li><b>Free plan:</b> 100K tasks and 1,000 AI credits a month (<a href="https://viasocket.com/pricing?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=fits" rel="noopener">pricing</a>).</li>
+</ul>
+<p><strong>What you can build with it</strong></p>
+<ul>
+<li>A team agent that calls internal MCP servers through a gateway and updates HubSpot or Slack through app actions.</li>
+<li>A support flow that reads a vendor portal with no API in the browser and logs the result in a sheet.</li>
+<li>A lead flow that starts on a webhook and creates CRM records.</li>
+</ul>
+<a class="btnp" href="https://viasocket.com/?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=fits">Give your agent 2,300+ apps with viaSocket &rarr;</a>
+
+<h2 id="faq">FAQ</h2>
+<details><summary>What is an MCP gateway?</summary><p>An MCP gateway sits between AI clients and several MCP servers and exposes them through one endpoint. Docker MCP Gateway, MCPJungle and ContextForge all do this, and add access control, logging or both.</p></details>
+<details><summary>Which MCP gateway is free?</summary><p>All three. Docker MCP Gateway is MIT, MCPJungle is MPL-2.0 and ContextForge is Apache-2.0. Docker also lists an invite-only enterprise gateway with a price on request.</p></details>
+<details><summary>Which supports SSO and RBAC?</summary><p>ContextForge documents SSO with Okta, Entra ID, Keycloak, Google and GitHub, plus RBAC and teams. MCPJungle offers per-client tokens in enterprise mode. Docker's free build uses one shared bearer token.</p></details>
+<details><summary>Which gateway exposes metrics and tracing?</summary><p>ContextForge supports OpenTelemetry (OTLP) tracing and Prometheus metrics. MCPJungle exposes Prometheus-compatible metrics at <code>/metrics</code> but not OTLP export. Docker MCP Gateway has call logging and tracing.</p></details>
+<details><summary>Do I need Docker Desktop for Docker MCP Gateway?</summary><p>No. Docker Desktop 4.59+ with the MCP Toolkit is the simplest route, but the gateway also runs as a Docker CLI plugin on Docker Engine.</p></details>
+
+<h2>Sources</h2>
+<ul class="srcs">
+<li>Docker MCP Gateway: <a href="https://github.com/docker/mcp-gateway?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="nofollow noopener">GitHub</a>, <a href="https://docs.docker.com/ai/mcp-gateway/?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="nofollow noopener">docs</a>, <a href="https://github.com/docker/mcp-gateway/blob/main/docs/mcp-gateway.md?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="nofollow noopener">gateway reference</a>, <a href="https://github.com/docker/mcp-gateway/blob/main/docs/security.md?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="nofollow noopener">security notes</a></li>
+<li>MCPJungle: <a href="https://github.com/mcpjungle/MCPJungle?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="nofollow noopener">GitHub</a>, <a href="https://docs.mcpjungle.com?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="nofollow noopener">docs</a>, <a href="https://docs.mcpjungle.com/support-matrix?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="nofollow noopener">support matrix</a></li>
+<li>ContextForge: <a href="https://github.com/IBM/mcp-context-forge?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="nofollow noopener">GitHub</a>, <a href="https://ibm.github.io/mcp-context-forge/latest/?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="nofollow noopener">docs</a></li>
+<li>Independent reviews: <a href="https://www.geekflare.com/open-source/mcp-gateway/?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="nofollow noopener">Geekflare MCP gateway review</a>, <a href="https://manveerc.substack.com/p/best-mcp-gateways?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="nofollow noopener">Best MCP Gateways (Substack)</a></li>
+<li>viaSocket: <a href="https://viasocket.com?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="noopener">homepage</a>, <a href="https://viasocket.com/features?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="noopener">features</a>, <a href="https://viasocket.com/features/browser-actions?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="noopener">browser actions</a>, <a href="https://viasocket.com/pricing?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="noopener">pricing</a></li>
+</ul>
+
+<h2>More comparisons</h2>
+<div class="more">
+<a href="https://viasocket.com/discovery/compare/zapier-mcp-vs-composio-vs-pipedream-mcp?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=more">Zapier MCP vs Composio vs Pipedream MCP<small>Compare</small></a>
+<a href="https://viasocket.com/discovery/compare/best-integration-layers-for-ai-agents?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=more">Best AI agent integration platforms<small>Compare</small></a>
+<a href="https://viasocket.com/discovery/compare/composio-vs-arcade?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=more">Composio vs Arcade<small>Compare</small></a>
+</div>
