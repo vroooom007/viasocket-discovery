@@ -1,0 +1,31 @@
+{
+  "title": "Speko vs Vapi vs Retell vs LiveKit: Pricing, Features",
+  "description": "Speko is $0.09 a minute all in, Vapi $0.05 plus models, Retell $0.07 to $0.31, LiveKit open source from $0. Voice agent platforms compared.",
+  "canonical": "https://viasocket.com/discovery/compare/speko-vs-vapi-vs-retell-vs-livekit",
+  "authorId": 79503,
+  "authorName": "Jatin Kashiv",
+  "publishedAt": "2026-12-01",
+  "category": "Compare",
+  "h1": "Speko vs Vapi vs Retell vs LiveKit: pricing, features and which to use",
+  "readMinutes": 6,
+  "type": "comparison",
+  "dateModified": "2026-12-01",
+  "tools": [
+    {
+      "name": "Speko",
+      "url": "https://speko.com/"
+    },
+    {
+      "name": "Vapi",
+      "url": "https://vapi.ai/"
+    },
+    {
+      "name": "Retell AI",
+      "url": "https://www.retellai.com/"
+    },
+    {
+      "name": "LiveKit",
+      "url": "https://livekit.com/"
+    }
+  ]
+}
