@@ -1,0 +1,27 @@
+{
+  "title": "Conductor vs Paradev vs Vibe Kanban",
+  "description": "Conductor, Paradev (formerly Superset) and Vibe Kanban run coding agents in parallel. Compare platforms, agents, pricing and maintenance status at a glance.",
+  "canonical": "https://viasocket.com/discovery/compare/conductor-vs-paradev-vs-vibe-kanban",
+  "authorId": 99440,
+  "authorName": "Yashraj Sharma",
+  "publishedAt": "2026-11-30",
+  "category": "Compare",
+  "h1": "Conductor vs Paradev vs Vibe Kanban: parallel coding agent workspaces compared",
+  "readMinutes": 6,
+  "type": "comparison",
+  "dateModified": "2026-11-30",
+  "tools": [
+    {
+      "name": "Conductor",
+      "url": "https://www.conductor.build/"
+    },
+    {
+      "name": "Paradev",
+      "url": "https://paradev.com/"
+    },
+    {
+      "name": "Vibe Kanban",
+      "url": "https://vibekanban.com/"
+    }
+  ]
+}
