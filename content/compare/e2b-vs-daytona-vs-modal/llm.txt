@@ -25,7 +25,7 @@ From E2B infra on GitHub, E2B persistence docs, Daytona sandbox docs, Daytona on
 
 ## Pricing
 All three bill compute per second. E2B and Daytona list the same CPU and memory rates; Modal charges sandboxes three times its list rate. Plan fees are what really separates them.
-- Free: E2B: Hobby, $0. $100 one-time credit, 20 concurrent | Daytona: $200 free compute, no card | Modal: Starter, $0. $30 credits a month
+- Free: E2B: Hobby, $0. $100 one-time credit, 10 concurrent | Daytona: $200 free compute, no card | Modal: Starter, $0. $30 credits a month
 - Entry paid plan: E2B: Pro, $150 a month plus usage | Daytona: No plan fee, pay as you go | Modal: Team, $250 a month plus compute
 - CPU and memory: E2B: $0.0504 per vCPU-hour, $0.0162 per GiB-hour | Daytona: $0.0504 per vCPU-hour, $0.0162 per GiB-hour | Modal: $0.1419 per core (2 vCPU) hour, $0.024 per GiB-hour
 - 2 vCPU, 4 GiB for 1 hour: E2B: $0.17 | Daytona: $0.17 | Modal: $0.24
