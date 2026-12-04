@@ -1,6 +1,6 @@
 # Architecture
 
-viaSocket Discovery is one Next.js 14 **pages-router** app served under the `/discovery` base path on `https://viasocket.com`. It holds the website, the product UI, and its own API routes. There is no separate backend, CLI, or SDK in this repo.
+viaSocket Discovery is one Next.js 15 **pages-router** app served under the `/discovery` base path on `https://viasocket.com`. It holds the website, the product UI, and its own API routes. There is no separate backend, CLI, or SDK in this repo.
 
 Reviewed against commit `7cab049`. Everything here comes from the code. It describes what the code does, which is not necessarily what the product intends.
 

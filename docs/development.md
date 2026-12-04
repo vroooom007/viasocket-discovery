@@ -2,7 +2,7 @@
 
 ## Setup
 
-- Node: the Dockerfile uses 18.17, and CI uses 20 for the status check. A build on Node 22 also passed on 2026-11-08.
+- Node: Next.js 15 needs Node 18.18 or newer. The Dockerfile uses Node 22. CI uses 20 for the status check. A build on Node 25 passed on 2026-12-04.
 - `npm install`. There is no lockfile in git, so dependency versions can drift between installs.
 - Public env comes from the committed `.env.local` (dev) and `.env.production` (`build:production`). Server-only secrets (Mongo, MSG91, GTWY, DbDash: see [security](security-and-operations.md#secrets-and-configuration)) must come from your shell or an untracked `.env`. Never commit their values.
 - The app runs under the base path: on the dev server (port 3000) open the `/discovery` path, not `/`.

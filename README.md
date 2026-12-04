@@ -1,6 +1,6 @@
 # viaSocket Discovery
 
-Next.js 14 (pages router) app served at `https://viasocket.com/discovery`. It hosts AI-written app-discovery blogs (stored in MongoDB) and file-based compare pages.
+Next.js 15 (pages router) app served at `https://viasocket.com/discovery`. It hosts AI-written app-discovery blogs (stored in MongoDB) and file-based compare pages.
 
 ## Getting started
 

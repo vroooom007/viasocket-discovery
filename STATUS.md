@@ -1,4 +1,4 @@
-**Plan:** Not supplied · **Last updated:** 2026-12-04 · **Reviewed up to commit:** `ad1b953`
+**Plan:** Not supplied · **Last updated:** 2026-12-04 · **Reviewed up to commit:** `23bbcad`
 
 ## Legend
 
@@ -57,7 +57,7 @@ These are in the tree and were not named by a plan. Built code that this pass di
 | Comparisons full plain text | 🟡 | `src/pages/llms-full.txt.js` serves `renderLlmsFullTxt()`. |
 | Sitemap | 🟡 | `src/pages/sitemap.xml.js` lists `/discovery/compare` and each comparison; `lastmod` from `dateModified` or `publishedAt`. |
 | Robots | 🟡 | `src/pages/robots.txt.js` allows compare paths, `llms.txt`, and named AI crawlers. |
-| Blog page | 🟡 | `src/pages/blog/[...blogId]/index.js`. The In Depth Reviews intro in `src/components/BlogComponents/BlogComponents.js` shows "We independently review every app we recommend" once (it was duplicated). |
+| Blog page | 🟡 | `src/pages/blog/[...blogId]/index.js`. The In Depth Reviews intro in `src/components/BlogComponents/BlogComponents.js` shows "We independently review every app we recommend" once (it was duplicated). App lookups use own keys only (`getOwn`), so an app named "Constructor" renders. |
 | Edit chat | 🟡 | `src/pages/edit/[chatId]/index.js`. |
 | User profile | 🟡 | `src/pages/user/[...userId].js` loads the user, their blogs, and compare pages for that author id. |
 | Auth return | 🟡 | Prod sign-in starts at `https://viasocket.com/signup?redirect_to=/discovery/auth` when no proxy token is stored; otherwise header and popups show **Go to panel** (`flow.viasocket.com`). Callback reads `proxy_auth` or `proxy_auth_token`, persists before `getCurrentUser`, then redirects to `loginRedirectionPath` or `/discovery`. |
@@ -76,6 +76,7 @@ These are in the tree and were not named by a plan. Built code that this pass di
 
 ## Change log
 
+- 2026-12-04 · claude agent · Upgraded Next.js 14.2.10 → 15.5.29 and mongoose 8.6.1 → 8.24.12 (with `@next/env` and `eslint-config-next`). Build, lint, and a route-by-route comparison against the Next 14 build matched; write and signed-in flows were not exercised. The Dockerfile moved from Node 18.17 to Node 22, because Next 15 needs 18.18 or newer. Also recorded commit `23bbcad`: in-depth reviews no longer crash for an app named "Constructor". Reviewed up to `23bbcad`. · Blog page notes; no status emoji change
 - 2026-12-04 · claude agent · Merged compare PRs #180, #181, #182: four new compare pages with logos, fourteen refreshed. No conflicts. Reviewed up to `ad1b953`. · Compare articles on disk count
 - 2026-11-27 · cursor agent · Merged PR #175: Guides content type (`/discovery/guides/<slug>`) with two guides; guides in sitemap and `llms.txt`. Resolved `STATUS.md` conflict with `main`. · Guides row; compare on disk count
 - 2026-11-27 · cursor agent · When a proxy auth token is already in cookies/storage, Login entry points show **Go to panel** instead of viasocket signup (INT-K7M2P4). · Auth return row
