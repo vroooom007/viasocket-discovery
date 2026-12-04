@@ -59,7 +59,7 @@ What I didn't:
 Best for: builders who want auth, storage and a database from one vendor.
 
 ### PlanetScale
-PlanetScale is the production-first option. It has no free tier, but it adds query insights, branching on both engines and MySQL on Vitess from $30 per month.
+PlanetScale is the production-first option. It has no free tier, but it adds query insights, branching on both engines and MySQL on Vitess from $39 per month.
 What I liked:
 - Postgres from $15 per month as a three-node HA cluster.
 - Insights tab shows query performance.
