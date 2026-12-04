@@ -1,4 +1,9 @@
-import { appNameToId, dummyMarkdown, nameToSlugName } from "@/utils/utils";
+import {
+  appNameToId,
+  dummyMarkdown,
+  getOwn,
+  nameToSlugName,
+} from "@/utils/utils";
 import { Avatar, List, ListItem } from "@mui/material";
 import React from "react";
 import ReactMarkdown from "react-markdown";
@@ -81,114 +86,118 @@ const Components = {
           </div>
         </div>
         <List>
-          {content.map(({ appName, content }, idx) => (
-            <ListItem
-              className={`${styles.listItem} fs-6`}
-              key={idx}
-              id={appNameToId(appName)}
-            >
-              <div className={`my-3 ${styles.appTitleDiv}`}>
-                <a
-                  className={styles.appDomain}
-                  href={
-                    appName === "BookTranslator"
-                      ? "https://www.booktranslator.app/"
-                      : apps[appName]?.domain
-                        ? `https://${apps[appName].domain}`
-                        : `https://www.google.com/search?q=${appName}`
-                  }
-                  target="_blank"
-                >
-                  <div className={styles.appHeadingDiv}>
-                    <Avatar
-                      className={styles.appIcon}
-                      alt={appName}
-                      src={
-                        integrations?.[appName.toLowerCase()]?.plugins[
-                          nameToSlugName(appName)
-                        ]?.iconurl
-                      }
-                      variant="square"
-                    >
-                      <ExtensionIcon />
-                    </Avatar>
-                    <h5>{appName}</h5>
-                  </div>
-                </a>
-                <div className={styles.buttons}>
-                  {apps[appName]?.domain && (
-                    <Link
-                      className="btn btn-outline-dark fs-6 ragini"
-                      href={`https://${apps[appName].domain}?utm_source=viasocket`}
-                      target="_blank"
-                      style={{ minWidth: "fit-content" }}
-                    >
-                      Visit Website{" "}
-                      <ArrowOutwardIcon
-                        fontSize="small"
-                        className={styles.arrowIcon}
-                      />
-                    </Link>
-                  )}
-                  {integrations?.[appName.toLowerCase()] && (
-                    <Link
-                      className="btn btn-dark fs-6"
-                      href={`https://viasocket.com/integrations/${nameToSlugName(
-                        appName,
-                      )}`}
-                      target="_blank"
-                      style={{ minWidth: "fit-content" }}
-                    >
-                      View Integrations{" "}
-                      <ArrowOutwardIcon
-                        fontSize="small"
-                        className={styles.arrowIcon}
-                      />
-                    </Link>
-                  )}
-                </div>
-              </div>
-              <ReactMarkdown
-                className={styles.content}
-                remarkPlugins={[remarkGfm]}
+          {content.map(({ appName, content }, idx) => {
+            const app = getOwn(apps, appName);
+            const appIntegrations = getOwn(integrations, appName.toLowerCase());
+            const relatedBlogs = getOwn(appBlogs, appName);
+            return (
+              <ListItem
+                className={`${styles.listItem} fs-6`}
+                key={idx}
+                id={appNameToId(appName)}
               >
-                {content}
-              </ReactMarkdown>
-              <Integrations
-                integrations={integrations?.[appName.toLowerCase()]}
-                appslugname={nameToSlugName(appName)}
-              />
-              {appBlogs[appName]?.length > 0 && (
-                <div className={styles.relatedBlogsDiv}>
-                  {appBlogs[appName]?.length > 0 && (
-                    <h6>
-                      {" "}
-                      Explore More on <strong>{appName}</strong>
-                    </h6>
-                  )}
-                  <ul>
-                    {appBlogs[appName]?.map((blog) => {
-                      return (
-                        <li key={blog.id}>
-                          <a
-                            className={styles.relatedBlogsLink}
-                            href={`/discovery/blog/${blog.id}/${
-                              blog?.meta?.category
-                                ? `${blog.meta.category}/`
-                                : ""
-                            }${nameToSlugName(blog.slugName)}`}
-                            target="_blank"
-                          >
-                            {blog.title}
-                          </a>
-                        </li>
-                      );
-                    })}
-                  </ul>
+                <div className={`my-3 ${styles.appTitleDiv}`}>
+                  <a
+                    className={styles.appDomain}
+                    href={
+                      appName === "BookTranslator"
+                        ? "https://www.booktranslator.app/"
+                        : app?.domain
+                          ? `https://${app.domain}`
+                          : `https://www.google.com/search?q=${appName}`
+                    }
+                    target="_blank"
+                  >
+                    <div className={styles.appHeadingDiv}>
+                      <Avatar
+                        className={styles.appIcon}
+                        alt={appName}
+                        src={
+                          appIntegrations?.plugins?.[nameToSlugName(appName)]
+                            ?.iconurl
+                        }
+                        variant="square"
+                      >
+                        <ExtensionIcon />
+                      </Avatar>
+                      <h5>{appName}</h5>
+                    </div>
+                  </a>
+                  <div className={styles.buttons}>
+                    {app?.domain && (
+                      <Link
+                        className="btn btn-outline-dark fs-6 ragini"
+                        href={`https://${app.domain}?utm_source=viasocket`}
+                        target="_blank"
+                        style={{ minWidth: "fit-content" }}
+                      >
+                        Visit Website{" "}
+                        <ArrowOutwardIcon
+                          fontSize="small"
+                          className={styles.arrowIcon}
+                        />
+                      </Link>
+                    )}
+                    {appIntegrations && (
+                      <Link
+                        className="btn btn-dark fs-6"
+                        href={`https://viasocket.com/integrations/${nameToSlugName(
+                          appName,
+                        )}`}
+                        target="_blank"
+                        style={{ minWidth: "fit-content" }}
+                      >
+                        View Integrations{" "}
+                        <ArrowOutwardIcon
+                          fontSize="small"
+                          className={styles.arrowIcon}
+                        />
+                      </Link>
+                    )}
+                  </div>
                 </div>
-              )}
-            </ListItem>
-          ))}
+                <ReactMarkdown
+                  className={styles.content}
+                  remarkPlugins={[remarkGfm]}
+                >
+                  {content}
+                </ReactMarkdown>
+                <Integrations
+                  integrations={appIntegrations}
+                  appslugname={nameToSlugName(appName)}
+                />
+                {relatedBlogs?.length > 0 && (
+                  <div className={styles.relatedBlogsDiv}>
+                    {relatedBlogs?.length > 0 && (
+                      <h6>
+                        {" "}
+                        Explore More on <strong>{appName}</strong>
+                      </h6>
+                    )}
+                    <ul>
+                      {relatedBlogs?.map((blog) => {
+                        return (
+                          <li key={blog.id}>
+                            <a
+                              className={styles.relatedBlogsLink}
+                              href={`/discovery/blog/${blog.id}/${
+                                blog?.meta?.category
+                                  ? `${blog.meta.category}/`
+                                  : ""
+                              }${nameToSlugName(blog.slugName)}`}
+                              target="_blank"
+                            >
+                              {blog.title}
+                            </a>
+                          </li>
+                        );
+                      })}
+                    </ul>
+                  </div>
+                )}
+              </ListItem>
+            );
+          })}
         </List>
       </div>
     );
