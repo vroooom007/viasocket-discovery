@@ -1,4 +1,4 @@
-**Plan:** Not supplied · **Last updated:** 2026-12-04 · **Reviewed up to commit:** `23bbcad`
+**Plan:** Not supplied · **Last updated:** 2026-12-07 · **Reviewed up to commit:** `160d3b0`
 
 ## Legend
 
@@ -69,13 +69,14 @@ These are in the tree and were not named by a plan. Built code that this pass di
 | Route gate | 🟡 | `src/middleware.js` and `src/auth.js`. See open question 4. |
 | Discovery base path | 🟡 | `next.config.js` sets `basePath` to `/discovery`. `src/lib/site.js` builds `https://viasocket.com/discovery` URLs. |
 | Guides | 🟡 | File-based articles at `/discovery/guides/<slug>` from `content/guides/<slug>/` (meta.json, body.html, llm.txt), via `src/lib/guideContent.js` and `src/pages/guides/[slug]/`. Reuses the compare article template. Built and viewed locally with 2 guides; not exercised in prod. Listed in sitemap and `llms.txt`. |
-| Compare articles on disk | 🟡 | 33 folders under `content/compare/`, each with `meta.json`; some carry `data.json`. Curl-verified agent routes on built app (not browser). |
+| Compare articles on disk | 🟡 | 35 folders under `content/compare/`, each with `meta.json`; some carry `data.json`. Curl-verified agent routes on built app (not browser). |
 | Sample compare page | ❌ | Removed in `5793c48`. README no longer describes it. |
 | Leftover app-router files | 🙈 | `src/page.js`, `src/layout.js`, `src/page.module.css`. No `src/app` directory. |
 | Embedded chatbot | 🙈 | The chatbot script in `src/pages/_app.js` is commented out. |
 
 ## Change log
 
+- 2026-12-07 · claude agent · Added two compare pages from vroooom007 commit `bc6eeb3` (cherry-picked as `160d3b0`): Docker MCP Gateway vs MCPJungle vs ContextForge, Onyx vs Open WebUI vs LibreChat, with logos. `next build` passes. Reviewed up to `160d3b0`. · Compare articles on disk count
 - 2026-12-04 · claude agent · Upgraded Next.js 14.2.10 → 15.5.29 and mongoose 8.6.1 → 8.24.12 (with `@next/env` and `eslint-config-next`). Build, lint, and a route-by-route comparison against the Next 14 build matched; write and signed-in flows were not exercised. The Dockerfile moved from Node 18.17 to Node 22, because Next 15 needs 18.18 or newer. Also recorded commit `23bbcad`: in-depth reviews no longer crash for an app named "Constructor". Reviewed up to `23bbcad`. · Blog page notes; no status emoji change
 - 2026-12-04 · claude agent · Merged compare PRs #180, #181, #182: four new compare pages with logos, fourteen refreshed. No conflicts. Reviewed up to `ad1b953`. · Compare articles on disk count
 - 2026-11-27 · cursor agent · Merged PR #175: Guides content type (`/discovery/guides/<slug>`) with two guides; guides in sitemap and `llms.txt`. Resolved `STATUS.md` conflict with `main`. · Guides row; compare on disk count
