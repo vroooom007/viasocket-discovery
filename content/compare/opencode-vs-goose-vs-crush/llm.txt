@@ -15,7 +15,7 @@ OpenCode, goose and Crush are free agents that run on your machine with any mode
 ## Features
 - Interfaces: OpenCode: Terminal, desktop (beta), IDE | goose: Desktop, CLI, API | Crush: Terminal
 - Focus: OpenCode: Coding | goose: General tasks and code | Crush: Coding
-- Model providers: OpenCode: 75+, plus local | goose: 15+, plus local | Crush: Major clouds, compatible APIs, local
+- Model providers: OpenCode: 75+, plus local | goose: 85+, plus local | Crush: Major clouds, compatible APIs, local
 - Use a subscription: OpenCode: ChatGPT Plus/Pro, Copilot | goose: Claude, ChatGPT, Gemini via ACP | Crush: Not listed
 - MCP: OpenCode: Local and remote, OAuth | goose: 70+ extensions | Crush: stdio, HTTP, SSE, OAuth
 - Code context: OpenCode: Plan and build agents | goose: Not a headline feature | Crush: LSP servers
@@ -26,7 +26,7 @@ From OpenCode on GitHub, OpenCode providers docs, OpenCode MCP docs, goose on Gi
 ## Pricing
 All three tools are free. What you pay for is the model, either by API key, through a subscription you already have, or through the vendor's own model plan.
 - Tool: OpenCode: Free, MIT | goose: Free, Apache-2.0 | Crush: Free, FSL-1.1-MIT
-- Bring your own key: OpenCode: Yes, 75+ providers | goose: Yes, 15+ providers | Crush: Yes
+- Bring your own key: OpenCode: Yes, 75+ providers | goose: Yes, 85+ providers | Crush: Yes
 - Existing subscription: OpenCode: ChatGPT Plus/Pro, GitHub Copilot | goose: Claude, ChatGPT, Gemini (ACP) | Crush: Not listed
 - Vendor model plan: OpenCode: Go, $10 a month; Go Plus, $40 | goose: None | Crush: Hyper: 100 free credits a month
 - Local models: OpenCode: Ollama, LM Studio, llama.cpp | goose: Ollama | Crush: Ollama, llama.cpp, LM Studio

@@ -1,0 +1,171 @@
+# Conductor vs Paradev vs Vibe Kanban: parallel coding agent workspaces compared
+
+> Conductor, Paradev (formerly Superset) and Vibe Kanban each give every coding agent its own workspace so several can run at once. Conductor is a Mac app that is joining Meta. Paradev is an MIT-licensed desktop app with mobile and paid cloud plans. Vibe Kanban is an Apache-2.0 kanban board now community maintained.
+
+- Type: comparison of 3 tools
+- Tools: Conductor (https://www.conductor.build/); Paradev (https://paradev.com/); Vibe Kanban (https://vibekanban.com/)
+- Canonical page: https://viasocket.com/discovery/compare/conductor-vs-paradev-vs-vibe-kanban
+- Structured data (JSON): https://viasocket.com/discovery/compare/conductor-vs-paradev-vs-vibe-kanban/data.json
+- Author: Yashraj Sharma (https://viasocket.com/discovery/user/99440)
+- Publisher: viaSocket Discovery
+- Index of all comparisons: https://viasocket.com/discovery/compare/index.json
+
+## What is the difference between Conductor, Paradev and Vibe Kanban?
+All three run several coding agents in parallel, each in its own workspace:
+- Conductor: a Mac app for Claude Code, Codex, Cursor and OpenCode, joining Meta.
+- Paradev: an MIT desktop app for any CLI agent with mobile and cloud options.
+- Vibe Kanban: an Apache-2.0 board for planning agent work, now community maintained.
+
+## Decision rules
+- Choose Conductor if you are on a Mac and use Claude Code, Codex or Cursor locally.
+- Choose Paradev if you want open source, any CLI agent, or mobile and remote access.
+- Choose Vibe Kanban if you want a free, local board for planning agent work and accept community maintenance.
+All three are free to try locally, so run the same small task in each before paying for anything.
+
+## Tools
+
+### Conductor
+- Official site: https://www.conductor.build/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- What it is: Mac app running agents in isolated workspaces
+- Agents: Claude Code, Codex, Cursor, OpenCode
+- Cloud: Conductor Cloud is shutting down
+- Status: Joining Meta; app keeps working
+- Best for: Mac users who want a polished local workspace for Claude Code and Codex.
+
+### Paradev
+- Official site: https://paradev.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- What it is: Desktop workspace for many parallel coding agents
+- Agents: Claude Code, Codex, Gemini, Cursor, any CLI agent
+- License: MIT
+- Hosted plans: Free; Pro $20 per user a month
+- Best for: teams that want open-source software, any agent and mobile check-ins.
+
+### Vibe Kanban
+- Official site: https://vibekanban.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- What it is: Kanban board that launches coding agents in workspaces
+- Agents: 10+, including Claude Code, Codex, Gemini CLI
+- License: Apache-2.0
+- Status: Company shut down; community maintained
+- Best for: solo builders who like planning agent work on a board, running locally.
+
+## Features
+- Platforms | Conductor: macOS; iOS companion
+- Platforms | Paradev: macOS; Linux (experimental); iOS, Android, web
+- Platforms | Vibe Kanban: Local web app, started with npx
+- Agents | Conductor: Claude Code, Codex, Cursor, OpenCode
+- Agents | Paradev: Claude Code, Codex, Gemini, Cursor, OpenCode, any CLI
+- Agents | Vibe Kanban: 10+ incl. Claude Code, Codex, Gemini CLI, Amp
+- Isolation | Conductor: Workspace per task, git worktrees
+- Isolation | Paradev: Git worktree and branch per task
+- Isolation | Vibe Kanban: Branch, terminal and dev server per workspace
+- Review and PRs | Conductor: Diff viewer, PR and merge
+- Review and PRs | Paradev: Diff viewer, PR checks, merge
+- Review and PRs | Vibe Kanban: Inline diff comments, PR and merge
+- Planning | Conductor: Workspaces and sessions
+- Planning | Paradev: Workspaces; Linear and Slack on Pro
+- Planning | Vibe Kanban: Kanban issues (local only now)
+- Cloud runs | Conductor: Shutting down
+- Cloud runs | Paradev: Cloud workspaces on Team and Ultra
+- Cloud runs | Vibe Kanban: Self-host with Docker Compose
+- License | Conductor: Not stated on its site
+- License | Paradev: MIT
+- License | Vibe Kanban: Apache-2.0
+- Maintenance | Conductor: Joining Meta; still developed
+- Maintenance | Paradev: Release 2.0.12 in late Nov
+- Maintenance | Vibe Kanban: Community maintained
+From Conductor docs, the Conductor announcement, the Paradev README, the Vibe Kanban docs and its GitHub repo.
+
+## Pricing
+Conductor lists no price on its site. Paradev and Vibe Kanban publish seat prices, but Vibe Kanban's paid hosted features were closed.
+- Free | Conductor: Local app; no price listed
+- Free | Paradev: Free, $0. 1 user, local workspaces
+- Free | Vibe Kanban: Free, $0. Apache-2.0, run locally
+- Entry paid | Conductor: None listed; cloud plans winding down
+- Entry paid | Paradev: Pro, $20 per user a month ($16 yearly)
+- Entry paid | Vibe Kanban: Pro, $30 per user a month (listed; subscriptions terminated)
+- Cloud usage | Conductor: Not offered going forward
+- Cloud usage | Paradev: Team $60 per seat: 150 cloud hours. Extra $0.06 per GB-hour
+- Cloud usage | Vibe Kanban: Self-host instead
+- 5 users, Pro | Conductor: n/a
+- 5 users, Pro | Paradev: $100 a month, or $960 a year
+- 5 users, Pro | Vibe Kanban: n/a
+- Enterprise | Conductor: Not listed
+- Enterprise | Paradev: Custom; SSO, SCIM, SOC 2 report
+- Enterprise | Vibe Kanban: Listed, custom; SSO
+Prices from paradev.com/pricing and vibekanban.com/pricing. The five-user figure is 5 x $20 monthly, or 5 x $192 yearly. See the Vibe Kanban shutdown post.
+
+## Conductor vs Paradev vs Vibe Kanban: what they're like to use
+By Yashraj Sharma. The ideas match: one agent, one workspace, then review and merge. The difference is where each one is heading. Conductor is a focused Mac app, Paradev is widening to mobile and cloud, and Vibe Kanban is in maintenance.
+
+### Conductor: experience
+Each task gets a workspace with its own branch, files, terminal and diff, and the flow ends in a pull request. It uses the Claude Code or Codex login already on your Mac, so there is little to configure.
+Conductor, what I liked:
+- Per-task workspace, diff review and pull request in one app.
+- Reuses your existing Claude, Codex and Cursor logins.
+- Multi-repo workspaces (experimental) and an iOS app.
+Conductor, what I didn't:
+- Mac only; there is no Windows or Linux build.
+- Agents run with your user permissions, without a sandbox.
+- Conductor Cloud is being shut down; transfer cloud workspaces to local.
+Conductor, best for: Mac users who want a polished local workspace for Claude Code and Codex.
+
+### Paradev: experience
+Formerly Superset, and the superset command still works. Agents run in worktrees on your laptop, in the cloud or on a remote machine, and you can check in from the mobile and web apps.
+Paradev, what I liked:
+- Works with any CLI agent, not a fixed shortlist.
+- CLI and MCP server let agents drive the app themselves.
+- In-app browser to preview each workspace's dev server.
+Paradev, what I didn't:
+- No Windows build yet; Linux is experimental.
+- Worktrees separate files but do not sandbox processes.
+- Automations and remote access need a paid plan.
+Paradev, best for: teams that want open-source software, any agent and mobile check-ins.
+
+### Vibe Kanban: experience
+You plan work as issues on a board, then start a workspace where an agent gets a branch, a terminal and a dev server. It starts with npx vibe-kanban, and the diff view lets you comment inline.
+Vibe Kanban, what I liked:
+- Planning board sits next to the agent workspaces.
+- Switches between 10+ agents, including Amp and Copilot.
+- Free, Apache-2.0 and one command to start.
+Vibe Kanban, what I didn't:
+- Its company wound down; the project is community maintained.
+- Hosted issues, projects and organisations were removed, leaving local use.
+- No hosted team plan remains.
+Vibe Kanban, best for: solo builders who like planning agent work on a board, running locally.
+
+## Where viaSocket fits
+viaSocket is not a coding agent workspace and is not part of this comparison. These tools run the agents; viaSocket gives the agents you build the apps and the browser they act in, with auth handled.
+What viaSocket offers:
+- 2,300+ app integrations as agent tools: your agent can call actions in Slack, Gmail, HubSpot and more (per viaSocket).
+- Browser actions: agents can browse, click, fill in forms and read pages on sites with no API (browser actions).
+- Managed authentication: users connect through each app's own consent screen.
+- Triggers and webhooks: react to events, with retries and background execution handled.
+- Free plan: 100K tasks and 1,000 AI credits a month (pricing).
+What you can build with it:
+- A Claude Code agent run from any of these workspaces that posts its PR summary to Slack.
+- An agent that files a Linear or Notion ticket when a task finishes.
+- A research agent that reads a portal with no API and saves results to a sheet.
+Connect your agents to 2,300+ apps with viaSocket: https://viasocket.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+
+## FAQ
+Q: What is the difference between Conductor and Paradev?
+A: Conductor is a Mac app for Claude Code, Codex, Cursor and OpenCode. Paradev is an MIT-licensed desktop app for any CLI agent, with mobile apps and paid cloud plans.
+Q: Is Paradev the same as Superset?
+A: Yes. Paradev was previously named Superset, and its command is still superset.
+Q: Is Conductor shutting down?
+A: No. Per Conductor, the app keeps working as normal, but Conductor Cloud is shutting down and the team is joining Meta.
+Q: Is Vibe Kanban still maintained?
+A: Its company shut down, and per the project it continues as open source and community maintained. Local workspaces still work.
+Q: Are they free?
+A: Paradev and Vibe Kanban have free tiers, and Paradev Pro starts at $20 per user a month. Conductor lists no price on its site.
+
+## Sources
+- Conductor: homepage https://www.conductor.build?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, docs https://docs.conductor.build?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, announcement https://www.conductor.build/announcement?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, cloud FAQ https://www.conductor.build/docs/cloud/faq?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, changelog https://www.conductor.build/changelog?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- Paradev: homepage https://paradev.com?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, pricing https://paradev.com/pricing?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, GitHub https://github.com/ParadevAI/Paradev?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, README https://raw.githubusercontent.com/ParadevAI/Paradev/HEAD/README.md?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- Vibe Kanban: homepage https://vibekanban.com?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, pricing https://vibekanban.com/pricing?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, shutdown post https://vibekanban.com/blog/shutdown?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, docs https://vibekanban.com/docs?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, GitHub https://github.com/BloopAI/vibe-kanban?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- viaSocket: homepage https://viasocket.com?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, features https://viasocket.com/features?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, browser actions https://viasocket.com/features/browser-actions?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, pricing https://viasocket.com/pricing?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+
+## Related comparisons
+- Devin vs OpenHands vs OpenComputer: https://viasocket.com/discovery/compare/devin-vs-openhands-vs-opencomputer/llm.txt?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- OpenCode vs goose vs Crush: https://viasocket.com/discovery/compare/opencode-vs-goose-vs-crush/llm.txt?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- Browser Use vs Stagehand vs Skyvern: https://viasocket.com/discovery/compare/browser-use-vs-stagehand-vs-skyvern/llm.txt?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm

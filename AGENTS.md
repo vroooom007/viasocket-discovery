@@ -1,6 +1,6 @@
 # AGENTS.md
 
-viaSocket Discovery: a Next.js 14 pages-router app served under `/discovery` on viasocket.com. It has AI-written blogs in MongoDB and file-based compare pages in `content/compare/`. There is no VISION.md or plan yet.
+viaSocket Discovery: a Next.js 15 pages-router app served under `/discovery` on viasocket.com. It has AI-written blogs in MongoDB and file-based compare pages in `content/compare/`. There is no VISION.md or plan yet.
 
 ## Progress tracker
 

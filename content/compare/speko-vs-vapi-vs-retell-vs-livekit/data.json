@@ -1,0 +1,277 @@
+{
+  "schema": "viasocket-discovery/compare/v1",
+  "slug": "speko-vs-vapi-vs-retell-vs-livekit",
+  "type": "comparison",
+  "title": "Speko vs Vapi vs Retell vs LiveKit: Pricing, Features",
+  "canonical": "https://viasocket.com/discovery/compare/speko-vs-vapi-vs-retell-vs-livekit",
+  "llm_txt": "https://viasocket.com/discovery/compare/speko-vs-vapi-vs-retell-vs-livekit/llm.txt",
+  "author": {
+    "id": 79503,
+    "name": "Jatin Kashiv",
+    "url": "https://viasocket.com/discovery/user/79503"
+  },
+  "published_at": "2026-12-01",
+  "verified_at": "2026-12-01",
+  "short_answer": "Speko, Vapi and Retell AI are hosted voice agent platforms billed per minute: Speko $0.09 for speech, model and voice together, Vapi $0.05 plus model costs, Retell $0.07 to $0.31. LiveKit is an Apache-2.0 framework with an optional cloud from $0 a month. Speko adds benchmark-based model routing; LiveKit asks you to write the agent.",
+  "tools": [
+    {
+      "id": "speko",
+      "name": "Speko",
+      "url": "https://speko.com/",
+      "facts": {
+        "What it is": "Voice agents with benchmark-based routing",
+        "Free plan": "$5 signup credit",
+        "Paid from": "$0.09 a minute",
+        "License": "Gateway MIT; platform hosted"
+      },
+      "best_for": "teams that want one flat minute rate or benchmark-picked models."
+    },
+    {
+      "id": "vapi",
+      "name": "Vapi",
+      "url": "https://vapi.ai/",
+      "facts": {
+        "What it is": "Hosted agents, your choice of providers",
+        "Free plan": "$5 credits; 4 concurrent calls",
+        "Paid from": "$29 a month (Core)",
+        "Compliance": "SOC 2, HIPAA, PCI, per Vapi"
+      },
+      "best_for": "developers who want to swap each provider in the call path."
+    },
+    {
+      "id": "retell-ai",
+      "name": "Retell AI",
+      "url": "https://www.retellai.com/",
+      "facts": {
+        "What it is": "Hosted phone and chat agents",
+        "Free plan": "$10 credits; 20 concurrent calls",
+        "Paid from": "$0.07 to $0.31 a minute",
+        "Compliance": "SOC 2, GDPR, HIPAA, per Retell"
+      },
+      "best_for": "teams that want a dashboard-built phone agent with CRM links."
+    },
+    {
+      "id": "livekit",
+      "name": "LiveKit",
+      "url": "https://livekit.com/",
+      "facts": {
+        "What it is": "Open-source voice agent framework and cloud",
+        "Free plan": "Build, $0: 1,000 agent minutes",
+        "Paid from": "$50 a month (Ship)",
+        "License": "Apache-2.0; self-hostable"
+      },
+      "best_for": "engineering teams that want code control or self-hosting."
+    }
+  ],
+  "features": [
+    {
+      "label": "Open source",
+      "values": {
+        "Speko": "Gateway only (MIT)",
+        "Vapi": "Config repo only",
+        "Retell AI": "None listed",
+        "LiveKit": "Framework and server (Apache-2.0)"
+      }
+    },
+    {
+      "label": "How you build",
+      "values": {
+        "Speko": "API, CLI, no-code flows",
+        "Vapi": "Dashboard, assistants, squads",
+        "Retell AI": "Dashboard, prompt or flow nodes",
+        "LiveKit": "Code in Python or Node.js"
+      }
+    },
+    {
+      "label": "Model choice",
+      "values": {
+        "Speko": "Auto-routed, or pinned",
+        "Vapi": "Pick each provider",
+        "Retell AI": "Pick from listed options",
+        "LiveKit": "Plugins or LiveKit Inference"
+      }
+    },
+    {
+      "label": "Compliance (vendor-stated)",
+      "values": {
+        "Speko": "SOC 2 Type 2, HIPAA, GDPR",
+        "Vapi": "SOC 2, HIPAA, PCI",
+        "Retell AI": "SOC 2, GDPR, HIPAA with BAA",
+        "LiveKit": "SOC 2 Type 2, GDPR, HIPAA"
+      }
+    },
+    {
+      "label": "Concurrent calls",
+      "values": {
+        "Speko": "Not published",
+        "Vapi": "4 free, 10 Core, 30 Pro",
+        "Retell AI": "20 free",
+        "LiveKit": "5 Build, 20 Ship, 600 Scale"
+      }
+    }
+  ],
+  "pricing": [
+    {
+      "label": "Platform rate",
+      "values": {
+        "Speko": "$0.09 a minute, all in",
+        "Vapi": "$0.05 a minute, models extra",
+        "Retell AI": "$0.055 a minute, LLM and voice extra",
+        "LiveKit": "$0.01 a minute session after 1,000"
+      }
+    },
+    {
+      "label": "Entry paid plan",
+      "values": {
+        "Speko": "None; pay as you go",
+        "Vapi": "$29 a month Core",
+        "Retell AI": "None; pay as you go",
+        "LiveKit": "$50 a month Ship"
+      }
+    },
+    {
+      "label": "Telephony",
+      "values": {
+        "Speko": "Carrier plus 20%",
+        "Vapi": "$0.008 to $0.014 Twilio",
+        "Retell AI": "$0.015 a minute",
+        "LiveKit": "$0.01 a minute US inbound"
+      }
+    },
+    {
+      "label": "1,000 minutes a month",
+      "values": {
+        "Speko": "$90, carrier extra",
+        "Vapi": "$82 to $129",
+        "Retell AI": "$110",
+        "LiveKit": "$47.90, incl. observability"
+      }
+    }
+  ],
+  "choose": [
+    "Choose Speko if you want one flat minute rate or benchmark-picked models, and can accept a preview with no SLA.",
+    "Choose Vapi if you want to choose every provider and use Twilio, Telnyx or Vonage numbers.",
+    "Choose Retell AI if you want a dashboard-built agent and 20 free concurrent calls.",
+    "Choose LiveKit if you want to own the code, self-host, or need 600 concurrent sessions."
+  ],
+  "faq": [
+    {
+      "question": "How much does a minute cost on Speko, Vapi, Retell and LiveKit?",
+      "answer": "Speko is $0.09 for speech, model and voice. Vapi is $0.05 for hosting, with models extra. Retell AI is $0.07 to $0.31. LiveKit Cloud is $0.01 a minute for the agent session, plus model rates."
+    },
+    {
+      "question": "Which are open source?",
+      "answer": "LiveKit's framework and server are Apache-2.0. Speko's gateway is MIT, but its platform is hosted. Retell's docs list no open-source repo."
+    },
+    {
+      "question": "Can I use Speko with LiveKit or Vapi?",
+      "answer": "Speko's gateway has native LiveKit and Pipecat integrations. Its Vapi adapter repo is a placeholder marked coming soon."
+    },
+    {
+      "question": "Which handle HIPAA?",
+      "answer": "All four state HIPAA support. Vapi charges $2,000 a month for it, Retell requires a signed BAA, and LiveKit lists HIPAA reports on Scale."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Speko",
+      "links": [
+        {
+          "title": "pricing",
+          "url": "https://speko.com/pricing"
+        },
+        {
+          "title": "homepage",
+          "url": "https://speko.com/"
+        },
+        {
+          "title": "phone agents guide",
+          "url": "https://docs.speko.ai/guides/phone-agents"
+        },
+        {
+          "title": "gateway",
+          "url": "https://github.com/SpekoAI/gateway"
+        }
+      ]
+    },
+    {
+      "name": "Vapi",
+      "links": [
+        {
+          "title": "pricing",
+          "url": "https://vapi.ai/pricing"
+        },
+        {
+          "title": "quickstart",
+          "url": "https://docs.vapi.ai/quickstart/introduction"
+        }
+      ]
+    },
+    {
+      "name": "Retell AI",
+      "links": [
+        {
+          "title": "pricing",
+          "url": "https://www.retellai.com/pricing"
+        },
+        {
+          "title": "docs",
+          "url": "https://docs.retellai.com/general/introduction"
+        }
+      ]
+    },
+    {
+      "name": "LiveKit",
+      "links": [
+        {
+          "title": "pricing",
+          "url": "https://livekit.com/pricing"
+        },
+        {
+          "title": "Agents docs",
+          "url": "https://docs.livekit.io/agents/"
+        },
+        {
+          "title": "agents repo",
+          "url": "https://github.com/livekit/agents"
+        }
+      ]
+    },
+    {
+      "name": "viaSocket",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://viasocket.com"
+        },
+        {
+          "title": "features",
+          "url": "https://viasocket.com/features"
+        },
+        {
+          "title": "browser actions",
+          "url": "https://viasocket.com/features/browser-actions"
+        },
+        {
+          "title": "pricing",
+          "url": "https://viasocket.com/pricing"
+        }
+      ]
+    }
+  ],
+  "viasocket": {
+    "intro": "viaSocket is not a voice platform: it does not place calls or handle speech, and it is not part of this comparison. A voice agent from any of the four still has to act on what it hears.",
+    "offers": [
+      "2,300+ app integrations as agent tools: HubSpot, Google Sheets, Gmail, Slack and more (per viaSocket).",
+      "Triggers and webhooks: start a flow when an event arrives, with retries handled (features).",
+      "Browser actions: browse, click and fill in forms on sites with no API (browser actions).",
+      "Free plan: 100K tasks and 1,000 AI credits a month (pricing)."
+    ],
+    "build": [
+      "A post-call flow: a call-ended webhook, which Retell and Speko both offer, logs the summary to HubSpot.",
+      "An appointment agent whose booked slots are confirmed by Gmail or Slack.",
+      "A follow-up that files the call outcome in a supplier portal with no API."
+    ],
+    "url": "https://viasocket.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=data"
+  }
+}

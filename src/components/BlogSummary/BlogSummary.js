@@ -1,5 +1,5 @@
 import React, { useEffect, useRef, useState } from "react";
-import { appNameToId } from "@/utils/utils";
+import { appNameToId, getOwn } from "@/utils/utils";
 import styles from "./BlogSummary.module.scss";
 
 const OBSERVER_OPTS = {
@@ -75,11 +75,10 @@ const ArrowIcon = (
 
 const buildItem = (app, integrations) => {
   const id = appNameToId(app);
-  let appData = integrations?.[app.toLowerCase()]?.plugins?.[id];
+  const plugins = getOwn(integrations, app.toLowerCase())?.plugins;
+  let appData = getOwn(plugins, id);
   if (!appData) {
-    appData = Object.values(
-      integrations?.[app.toLowerCase()]?.plugins || {},
-    ).find((plugin) => plugin?.name?.toLowerCase() === app?.toLowerCase());
+    appData = Object.values(plugins || {}).find((plugin) => plugin?.name?.toLowerCase() === app?.toLowerCase());
   }
   const domain = appData?.domain || `${id}.com`;
   return {

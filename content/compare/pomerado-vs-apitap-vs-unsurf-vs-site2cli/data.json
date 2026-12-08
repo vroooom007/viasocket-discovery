@@ -1,0 +1,286 @@
+{
+  "schema": "viasocket-discovery/compare/v1",
+  "slug": "pomerado-vs-apitap-vs-unsurf-vs-site2cli",
+  "type": "comparison",
+  "title": "Pomerado vs ApiTap vs unsurf vs site2cli",
+  "canonical": "https://viasocket.com/discovery/compare/pomerado-vs-apitap-vs-unsurf-vs-site2cli",
+  "llm_txt": "https://viasocket.com/discovery/compare/pomerado-vs-apitap-vs-unsurf-vs-site2cli/llm.txt",
+  "author": {
+    "id": 95758,
+    "name": "Dhwanil Bhavsar",
+    "url": "https://viasocket.com/discovery/user/95758"
+  },
+  "published_at": "2026-12-01",
+  "verified_at": "2026-12-01",
+  "short_answer": "Pomerado, ApiTap, unsurf and site2cli all turn a website into something an agent can call. Pomerado (MIT, 1.8k GitHub stars) has an AI agent build a login-aware MCP server from a plain-language task, with a Cloud plan at $0 or $50 a month. ApiTap, unsurf and site2cli are free open-source tools that capture a site's own API traffic.",
+  "tools": [
+    {
+      "id": "pomerado",
+      "name": "Pomerado",
+      "url": "https://pomerado.ai/",
+      "facts": {
+        "What it is": "Agent-built MCP servers for sites without APIs",
+        "Free plan": "Cloud: 100 tool calls a day",
+        "Paid from": "$50 a month (Premium)",
+        "License": "MIT; GitHub stars 1.8k"
+      },
+      "best_for": "teams automating login-protected portals without writing scripts."
+    },
+    {
+      "id": "apitap",
+      "name": "ApiTap",
+      "url": "https://www.apitap.io/",
+      "facts": {
+        "What it is": "CLI and MCP server that replays a site's captured API",
+        "Free plan": "Free; no hosted plan listed",
+        "Paid from": "None listed",
+        "License": "Apache 2.0; GitHub stars 131"
+      },
+      "best_for": "developers who want a free, auditable local capture tool."
+    },
+    {
+      "id": "unsurf",
+      "name": "unsurf",
+      "url": "https://unsurf.coey.dev/",
+      "facts": {
+        "What it is": "Typed specs from scouted sites, run on Cloudflare",
+        "Free plan": "Free to self-host; hosted pricing not listed",
+        "Paid from": "None listed",
+        "License": "MIT; GitHub stars 21"
+      },
+      "best_for": "Cloudflare builders who want a self-hostable replay loop."
+    },
+    {
+      "id": "site2cli",
+      "name": "site2cli",
+      "url": "https://github.com/lonexreb/site2cli",
+      "facts": {
+        "What it is": "Python tool that discovers a site's API and writes clients",
+        "Free plan": "Fully free; runs locally",
+        "Paid from": "None listed",
+        "License": "MIT; GitHub stars 66"
+      },
+      "best_for": "Python users who want free discovery, clients and scraping."
+    }
+  ],
+  "features": [
+    {
+      "label": "Output",
+      "values": {
+        "Pomerado": "One MCP server per integration",
+        "ApiTap": "Signed skill files; 12-tool MCP server",
+        "unsurf": "Typed spec, OpenAPI, MCP tools",
+        "site2cli": "OpenAPI 3.1, Python and JS clients, CLI, MCP"
+      }
+    },
+    {
+      "label": "How it learns a site",
+      "values": {
+        "Pomerado": "AI agent explores from a task description",
+        "ApiTap": "You browse; traffic is recorded, or import OpenAPI",
+        "unsurf": "scout captures network and DOM",
+        "site2cli": "Browser capture, optional Claude analysis"
+      }
+    },
+    {
+      "label": "Login and 2FA",
+      "values": {
+        "Pomerado": "Handled in mint; Cloud saves logins",
+        "ApiTap": "Encrypted store; human sign-in command",
+        "unsurf": "Runs in your signed-in tab",
+        "site2cli": "Chrome profile import, cookies, sessions"
+      }
+    },
+    {
+      "label": "Bot protection",
+      "values": {
+        "Pomerado": "Managed browser fleet in Cloud",
+        "ApiTap": "Red tier needs a full browser",
+        "unsurf": "Not stated in README",
+        "site2cli": "Detection listed; reliability tracked in issue"
+      }
+    },
+    {
+      "label": "License",
+      "values": {
+        "Pomerado": "MIT (0.1.2 and earlier AGPL)",
+        "ApiTap": "Apache 2.0 (earlier BSL)",
+        "unsurf": "MIT",
+        "site2cli": "MIT"
+      }
+    }
+  ],
+  "pricing": [
+    {
+      "label": "Free",
+      "values": {
+        "Pomerado": "$0. Cloud: 100 tool calls a day, 10 new integrations a month",
+        "ApiTap": "$0. Open source",
+        "unsurf": "$0. Self-host; hosted price not listed",
+        "site2cli": "$0. Runs locally"
+      }
+    },
+    {
+      "label": "Entry paid",
+      "values": {
+        "Pomerado": "Premium, $50 a month. 1,000 calls a day, 100 integrations a month",
+        "ApiTap": "None listed",
+        "unsurf": "None listed",
+        "site2cli": "None listed"
+      }
+    },
+    {
+      "label": "Cost at 30,000 calls a month",
+      "values": {
+        "Pomerado": "$50 on Premium, about $0.0017 a call",
+        "ApiTap": "$0 licence",
+        "unsurf": "$0 licence",
+        "site2cli": "$0 licence"
+      }
+    },
+    {
+      "label": "Enterprise",
+      "values": {
+        "Pomerado": "Business: custom; unlimited accounts per site, audit logs, SLAs",
+        "ApiTap": "None listed",
+        "unsurf": "None listed",
+        "site2cli": "None listed"
+      }
+    }
+  ],
+  "choose": [
+    "Choose Pomerado if the site has no API, sits behind a login with two-factor, and you want hosting and saved logins from a $0 or $50 plan.",
+    "Choose ApiTap if you want a free local tool with encrypted credentials and a replayability tier per endpoint.",
+    "Choose unsurf if you build on Cloudflare and want scout, replay and heal.",
+    "Choose site2cli if you use Python and want specs, generated clients and scraping in one free tool."
+  ],
+  "faq": [
+    {
+      "question": "What do Pomerado, ApiTap, unsurf and site2cli do?",
+      "answer": "Each turns a website into something an AI agent can call, by building an MCP server per task (Pomerado), replaying captured calls (ApiTap), scouting a typed spec (unsurf) or generating specs and clients (site2cli)."
+    },
+    {
+      "question": "Which of them are free?",
+      "answer": "All four have a free option. ApiTap, unsurf and site2cli list no prices. Pomerado's core is MIT and its Cloud has a $0 plan."
+    },
+    {
+      "question": "Which handles sites behind a login?",
+      "answer": "Pomerado types the login during minting and handles two-factor prompts. ApiTap stores credentials encrypted. unsurf runs in your signed-in tab. site2cli imports a Chrome profile."
+    },
+    {
+      "question": "Do they support MCP?",
+      "answer": "Yes. Pomerado serves each integration as an MCP server, ApiTap ships 12 MCP tools, unsurf has a hosted endpoint, and site2cli generates MCP tools."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Pomerado",
+      "links": [
+        {
+          "title": "homepage and plans",
+          "url": "https://pomerado.ai"
+        },
+        {
+          "title": "GitHub",
+          "url": "https://github.com/Pomerado/pomerado"
+        },
+        {
+          "title": "docs",
+          "url": "https://docs.pomerado.ai"
+        },
+        {
+          "title": "Launch HN",
+          "url": "https://news.ycombinator.com/item?id=50455811"
+        }
+      ]
+    },
+    {
+      "name": "ApiTap",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://www.apitap.io"
+        },
+        {
+          "title": "GitHub",
+          "url": "https://github.com/n1byn1kt/apitap"
+        },
+        {
+          "title": "npm",
+          "url": "https://www.npmjs.com/package/@apitap/core"
+        }
+      ]
+    },
+    {
+      "name": "unsurf",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://unsurf.coey.dev"
+        },
+        {
+          "title": "GitHub",
+          "url": "https://github.com/acoyfellow/unsurf"
+        },
+        {
+          "title": "npm",
+          "url": "https://www.npmjs.com/package/unsurf"
+        }
+      ]
+    },
+    {
+      "name": "site2cli",
+      "links": [
+        {
+          "title": "GitHub",
+          "url": "https://github.com/lonexreb/site2cli"
+        },
+        {
+          "title": "PyPI",
+          "url": "https://pypi.org/project/site2cli/"
+        },
+        {
+          "title": "bot protection issue",
+          "url": "https://github.com/lonexreb/site2cli/issues/32"
+        }
+      ]
+    },
+    {
+      "name": "viaSocket",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://viasocket.com"
+        },
+        {
+          "title": "features",
+          "url": "https://viasocket.com/features"
+        },
+        {
+          "title": "browser actions",
+          "url": "https://viasocket.com/features/browser-actions"
+        },
+        {
+          "title": "pricing",
+          "url": "https://viasocket.com/pricing"
+        }
+      ]
+    }
+  ],
+  "viasocket": {
+    "intro": "viaSocket is an integration layer, not a website-to-API generator, so it sits beside these tools. For sites with no API it offers browser actions; for everything else, ready-made app actions.",
+    "offers": [
+      "2,300+ app integrations as agent tools, each with an input schema (per viaSocket).",
+      "Browser actions: browse, click, fill in forms and read pages on sites with no API (details).",
+      "MCP support for compatible clients (features).",
+      "Managed authentication for each customer.",
+      "Free plan: 100K tasks and 1,000 AI credits a month (pricing)."
+    ],
+    "build": [
+      "A supplier-portal report pulled in the browser and logged to a sheet.",
+      "One generated site tool for a gap, app actions for the rest.",
+      "A lead flow that reads a directory site and creates CRM records."
+    ],
+    "url": "https://viasocket.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=data"
+  }
+}

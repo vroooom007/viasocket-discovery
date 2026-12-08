@@ -136,6 +136,15 @@ export function nameToSlugName(name){
     .replace(/-+/g, '-');            // Replace multiple hyphens with a single hyphen
 }
 
+// Keyed lookup that ignores inherited properties. App names come from blog
+// content, and a name like "Constructor" would otherwise resolve to
+// Object.prototype.constructor instead of undefined.
+export function getOwn(obj, key) {
+  return obj != null && Object.prototype.hasOwnProperty.call(obj, key)
+    ? obj[key]
+    : undefined;
+}
+
 export function appNameToId(name) {
   return name.toLowerCase().replace(/[^a-z0-9]+/gi, '-');
 }

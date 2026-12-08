@@ -34,7 +34,7 @@ What the code does today, as reviewed at commit `7cab049`. Items marked **findin
 
 ## Deployment and operations
 
-- `Dockerfile`: Node 18.17, `npm install` (there is no lockfile; `package-lock.json` is gitignored), `npm run build:production` (reads `.env.production`), then `npm start` on port 3000. Where it is deployed and how the server-only secrets are injected is not in this repo.
+- `Dockerfile`: Node 22, `npm install` (there is no lockfile; `package-lock.json` is gitignored), `npm run build:production` (reads `.env.production`), then `npm start` on port 3000. Where it is deployed and how the server-only secrets are injected is not in this repo.
 - CI: `.github/workflows/status-check.yml` runs `npm run status:check` on pull requests. There is no CI lint, build, or test.
 - Health: `GET /discovery/api/serverhealth` always returns 200. It does not check Mongo, MSG91, or the AI service.
 - Rollback, backups, and data recovery: not documented and not tested.
