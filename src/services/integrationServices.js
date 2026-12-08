@@ -29,7 +29,7 @@ async function getPluginsByName(pluginNames, fields,environment, firstTime) {
 }
 
 async function getIntegrations(pluginNames,environment){
-    const plugins = await getPluginsByName(pluginNames,[],environment);
+    const plugins = await getPluginsByName(pluginNames, ['name', 'appslugname'], environment);
     const allIntegrations = await Promise.allSettled(plugins.map(plugin => {
         return axios.get('https://socket-plug-services-h7duexlbuq-el.a.run.app/api/v1/plugins/recommend/integrations', 
             {
