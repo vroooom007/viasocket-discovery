@@ -1,6 +1,6 @@
 # Documentation maintenance
 
-The weekly docs run starts here. **Reviewed revision:** `7cab049` (main, 2026-11-08, first run). The next run reviews `git log 7cab049..HEAD` plus the "Unfinished" list below.
+The weekly docs run starts here. **Reviewed revision:** `0e9bccd` (main, 2026-12-13). The next run reviews `git log 0e9bccd..HEAD` plus the "Unfinished" list below.
 
 ## Coverage map
 
@@ -12,7 +12,8 @@ Status: **verified** means checked against code or by running it. **partial** me
 | Product purpose, ICP, vision, non-goals, success measures | — | missing | There is no VISION.md or plan (see STATUS.md open question 1). It needs an owner to write one. The code shows the features, not the intent. |
 | Feature inventory | [STATUS.md](../STATUS.md) "Beyond the plan" | partial | Rows exist. None is ✅ (not exercised with real sessions). |
 | Architecture, routes, data model, integrations | [architecture.md](architecture.md) | verified | Read from the code. Base path checked in the build manifest. |
-| Compare page authoring and SEO routes | [README → Compare pages](../README.md#compare-pages) | verified | Built and served locally. All 13 routes prerendered. |
+| Compare page authoring and SEO routes | [README → Compare pages](../README.md#compare-pages) | verified | Built and served locally on 2026-11-08. All 13 routes prerendered. |
+| Guides (`content/guides/`) | [architecture.md](architecture.md#three-content-systems), STATUS.md Guides row | partial | Routes, sitemap and `llms.txt` wiring read from code on 2026-12-13. No authoring section in the README yet; build not rerun this run. |
 | Setup, commands, tests | [development.md](development.md) | verified | build, start, lint, and status:check run. dev and build:production not run. |
 | Security, trust boundaries, secrets | [security-and-operations.md](security-and-operations.md) | partial | Findings are recorded. Spoofing `x-profile` was not tested. Gateway protection is unknown. |
 | Performance and caching | [security-and-operations.md](security-and-operations.md#performance-and-caching) | partial | Behavior is described. No budgets exist. |
@@ -39,8 +40,11 @@ Status: **verified** means checked against code or by running it. **partial** me
 - Confirm with owners: the gateway or auth in front of the ungated routes; the host-level `robots.txt`; the deploy target and rollback; and whether blogs belong in the sitemap.
 - Test whether a client-sent `x-profile` header reaches API routes. This needs a local server with Mongo.
 - Not reviewed in depth: individual components under `src/components/`, `src/services/blogServices.js` query details, and `src/utils/schema.js` field-by-field.
+- Add a README authoring section for guides (meta.json fields read by `src/lib/guideContent.js`), after a local build check.
+- Re-run `npm start` route checks after the Next 15 upgrade, including `/discovery/guides/<slug>` and its `llm.txt`.
 - When a VISION.md or plan appears, add product coverage and link it from AGENTS.md.
 
 ## Run log
 
 - 2026-11-08 · First run at `7cab049`. Added AGENTS.md task map, `docs/architecture.md`, `docs/development.md`, `docs/security-and-operations.md`, and this file. Corrected README boilerplate and compare fields.
+- 2026-12-13 · Reviewed `7cab049..0e9bccd` (Next 15/Node 22 upgrade, guides, auth redirect, agent compare routes, DbDash paging). Added guides and DbDash paging to architecture.md and the AGENTS.md map. Other changes were already documented by their PRs.
