@@ -4,15 +4,15 @@ viaSocket Discovery is one Next.js 15 **pages-router** app served under the `/di
 
 Reviewed against commit `7cab049`. Everything here comes from the code. It describes what the code does, which is not necessarily what the product intends.
 
-## Two content systems
+## Three content systems
 
-| | AI blogs ("Discovery" articles) | Compare pages |
-| --- | --- | --- |
-| Source of truth | MongoDB `Blog` collection (`models/BlogModel.js`) | Folders in `content/compare/<slug>/` |
-| Created by | Signed-in users through the AI chat, then improved by batch AI routes | Committing a folder ([README](../README.md#compare-pages)) |
-| Rendering | `getServerSideProps` on every request (`src/pages/blog/[...blogId]/index.js`) | `getStaticProps` at build time (`src/pages/compare/`) |
-| Live after | The database write | The next build and deploy |
-| In `sitemap.xml` / `llms.txt` | No | Yes |
+| | AI blogs ("Discovery" articles) | Compare pages | Guides |
+| --- | --- | --- | --- |
+| Source of truth | MongoDB `Blog` collection (`models/BlogModel.js`) | Folders in `content/compare/<slug>/` | Folders in `content/guides/<slug>/` (`meta.json`, `body.html`, `llm.txt`) |
+| Created by | Signed-in users through the AI chat, then improved by batch AI routes | Committing a folder ([README](../README.md#compare-pages)) | Committing a folder |
+| Rendering | `getServerSideProps` on every request (`src/pages/blog/[...blogId]/index.js`) | `getStaticProps` at build time (`src/pages/compare/`) | `getStaticProps` at build time (`src/pages/guides/[slug]/`), reusing the compare article template |
+| Live after | The database write | The next build and deploy | The next build and deploy |
+| In `sitemap.xml` / `llms.txt` | No | Yes | Yes (`guideSitemapEntries`, `guideLlmsLines`) |
 
 ## Source map
 
@@ -26,6 +26,7 @@ Reviewed against commit `7cab049`. Everything here comes from the code. It descr
 | AI call helper | `askAi()` in `src/utils/utils.js` posts to `https://api.gtwy.ai/api/v2/model/chat/completion` with a `bridge_id` and a 3-minute timeout. |
 | AI response schemas | `src/utils/schema.js` (Joi), checked by `ValidateAiResponse()` in `src/utils/utils.js` |
 | Compare content engine | `src/lib/compareContent.js` (reads folders, heading ids, FAQ extraction, JSON-LD, optional `data.json`, `llms.txt`, `llms-full.txt`, `compare/index.json`, sitemap) |
+| Guide content engine | `src/lib/guideContent.js` (reads `content/guides/`, reuses compare helpers; sitemap and `llms.txt` lines). Per-guide plain text at `src/pages/guides/[slug]/llm.txt.js` |
 | Public URLs | `src/lib/site.js` `discoveryUrl()` → `https://viasocket.com/discovery/...` |
 | Mongo connection | `lib/mongoDb.js` at the repo root, not `src/lib`. The `@/` alias maps to `src/` (`jsconfig.json`). |
 | Auth | `src/middleware.js`, `src/auth.js`, `src/pages/auth/index.js`, `src/context/UserContext.js`, `src/utils/storageHelper.js` (`getProxyAuthToken`, `persistProxyAuthTokenFromSearch` for `proxy_auth_token` and `proxy_auth` query keys), `src/utils/authRedirect.js` (viasocket.com `/signup?redirect_to=/discovery/auth` when no token; **Go to panel** → `flow.viasocket.com` when a token is stored; not `/login`, which 307s to flow) |
@@ -75,6 +76,8 @@ All paths are under `/discovery/api`. "Gate" means `src/middleware.js` requires 
 | `gethistory` | GET | GET | AI thread history (msg91 proxy) |
 | `public-blogs`, `related-blogs/[blogId]` | GET | none | Read-only lists |
 | `integrations` | POST | none | Plugin details from DbDash and the recommendation service |
+
+DbDash plugin lookups (`getPluginsByName` in `src/services/integrationServices.js`) follow the `offset` cursor across pages and keep one row per name, preferring the row with `appslugname`. The plugins table holds stray per-name rows, so reading only the first page drops real apps (STATUS.md change log, 2026-12-09).
 | `suggestions` | POST | none | AI title suggestions |
 | `compare-blogs` | POST | none | AI comparison (`BRIDGE_ID_FOR_COMPARE`) |
 | `tags` | POST | none | AI merge of tags, parameters, and categories |
