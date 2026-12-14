@@ -1,4 +1,4 @@
-**Plan:** Not supplied · **Last updated:** 2026-12-13 · **Reviewed up to commit:** `0e9bccd`
+**Plan:** Not supplied · **Last updated:** 2026-12-14 · **Reviewed up to commit:** `0e9bccd`
 
 ## Legend
 
@@ -76,7 +76,9 @@ These are in the tree and were not named by a plan. Built code that this pass di
 
 ## Change log
 
+- 2026-12-14 · Claude · Browser-hour FAQ range on `browserbase-vs-steel-vs-hyperbrowser` now starts at $0.06 (Browser Use). · Compare articles on disk; status unchanged 🟡
 - 2026-12-13 · Claude (docs refresh) · Docs only: guides and DbDash plugin paging added to `docs/architecture.md` and the AGENTS.md task map; `docs/maintenance.md` reviewed revision moved to `0e9bccd`. Reviewed up to `0e9bccd`. · no row changes
+- 2026-12-12 · Claude · Compare page `browserbase-vs-steel-vs-hyperbrowser` adds Browser Use as a fourth tool (glance card, feature and pricing columns, review, choose, FAQ, sources) in `body.html` and `llm.txt`; `meta.json` title, description and `dateModified` updated. Content only. Reviewed up to `0e9bccd`. · Compare articles on disk; status unchanged 🟡
 - 2026-12-09 · Claude · Blog app icons: `getPluginsByName` now follows DbDash `offset` paging and keeps one row per name (preferring the real plugin row with `appslugname`); `getIntegrations` skips rows without `appslugname`. The plugins table holds hundreds of stray per-name rows, so Clipy's real row fell past the first 200-row page and its heading showed the puzzle placeholder (#186 did not fix this). Reviewed up to `0fdbfad`. · Blog page row; status unchanged 🟡
 - 2026-12-04 · claude agent · Upgraded Next.js 14.2.10 → 15.5.29 and mongoose 8.6.1 → 8.24.12 (with `@next/env` and `eslint-config-next`). Build, lint, and a route-by-route comparison against the Next 14 build matched; write and signed-in flows were not exercised. The Dockerfile moved from Node 18.17 to Node 22, because Next 15 needs 18.18 or newer. Also recorded commit `23bbcad`: in-depth reviews no longer crash for an app named "Constructor". Reviewed up to `23bbcad`. · Blog page notes; no status emoji change
 - 2026-12-04 · claude agent · Merged compare PRs #180, #181, #182: four new compare pages with logos, fourteen refreshed. No conflicts. Reviewed up to `ad1b953`. · Compare articles on disk count
