@@ -118,7 +118,7 @@ A: Steel, yes: its browser server is Apache-2.0 and runs from Docker. Browserbas
 Q: Do they support MCP?
 A: Yes. Browserbase has a hosted MCP server, Steel publishes one on GitHub, and Hyperbrowser's runs locally with npx. Browser Use offers hosted and local MCP.
 Q: How much does a browser hour cost?
-A: About $0.10 to $0.12 at entry level: Browserbase charges $0.12 past the Developer plan's hours, Steel $0.10 on Launch and Hyperbrowser 100 credits ($0.10). At 1,000 hours a month that is about $128, $100 and $100. Browser Use charges $0.06, about $60 for 1,000 hours, before traffic.
+A: About $0.06 to $0.12 at entry level: Browserbase charges $0.12 past the Developer plan's hours, Steel $0.10 on Launch and Hyperbrowser 100 credits ($0.10). At 1,000 hours a month that is about $128, $100 and $100. Browser Use charges $0.06, about $60 for 1,000 hours, before traffic.
 Q: Is Browser Use enterprise ready?
 A: It lists SOC 2 Type II, a self-serve US HIPAA BAA and a DPA. Enterprise agreements add on-prem deployment, custom SLAs and dedicated support.
 
