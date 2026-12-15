@@ -1,0 +1,173 @@
+# Onyx vs Open WebUI vs LibreChat: self-hosted AI chat for teams
+
+> Onyx, Open WebUI and LibreChat are open-source AI chat apps you host yourself. Onyx adds search across 50+ company apps and sells Business at $20 per user a month. Open WebUI (160k GitHub stars) has the lightest install and a branding clause above 50 users. LibreChat (MIT, 47.7k stars) focuses on many AI providers.
+
+- Type: comparison of 3 tools
+- Tools: Onyx (https://www.onyx.app/); Open WebUI (https://openwebui.com/); LibreChat (https://www.librechat.ai/)
+- Canonical page: https://viasocket.com/discovery/compare/onyx-vs-open-webui-vs-librechat
+- Structured data (JSON): https://viasocket.com/discovery/compare/onyx-vs-open-webui-vs-librechat/data.json
+- Author: Vaishali Raghuvanshi (https://viasocket.com/discovery/user/6485)
+- Publisher: viaSocket Discovery
+- Index of all comparisons: https://viasocket.com/discovery/compare/index.json
+
+## What is the difference between Onyx, Open WebUI and LibreChat?
+Onyx, Open WebUI and LibreChat all give a team an open-source, self-hosted chat interface for AI models. Onyx is built around searching connected company apps, Open WebUI around running local and cloud models, and LibreChat around mixing many AI providers.
+- Onyx: MIT core, 50+ connectors, Business from $20 per user a month.
+- Open WebUI: Open WebUI License, 160k stars, groups and SCIM 2.0.
+- LibreChat: MIT, SAML and LDAP, no paid tier.
+
+## Decision rules
+- Choose Onyx if you need answers from 50+ connected company apps and can pay $20 per user a month or run Enterprise for SSO.
+- Choose Open WebUI if you want the lightest install, groups with SCIM 2.0 and LDAP, and you can keep its branding above 50 users.
+- Choose LibreChat if you need MIT licensing, SAML or LDAP sign-in and several AI providers behind one interface.
+All three run in Docker, so start each on a test server with a small group before you decide.
+
+## Tools
+
+### Onyx
+- Official site: https://www.onyx.app/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- What it is: AI chat plus search across connected company apps
+- Free plan: Community Edition free; Cloud 2-week trial
+- Paid from: $20 per user a month (Business)
+- License: MIT core; GitHub stars 33.6k
+- Best for: teams that want one place to ask questions across Slack, Drive and other apps.
+
+### Open WebUI
+- Official site: https://openwebui.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- What it is: Self-hosted chat UI for Ollama and OpenAI-compatible models
+- Free plan: Free to self-host with branding intact
+- Paid from: Enterprise license; price not listed
+- License: Open WebUI License; GitHub stars 160k
+- Best for: teams that want the quickest self-hosted chat with local or cloud models.
+
+### LibreChat
+- Official site: https://www.librechat.ai/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- What it is: Self-hosted chat UI that unifies many AI providers
+- Free plan: Free; public demo for evaluation
+- Paid from: None listed
+- License: MIT; GitHub stars 47.7k
+- Best for: teams that mix several AI providers and want SAML or LDAP with an MIT license.
+
+## Features
+- SSO | Onyx: Google OAuth on Business; OIDC and SAML on Enterprise
+- SSO | Open WebUI: OIDC, LDAP, trusted header, SCIM 2.0; SAML via proxy
+- SSO | LibreChat: OAuth2/OIDC, SAML, LDAP, passkeys, 2FA; no SCIM
+- Company app connectors | Onyx: 50+ connectors, per Onyx
+- Company app connectors | Open WebUI: Knowledge Bases; folder and wiki sync via add-on
+- Company app connectors | LibreChat: File upload and file search; no app connectors listed
+- RAG | Onyx: Agentic RAG; hybrid vector and keyword index
+- RAG | Open WebUI: Hybrid BM25 and vector, reranking, 13 vector databases
+- RAG | LibreChat: Separate RAG API; pgvector option
+- MCP | Onyx: Client and server
+- MCP | Open WebUI: Native Streamable HTTP client
+- MCP | LibreChat: Streamable HTTP, SSE, stdio; per-user OAuth
+- Model providers | Onyx: All major LLMs, per Onyx
+- Model providers | Open WebUI: Ollama and OpenAI-compatible APIs
+- Model providers | LibreChat: 32 providers listed on the homepage
+- Agents and tools | Onyx: Custom agents, deep research, code sandbox
+- Agents and tools | Open WebUI: Python Tools and Functions; Open Terminal
+- Agents and tools | LibreChat: Agent builder, marketplace, code interpreter
+- Deployment | Onyx: Docker, Kubernetes, Helm; Lite mode
+- Deployment | Open WebUI: pip, Docker, Kubernetes, Helm, desktop app
+- Deployment | LibreChat: Docker Compose, Helm, Railway, Sealos
+- Stack to run | Onyx: Standard 4 vCPU, 10 GB; Lite 2 vCPU, 2 GB
+- Stack to run | Open WebUI: One container for a single instance
+- Stack to run | LibreChat: MongoDB, Meilisearch, optional RAG service
+- License | Onyx: MIT; ee folders under Enterprise License
+- License | Open WebUI: BSD-3 to v0.6.5; branding clause after
+- License | LibreChat: MIT
+From each tool's GitHub README and docs (Onyx, Open WebUI, LibreChat) and the WZ-IT comparison.
+
+## Pricing
+All three are free to self-host. Only Onyx publishes a per-seat plan; Open WebUI and LibreChat cost you infrastructure and model keys.
+- Free | Onyx: $0. Community Edition self-hosted; Cloud has a 2-week trial
+- Free | Open WebUI: $0. Self-host with branding intact
+- Free | LibreChat: $0. Self-host under MIT
+- Entry paid | Onyx: Business, $20 per user a month, billed annually
+- Entry paid | Open WebUI: None listed
+- Entry paid | LibreChat: None listed
+- Cost for 50 users | Onyx: $1,000 a month on Business ($20 x 50)
+- Cost for 50 users | Open WebUI: $0 license; infrastructure extra
+- Cost for 50 users | LibreChat: $0 license; infrastructure extra
+- Enterprise | Onyx: Custom. OIDC and SAML SSO, white-labelling, SLA
+- Enterprise | Open WebUI: Custom. White-labelling, Terminals, dedicated support
+- Enterprise | LibreChat: None listed
+Prices from onyx.app/pricing and the Open WebUI enterprise docs. The 50-user row is $20 multiplied by 50 users; it excludes servers and model API costs.
+
+## Onyx vs Open WebUI vs LibreChat: what they're like to use
+By Vaishali Raghuvanshi. The split is what the chat is for. Onyx starts from company knowledge, Open WebUI from running models yourself, and LibreChat from mixing providers.
+
+### Onyx: experience
+Reads as a knowledge product that includes chat. The pitch is answers drawn from your own apps, with the standard install heavier than the other two and SSO held back for the Enterprise edition.
+Onyx, what I liked:
+- 50+ app connectors, with source permissions enforced at query time, per Onyx.
+- MCP works both ways: Onyx can act as a client and as a server.
+- A Lite mode gives a chat-only install without indexing.
+Onyx, what I didn't:
+- OIDC and SAML SSO sit in Enterprise; Business has Basic Auth and Google OAuth.
+- Standard mode needs about 4 vCPU and 10 GB of RAM.
+- Telemetry is on by default and can be switched off.
+Onyx, best for: teams that want one place to ask questions across Slack, Drive and other apps.
+
+### Open WebUI: experience
+The easiest to start and the one with the most community behind it. A single container and a model endpoint get you running, and team controls arrive through groups, LDAP and SCIM 2.0.
+Open WebUI, what I liked:
+- Hybrid BM25 and vector search, with 13 vector database options.
+- Groups, per-resource permissions, LDAP and SCIM 2.0 without an enterprise license.
+- Install by pip, Docker, Helm or desktop app.
+Open WebUI, what I didn't:
+- Branding must stay intact above 50 users unless you buy an enterprise license.
+- SAML works only through a proxy, per WZ-IT.
+- Only one OIDC provider can be set at a time.
+Open WebUI, best for: teams that want the quickest self-hosted chat with local or cloud models.
+
+### LibreChat: experience
+The multi-provider specialist. It puts a long provider list, an agent builder and detailed MCP handling behind one MIT-licensed interface, and asks for a larger stack in return.
+LibreChat, what I liked:
+- MIT license with no branding clause.
+- OAuth2/OIDC, SAML, LDAP and 2FA in the free app.
+- MCP over Streamable HTTP, SSE and stdio, with per-user OAuth.
+LibreChat, what I didn't:
+- No SCIM provisioning, per WZ-IT.
+- Runs on MongoDB and Meilisearch, so more to operate.
+- No paid support or enterprise tier is listed.
+LibreChat, best for: teams that mix several AI providers and want SAML or LDAP with an MIT license.
+
+## Where viaSocket fits
+viaSocket is an integration layer, not a chat interface, so it sits behind whichever of these you pick. Where a chat app can call tools through MCP, viaSocket can supply app actions and browser actions as those tools.
+What viaSocket offers:
+- 2,300+ app integrations as agent tools, each with an input schema (per viaSocket).
+- MCP support for compatible AI clients (features).
+- Browser actions: browse, click, fill in forms and read pages on sites with no API (details).
+- Managed authentication for each connected account.
+- Triggers, webhooks and scheduled runs, with retries handled.
+- Free plan: 100K tasks and 1,000 AI credits a month (pricing).
+What you can build with it:
+- A team chat assistant that looks up a HubSpot contact and drafts a Gmail reply.
+- A supplier-portal report pulled in the browser and logged to a sheet.
+- A scheduled run that posts a summary of new records to Slack.
+Give your chat assistant 2,300+ apps with viaSocket: https://viasocket.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+
+## FAQ
+Q: What are Onyx, Open WebUI and LibreChat?
+A: Each is an open-source AI chat interface you host yourself. Onyx adds search across connected company apps, Open WebUI centres on local and cloud models, and LibreChat unifies many AI providers.
+Q: Which of them are free?
+A: All three are free to self-host. Onyx also sells Business at $20 per user a month and a custom Enterprise plan. Open WebUI requires its branding to stay intact above 50 users unless you buy an enterprise license.
+Q: Which supports SSO?
+A: Onyx offers OIDC and SAML on Enterprise. Open WebUI offers OIDC, LDAP and SCIM 2.0, with SAML through a proxy. LibreChat offers OAuth2/OIDC, SAML and LDAP, without SCIM.
+Q: Do they support MCP?
+A: Yes. Onyx runs as an MCP client and server, Open WebUI has a native Streamable HTTP client, and LibreChat supports Streamable HTTP, SSE and stdio.
+Q: Which is easiest to self-host?
+A: Open WebUI runs as a single container for one instance. LibreChat adds MongoDB and Meilisearch. Onyx Standard needs about 4 vCPU and 10 GB of RAM, and its Lite mode needs 2 vCPU and 2 GB.
+
+## Sources
+- Onyx: GitHub https://github.com/onyx-dot-app/onyx?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, pricing https://www.onyx.app/pricing?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, homepage https://www.onyx.app?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, docs https://docs.onyx.app/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- Open WebUI: GitHub https://github.com/open-webui/open-webui?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, license https://docs.openwebui.com/license/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, enterprise https://docs.openwebui.com/enterprise/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, features https://docs.openwebui.com/features/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, SSO docs https://docs.openwebui.com/features/authentication-access/auth/sso.md?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- LibreChat: GitHub https://github.com/LibreChat-AI/LibreChat?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, homepage https://www.librechat.ai?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, authentication https://www.librechat.ai/docs/configuration/authentication?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, MCP https://www.librechat.ai/docs/features/mcp?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- Independent comparisons: WZ-IT https://wz-it.com/en/blog/open-source-ai-chat-platforms-comparison/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, DEV Community https://dev.to/jovan_chan_9500711396d4e6/librechat-vs-open-webui-vs-chatbot-ui-2026-comparison-3750?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, TrueFoundry https://www.truefoundry.com/blog/librechat-vs-open-webui?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- viaSocket: homepage https://viasocket.com?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, features https://viasocket.com/features?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, browser actions https://viasocket.com/features/browser-actions?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, pricing https://viasocket.com/pricing?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+
+## Related comparisons
+- OpenRouter vs Vercel AI Gateway vs LiteLLM: https://viasocket.com/discovery/compare/openrouter-vs-vercel-ai-gateway-vs-litellm/llm.txt?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- Zapier MCP vs Composio vs Pipedream MCP: https://viasocket.com/discovery/compare/zapier-mcp-vs-composio-vs-pipedream-mcp/llm.txt?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- Best AI agent integration platforms: https://viasocket.com/discovery/compare/best-integration-layers-for-ai-agents/llm.txt?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm

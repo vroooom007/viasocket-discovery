@@ -1,0 +1,11 @@
+{
+  "title": "Docker MCP Gateway vs MCPJungle vs ContextForge",
+  "description": "All three are free, open-source MCP gateways: Docker MCP Gateway runs servers in containers, MCPJungle is minimal, ContextForge adds SSO and RBAC.",
+  "canonical": "https://viasocket.com/discovery/compare/docker-mcp-gateway-vs-mcpjungle-vs-contextforge",
+  "authorId": 92927,
+  "authorName": "Ragini Mahobiya",
+  "publishedAt": "2026-12-02",
+  "category": "Compare",
+  "h1": "Docker MCP Gateway vs MCPJungle vs ContextForge: self-hosted MCP gateways for teams",
+  "readMinutes": 6
+}
