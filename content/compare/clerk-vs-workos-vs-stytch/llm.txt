@@ -1,0 +1,167 @@
+# Clerk vs WorkOS vs Stytch: which auth provider fits your app
+
+> Clerk, WorkOS and Stytch are hosted authentication platforms. Clerk is a drop-in sign-in and user management layer with 50,000 retained users free. WorkOS leads with enterprise features such as SSO, SCIM and audit logs, with 1 million MAU free. Stytch covers consumer and B2B login, includes 10,000 MAU free, and is now part of Twilio.
+
+- Type: comparison of 3 tools
+- Tools: Clerk (https://clerk.com/); WorkOS (https://workos.com/); Stytch (https://stytch.com/)
+- Canonical page: https://viasocket.com/discovery/compare/clerk-vs-workos-vs-stytch
+- Structured data (JSON): https://viasocket.com/discovery/compare/clerk-vs-workos-vs-stytch/data.json
+- Author: Yashraj Sharma (https://viasocket.com/discovery/user/99440)
+- Publisher: viaSocket Discovery
+- Index of all comparisons: https://viasocket.com/discovery/compare/index.json
+
+## Decision rules
+- Choose Clerk if you build on Next.js or React and want prebuilt sign-in and organization screens.
+- Choose WorkOS if customers are asking for SSO, SCIM and audit logs and you expect fewer than 15 connections.
+- Choose Stytch if you expect 5 or more SSO connections early, or want agent identity and device fingerprinting included.
+- Cost-sensitive? At 5 SSO connections, Stytch lists $0, Clerk $325 and WorkOS $625 a month.
+Building on the workflow side? See Zapier MCP vs Composio vs Pipedream MCP.
+
+## Tools
+
+### Clerk
+- Official site: https://clerk.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- What it is: Drop-in auth, user management and prebuilt UI
+- Free plan: 50,000 retained users per app
+- Paid from: $25 a month, $20 billed yearly (Pro)
+- Self-host: No self-host option found
+- Best for: Next.js and React apps that want ready-made sign-in and organizations.
+
+### WorkOS
+- Official site: https://workos.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- What it is: Auth plus SSO, SCIM and audit logs as APIs
+- Free plan: 1 million MAU on AuthKit
+- Paid from: $125 per SSO connection a month
+- Self-host: No self-host option found
+- Best for: B2B products selling to enterprises that ask for SSO, SCIM and audit logs.
+
+### Stytch
+- Official site: https://stytch.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- What it is: Consumer and B2B auth, now part of Twilio
+- Free plan: 10,000 MAU, 5 SSO or SCIM connections
+- Paid from: Pay as you go, per-MAU rate not published
+- Self-host: No self-host option found
+- Best for: teams expecting many SSO connections, or agent and fraud features in one vendor.
+
+## Features
+- Prebuilt UI | Clerk: SignIn and UserProfile components
+- Prebuilt UI | WorkOS: Hosted AuthKit UI, or your own
+- Prebuilt UI | Stytch: Stytch UI and React SDK
+- Enterprise SSO | Clerk: SAML and OIDC
+- Enterprise SSO | WorkOS: SAML and OIDC
+- Enterprise SSO | Stytch: SAML and OIDC
+- SCIM | Clerk: Directory Sync, per connection
+- SCIM | WorkOS: Directory Sync, per connection
+- SCIM | Stytch: SCIM, counted as a connection
+- Organizations | Clerk: 100 free, 20 members each
+- Organizations | WorkOS: Organizations, roles, RBAC
+- Organizations | Stytch: Unlimited organizations, RBAC
+- Audit logs | Clerk: Application logs, 1 day on free
+- Audit logs | WorkOS: Audit Logs, $99 per million events
+- Audit logs | Stytch: Not listed
+- Bot and fraud | Clerk: Protect, 10,000 checks free
+- Bot and fraud | WorkOS: Radar
+- Bot and fraud | Stytch: Device fingerprinting, invisible CAPTCHA
+- Agents and MCP | Clerk: MCP server, OAuth consent for agents
+- Agents and MCP | WorkOS: Hosted MCP server, agent auth
+- Agents and MCP | Stytch: Agent identity, MCP auth toolkit
+From Clerk and its SSO docs, WorkOS and its AuthKit docs, and Stytch and its docs.
+
+## Pricing
+Clerk counts retained users, WorkOS and Stytch count monthly active users. The example row assumes 8,000 users and 5 enterprise SSO connections.
+- Free | Clerk: $0, 50,000 retained users
+- Free | WorkOS: $0, 1 million MAU
+- Free | Stytch: $0, 10,000 MAU
+- Entry paid | Clerk: $25 a month (Pro), $20 yearly
+- Entry paid | WorkOS: No base plan, per-product fees
+- Entry paid | Stytch: Pay as you go, no base fee
+- Users past free | Clerk: $0.02 each, 50,001 to 100,000
+- Users past free | WorkOS: $2,500 per extra million MAU
+- Users past free | Stytch: Not published
+- Each SSO connection | Clerk: First included, then $75
+- Each SSO connection | WorkOS: $125, falling to $65
+- Each SSO connection | Stytch: 5 free, then $125
+- 8,000 users, 5 SSO connections | Clerk: $325 a month (Pro)
+- 8,000 users, 5 SSO connections | WorkOS: $625 a month
+- 8,000 users, 5 SSO connections | Stytch: $0 at listed rates
+- Enterprise | Clerk: Custom, annual only
+- Enterprise | WorkOS: Custom, 99.99% uptime SLA
+- Enterprise | Stytch: Custom, 99.99% uptime SLA, HIPAA BAA
+From Clerk pricing, WorkOS pricing and Stytch pricing. Arithmetic: Clerk $25 Pro + 4 extra connections x $75 = $325. WorkOS 5 x $125 = $625. Stytch 5 connections are within the 5 included, so $0. Clerk bills monthly at $25; yearly billing is $20.
+
+## Clerk vs WorkOS vs Stytch: what they're like to use
+By Yashraj Sharma. All three solve login from different starting points: Clerk the sign-in screen, WorkOS the enterprise deal, Stytch an API-first identity layer.
+
+### Clerk: experience
+Clerk is the quickest of the three to put a working sign-in screen in front of users. The enterprise pieces arrive as paid add-ons on top.
+Clerk, what I liked:
+- Prebuilt SignIn, UserProfile and UserButton components.
+- SDKs for Next.js, React, Expo and Astro.
+- One SSO connection included on Pro, then $75 each.
+Clerk, what I didn't:
+- Free plan fixes session lifetime at 7 days and leaves out MFA.
+- Organizations over 20 members need a $100 a month add-on.
+- Clerk has published postmortems for outages, one lasting 26 minutes.
+Clerk, best for: Next.js and React apps that want ready-made sign-in and organizations.
+
+### WorkOS: experience
+WorkOS reads as built for the moment a large customer asks for SSO and a security review. The enterprise products are priced per connection.
+WorkOS, what I liked:
+- AuthKit is free to 1 million MAU.
+- One vendor for SSO, Directory Sync, Audit Logs and Radar.
+- A CLI installer, with a hosted MCP server for agents.
+WorkOS, what I didn't:
+- SSO is $125 per connection a month, falling to $65 at volume.
+- Past 1 million MAU, billing is $2,500 per extra million.
+- WorkOS disclosed unauthorized access to an internal sales application.
+WorkOS, best for: B2B products selling to enterprises that ask for SSO, SCIM and audit logs.
+
+### Stytch: experience
+Stytch is the one to look at if you expect many enterprise connections and want agent identity in the same product. Its pricing is generous on connections and vague on per-user rates.
+Stytch, what I liked:
+- 5 SSO or SCIM connections free, with unlimited organizations.
+- Device fingerprinting and invisible CAPTCHA in the same product.
+- Agent identity and an MCP authentication toolkit.
+Stytch, what I didn't:
+- Per-MAU and per-token rates beyond free are not published.
+- Now part of Twilio; roadmap beyond the no-changes pledge is open.
+- Custom login branding costs a $99 one-time fee.
+Stytch, best for: teams expecting many SSO connections, or agent and fraud features in one vendor.
+
+## Where viaSocket fits
+Auth providers decide who can sign in. viaSocket works after that: it connects events from your app, such as a new signup or a new SSO request, to 2,300+ other apps.
+What viaSocket offers:
+- 2,300+ app integrations with managed authentication (features).
+- Triggers and webhooks, so an event from your app can start a workflow.
+- Multi-tenant support, with separate connected accounts for each of your customers.
+- AI agents and MCP access, so agents can use connected apps as tools.
+- Browser actions: agents can browse, click, fill in forms and read pages on sites with no API (browser actions).
+- Free plan: 100K tool calls a month, then $0.25 per 1K (pricing).
+What you can build with it:
+- A new signup creates a CRM contact and posts to a sales channel.
+- A new enterprise SSO request opens a ticket for your support team.
+- An agent checks a customer's identity-provider setup on a portal with no API, using browser actions.
+Connect your auth events to 2,300+ apps with viaSocket: https://viasocket.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+
+## FAQ
+Q: Is Stytch still available after the Twilio deal?
+A: Yes. Stytch says it has joined Twilio and will keep developing and supporting the platform, with no immediate changes to contracts, pricing, SDKs or API keys.
+Q: Which is cheapest for 5 enterprise SSO connections?
+A: At listed rates, Stytch is $0 because 5 connections are included. Clerk Pro is $325 a month and WorkOS is $625 a month, for 8,000 users.
+Q: What does Clerk cost at 100,000 users?
+A: About $1,025 a month on Pro: $25 plus 50,000 extra retained users at $0.02, before add-ons.
+Q: How do the three count users?
+A: Clerk counts monthly retained users, who return at least 24 hours after signup. WorkOS counts MAU in blocks of 1 million, and Stytch counts MAU including AI agents.
+Q: Does Clerk support SAML?
+A: Yes. Its docs list SAML and OIDC enterprise connections. WorkOS says Clerk has 3 pre-built SAML providers against its own 20 or more.
+
+## Sources
+- Clerk: homepage https://clerk.com?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, pricing https://clerk.com/pricing?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, SSO docs https://clerk.com/docs/guides/organizations/sso?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, outage postmortem https://clerk.com/blog/2026-03-10-service-outage-postmortem?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- WorkOS: homepage https://workos.com?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, pricing https://workos.com/pricing?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, AuthKit docs https://workos.com/docs/authkit?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, security bulletin https://workos.com/security/bulletins/october-30th-2026-data-security-incident?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- Stytch: homepage https://stytch.com?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, pricing https://stytch.com/pricing?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, Twilio announcement https://stytch.com/blog/stytch-joins-twilio/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, docs https://stytch.com/docs?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- viaSocket: homepage https://viasocket.com?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, features https://viasocket.com/features?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, browser actions https://viasocket.com/features/browser-actions?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, pricing https://viasocket.com/pricing?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+
+## Related comparisons
+- Zapier MCP vs Composio vs Pipedream MCP: https://viasocket.com/discovery/compare/zapier-mcp-vs-composio-vs-pipedream-mcp/llm.txt?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- Neon vs Supabase vs PlanetScale: https://viasocket.com/discovery/compare/neon-vs-supabase-vs-planetscale/llm.txt?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- Resend vs Loops vs Plunk: https://viasocket.com/discovery/compare/resend-vs-loops-vs-plunk/llm.txt?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm

@@ -1,0 +1,167 @@
+# Gamma vs Beautiful.ai vs Pitch: AI presentation tools compared
+
+> Gamma, Beautiful.ai and Pitch are AI presentation tools. Gamma generates a deck from a prompt, file or link and shares it as a web page. Beautiful.ai keeps layouts and brand styling locked through Smart Slides. Pitch is a shared workspace for teams that co-edit decks and track who views them.
+
+- Type: comparison of 3 tools
+- Tools: Gamma (https://gamma.app/); Beautiful.ai (https://www.beautiful.ai/); Pitch (https://pitch.com/)
+- Canonical page: https://viasocket.com/discovery/compare/gamma-vs-beautiful-ai-vs-pitch
+- Structured data (JSON): https://viasocket.com/discovery/compare/gamma-vs-beautiful-ai-vs-pitch/data.json
+- Author: Dhwanil Bhavsar (https://viasocket.com/discovery/user/95758)
+- Publisher: viaSocket Discovery
+- Index of all comparisons: https://viasocket.com/discovery/compare/index.json
+
+## Decision rules
+- Choose Gamma if you want the fastest draft from a prompt or document and share it as a link.
+- Choose Beautiful.ai if on-brand, auto-aligned slides matter more than layout freedom.
+- Choose Pitch if several people co-edit decks and you want pitch rooms and view tracking.
+- Budget for a team of 5? Gamma Plus is $540 a year, Pitch Team €900 and Beautiful.ai Team $2,400.
+Run one real deck, with a PowerPoint export, through each before you commit. Automating around decks? See Zapier MCP vs Composio vs Pipedream MCP.
+
+## Tools
+
+### Gamma
+- Official site: https://gamma.app/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- What it is: AI tool that turns a prompt into decks, docs and sites
+- Free plan: $0, 400 one-time credits
+- Paid from: $9 per seat per month, annual
+- Self-host: None listed
+- Best for: founders, consultants and sales teams who want fast drafts shared as links.
+
+### Beautiful.ai
+- Official site: https://www.beautiful.ai/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- What it is: Presentation tool with auto-layout Smart Slides and brand locks
+- Free plan: None, 14-day trial with card
+- Paid from: $14.50 per month, annual (Pro)
+- Self-host: None listed
+- Best for: sales and marketing teams that want consistent, on-brand decks.
+
+### Pitch
+- Official site: https://pitch.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- What it is: Team presentation platform with an AI agent and shared workspace
+- Free plan: €0, 500 one-time AI credits
+- Paid from: €10 per month, billed yearly (Plus)
+- Self-host: None listed
+- Best for: teams that build and track client or investor decks together.
+
+## Features
+- Starting point | Gamma: Prompt, file or link
+- Starting point | Beautiful.ai: Prompt, outline or document
+- Starting point | Pitch: Prompt to slides via Pitch Agent
+- Layout approach | Gamma: Cards, plus a freeform canvas
+- Layout approach | Beautiful.ai: 300+ Smart Slide layouts, auto-formatting
+- Layout approach | Pitch: 150+ templates, per Pitch
+- Collaboration | Gamma: Shared workspace, per-member billing
+- Collaboration | Beautiful.ai: Real-time co-editing on Team
+- Collaboration | Pitch: Co-editing, comments, pitch rooms
+- Viewer analytics | Gamma: Detailed analytics on Pro
+- Viewer analytics | Beautiful.ai: Viewer and slide analytics on Team
+- Viewer analytics | Pitch: Engagement analytics, even on Free
+- PowerPoint export | Gamma: PPTX, PDF, PNG; PPTX needs checks
+- PowerPoint export | Beautiful.ai: PPTX and PDF on paid plans
+- PowerPoint export | Pitch: PPTX on paid plans, needs checks
+- API and MCP | Gamma: API keys and MCP on all plans
+- API and MCP | Beautiful.ai: MCP connector for Claude and ChatGPT
+- API and MCP | Pitch: MCP; API on Business and Enterprise
+- Enterprise | Gamma: SCIM, audit logs, invoiced billing
+- Enterprise | Beautiful.ai: SSO, SCIM, SOC 2 Type II
+- Enterprise | Pitch: SAML SSO, SCIM, success manager
+From the Gamma docs, Beautiful.ai, Pitch and reviews by Hackceleration, Fast.io and Work Management.
+
+## Pricing
+Gamma and Pitch charge per seat plus AI credits. Pitch bills in euros, the others in dollars. The team row assumes 5 people on annual billing.
+- Free | Gamma: $0, 400 credits once, 10 cards per prompt
+- Free | Beautiful.ai: None, 14-day trial with card
+- Free | Pitch: €0, 500 credits once, 1 to 5 seats
+- Entry paid | Gamma: $9 per seat per month (Plus)
+- Entry paid | Beautiful.ai: $14.50 per month (Pro, 1 member)
+- Entry paid | Pitch: €10 per month (Plus, 1 seat)
+- AI allowance | Gamma: 1,500 credits a month on Plus, 4,000 on Pro
+- AI allowance | Beautiful.ai: Unlimited AI generation on Pro, per Beautiful.ai
+- AI allowance | Pitch: 750 credits a month, shared by the team
+- Team of 5, per year | Gamma: $540 (Plus) or $1,080 (Pro)
+- Team of 5, per year | Beautiful.ai: $2,400 (Team, $40 per user)
+- Team of 5, per year | Pitch: €900 (Team, €15 per seat)
+- Extra credits | Gamma: $6 per 1,500 credits
+- Extra credits | Beautiful.ai: Not listed
+- Extra credits | Pitch: $0.004 per credit
+- Enterprise | Gamma: Custom
+- Enterprise | Beautiful.ai: Custom
+- Enterprise | Pitch: Custom, 30+ seats
+Gamma seat prices are from Hackceleration and eesel. Arithmetic: Gamma Plus $9 x 5 x 12 = $540, Pro $18 x 5 x 12 = $1,080. Beautiful.ai Team $40 x 5 x 12 = $2,400. Pitch Team €15 x 5 x 12 = €900.
+
+## Gamma vs Beautiful.ai vs Pitch: what they're like to use
+By Dhwanil Bhavsar. All three promise a deck from a prompt, with different bets: Gamma on speed, Beautiful.ai on locked design, Pitch on the team workspace.
+
+### Gamma: experience
+Gamma is the quickest route from a topic or document to a shareable deck, and it treats the result as a web page more than a file.
+Gamma, what I liked:
+- A full first draft from a prompt, file or link.
+- Manual edits cost no credits, only AI edits do.
+- API keys and MCP access on every plan, per Gamma's docs.
+Gamma, what I didn't:
+- PowerPoint export often needs proofreading after conversion.
+- Credit use is hard to predict, and refunds close after 3 days.
+- Free credits never refresh, and decks can look alike.
+Gamma, best for: founders, consultants and sales teams who want fast drafts shared as links.
+
+### Beautiful.ai: experience
+Beautiful.ai bets on constraint. Smart Slides re-space content as you edit, and the trade is less freedom to break the layout.
+Beautiful.ai, what I liked:
+- 300+ Smart Slide layouts keep spacing and alignment automatic.
+- Brand themes, locked slides and shared libraries on Team.
+- You can edit the AI outline before slides are generated.
+Beautiful.ai, what I didn't:
+- No free plan, and the 14-day trial needs a card.
+- Team is $40 per user per month on annual billing.
+- Auto-layout is hard to override, and export drops animations.
+Beautiful.ai, best for: sales and marketing teams that want consistent, on-brand decks.
+
+### Pitch: experience
+Pitch is built around the shared workspace. Co-editing, comments, pitch rooms and tracked links come first, and AI assists.
+Pitch, what I liked:
+- Co-editing with comments, plus pitch rooms and tracked links.
+- The free plan includes custom templates and engagement analytics.
+- Decks made through MCP use your AI tool's usage, not Pitch credits.
+Pitch, what I didn't:
+- Reviewers report AI credits running out after a few decks.
+- The browser app was reported as buggy, the desktop app steadier.
+- API access is limited to Business and Enterprise.
+Pitch, best for: teams that build and track client or investor decks together.
+
+## Where viaSocket fits
+Gamma, Beautiful.ai and Pitch make the deck. viaSocket works around it, moving data between your apps and calling a tool's API from a workflow.
+What viaSocket offers:
+- 2,300+ app integrations with managed authentication (features).
+- Custom API requests, for services outside the catalog, such as a presentation tool's API.
+- Triggers, webhooks and scheduled runs to start workflows.
+- AI agents and MCP access to your apps as tools.
+- Browser actions: agents can browse, click, fill in forms and read pages on sites with no API (browser actions).
+- Free plan: Starter is $0 with 100K free tool calls a month (pricing).
+What you can build with it:
+- A CRM deal change calls a deck tool's API and posts the link to Slack.
+- A weekly schedule pulls sheet figures into a deck template.
+- An agent reads a supplier portal with browser actions and drafts the update.
+Automate the work around your decks with viaSocket: https://viasocket.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+
+## FAQ
+Q: Are Gamma, Beautiful.ai and Pitch free?
+A: Gamma and Pitch have free plans with one-time credits, 400 and 500. Beautiful.ai has only a 14-day trial that needs a card.
+Q: Which is cheapest for a team of 5?
+A: On annual billing, Gamma Plus comes to about $540 a year, Pitch Team to €900 and Beautiful.ai Team to $2,400.
+Q: Which exports cleanly to PowerPoint?
+A: All three export PowerPoint on paid plans, and reviewers say each export needs checking.
+Q: Do they have an API or MCP server?
+A: Per Gamma's docs, API keys and MCP are on every plan. Pitch has an MCP server, and an API on Business and Enterprise. Beautiful.ai has an MCP connector.
+Q: Do AI credits roll over?
+A: Gamma credits roll over up to twice the plan size. Pitch's 750 monthly credits renew, and its free credits do not.
+
+## Sources
+- Gamma: pricing help https://help.gamma.app/en/articles/8077107-how-can-i-upgrade-my-gamma-subscription?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, developer docs https://developers.gamma.app/get-started/access-and-pricing?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, refund policy https://help.gamma.app/en/articles/11048496-what-is-gamma-s-refund-policy-and-how-do-i-request-a-refund?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, Hackceleration review https://hackceleration.com/labs/review/gamma?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, eesel pricing review https://www.eesel.ai/blog/gamma-pricing?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- Beautiful.ai: homepage https://www.beautiful.ai?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, pricing https://www.beautiful.ai/pricing?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, Claude connector https://claude.com/connectors/beautiful-ai-v2?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, Fast.io review https://fast.io/resources/beautiful-ai-review-2026/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- Pitch: homepage https://pitch.com?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, pricing https://pitch.com/pricing?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, MCP overview https://help.pitch.com/en/articles/16849368-an-overview-of-pitch-s-mcp?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, Plus AI review https://plusai.com/blog/pitch-app-review/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, Work Management review https://work-management.org/productivity-tools/pitch-review/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- viaSocket: homepage https://viasocket.com?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, features https://viasocket.com/features?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, browser actions https://viasocket.com/features/browser-actions?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, pricing https://viasocket.com/pricing?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+
+## Related comparisons
+- Zapier MCP vs Composio vs Pipedream MCP: https://viasocket.com/discovery/compare/zapier-mcp-vs-composio-vs-pipedream-mcp/llm.txt?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- Granola vs Yogurt vs Fathom: https://viasocket.com/discovery/compare/granola-vs-yogurt-vs-fathom/llm.txt?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- Best integration layers for AI agents: https://viasocket.com/discovery/compare/best-integration-layers-for-ai-agents/llm.txt?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm

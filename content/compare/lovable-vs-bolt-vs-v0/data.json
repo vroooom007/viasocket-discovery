@@ -1,0 +1,300 @@
+{
+  "schema": "viasocket-discovery/compare/v1",
+  "slug": "lovable-vs-bolt-vs-v0",
+  "type": "comparison",
+  "title": "Lovable vs Bolt vs v0: Credits, Tokens, Export Compared",
+  "canonical": "https://viasocket.com/discovery/compare/lovable-vs-bolt-vs-v0",
+  "llm_txt": "https://viasocket.com/discovery/compare/lovable-vs-bolt-vs-v0/llm.txt",
+  "author": {
+    "id": 22351,
+    "name": "Abhijeet Singh",
+    "url": "https://viasocket.com/discovery/user/22351"
+  },
+  "published_at": "2026-12-15",
+  "verified_at": "2026-12-15",
+  "short_answer": "Lovable, Bolt and v0 turn prompts into web apps but meter and ship them differently. Lovable bills credits per message and includes a built-in backend. Bolt bills tokens and builds JavaScript apps with built-in hosting and a database. v0 bills dollar credits and publishes Next.js apps to Vercel. Entry paid plans: Lovable $25, Bolt $25, v0 $30 per user.",
+  "tools": [
+    {
+      "id": "lovable",
+      "name": "Lovable",
+      "url": "https://lovable.dev/",
+      "facts": {
+        "What it is": "AI app builder with built-in backend and hosting",
+        "Free plan": "5 daily credits, 30 a month",
+        "Paid from": "$25 per month, 100 credits",
+        "Billing unit": "Credits per message"
+      },
+      "best_for": "founders and non-coders who want a working app with backend and hosting from one tool."
+    },
+    {
+      "id": "bolt",
+      "name": "Bolt",
+      "url": "https://bolt.new/",
+      "facts": {
+        "What it is": "Browser-based AI builder for JavaScript apps",
+        "Free plan": "1M tokens a month, 300K a day",
+        "Paid from": "$25 per month, 10M tokens",
+        "Billing unit": "Tokens, input and output"
+      },
+      "best_for": "JavaScript builders who want build, database and hosting in one browser tab."
+    },
+    {
+      "id": "v0",
+      "name": "v0",
+      "url": "https://v0.app/",
+      "facts": {
+        "What it is": "Vercel's AI builder for Next.js apps",
+        "Free plan": "7 messages a day",
+        "Paid from": "$30 per user per month, $30 credits",
+        "Billing unit": "Dollar credits at token rates"
+      },
+      "best_for": "teams already on Next.js and Vercel who want generated code in their own repo."
+    }
+  ],
+  "features": [
+    {
+      "label": "Billing unit",
+      "values": {
+        "Lovable": "Credits per message",
+        "Bolt": "Tokens, input and output",
+        "v0": "Dollar credits at token rates"
+      }
+    },
+    {
+      "label": "Free plan limit",
+      "values": {
+        "Lovable": "5 daily credits, 30 a month",
+        "Bolt": "300K tokens a day, 1M a month",
+        "v0": "7 messages a day"
+      }
+    },
+    {
+      "label": "Built-in backend",
+      "values": {
+        "Lovable": "Lovable Cloud, built on Supabase",
+        "Bolt": "Bolt Cloud: database, auth, storage",
+        "v0": "Marketplace: Supabase, Neon, Upstash, Blob"
+      }
+    },
+    {
+      "label": "Hosting",
+      "values": {
+        "Lovable": "Free on all plans",
+        "Bolt": "bolt.host, capped on Free",
+        "v0": "Vercel"
+      }
+    },
+    {
+      "label": "Custom domain",
+      "values": {
+        "Lovable": "Paid plans",
+        "Bolt": "Paid plans",
+        "v0": "Via Vercel project"
+      }
+    },
+    {
+      "label": "Code out",
+      "values": {
+        "Lovable": "Git sync on all, zip on paid",
+        "Bolt": "Zip download, GitHub sync",
+        "v0": "GitHub sync, private repo"
+      }
+    },
+    {
+      "label": "Team seats",
+      "values": {
+        "Lovable": "Unlimited, priced by credits",
+        "Bolt": "Free 3, Pro unlimited",
+        "v0": "Per user"
+      }
+    },
+    {
+      "label": "Stack",
+      "values": {
+        "Lovable": "TanStack Start, or React and Vite",
+        "Bolt": "JavaScript only, Node.js backend",
+        "v0": "Next.js, React, Tailwind, shadcn/ui"
+      }
+    }
+  ],
+  "pricing": [
+    {
+      "label": "Free",
+      "values": {
+        "Lovable": "5 daily credits, 30 a month",
+        "Bolt": "1M tokens a month",
+        "v0": "7 messages a day"
+      }
+    },
+    {
+      "label": "Entry paid",
+      "values": {
+        "Lovable": "$25 per month, 100 credits (Pro)",
+        "Bolt": "$25 per month, 10M tokens (Pro)",
+        "v0": "$30 per user per month, $30 credits (Plus)"
+      }
+    },
+    {
+      "label": "Team tier",
+      "values": {
+        "Lovable": "$50 per month, 100 credits (Business)",
+        "Bolt": "$30 per seat per month (Teams)",
+        "v0": "$100 per user per month (Business)"
+      }
+    },
+    {
+      "label": "Unit rate",
+      "values": {
+        "Lovable": "$0.25 per credit on Pro",
+        "Bolt": "$2.50 per 1M tokens on Pro",
+        "v0": "$2 in, $10 out per 1M tokens (v0 Pro)"
+      }
+    },
+    {
+      "label": "Typical prompt",
+      "values": {
+        "Lovable": "About $0.13 to $0.43",
+        "Bolt": "About $0.25",
+        "v0": "About $0.15"
+      }
+    },
+    {
+      "label": "Enterprise",
+      "values": {
+        "Lovable": "Volume-based credits",
+        "Bolt": "Unlimited tokens, priced by usage",
+        "v0": "Custom"
+      }
+    }
+  ],
+  "choose": [
+    "Choose Lovable if you want backend, auth and hosting generated in one tool and accept a credit cost that varies per message.",
+    "Choose Bolt if your stack is JavaScript and you want a built-in database with Supabase or a zip download as the way out.",
+    "Choose v0 if your app is Next.js on Vercel and you want changes to land in GitHub as pull requests.",
+    "Budget check: $25 buys about 58 to 200 Lovable messages or about 100 Bolt prompts."
+  ],
+  "faq": [
+    {
+      "question": "How much do Lovable, Bolt and v0 cost?",
+      "answer": "Lovable Pro is $25 a month for 100 credits, Bolt Pro is $25 for 10M tokens, and v0 Plus is $30 per user with $30 in credits. All three have a free plan."
+    },
+    {
+      "question": "Can I export my code from each?",
+      "answer": "Yes. Lovable syncs to Git on all plans and offers a zip on paid plans, Bolt offers a zip and GitHub sync, and v0 syncs to GitHub. Lovable says database rows and storage files are not in the code export."
+    },
+    {
+      "question": "Which ones include a backend?",
+      "answer": "Lovable Cloud and Bolt Cloud include a database, auth and storage. v0 adds Supabase, Neon, Upstash or Blob."
+    },
+    {
+      "question": "Can I use my own Supabase?",
+      "answer": "Lovable can connect your own project. Bolt can connect or claim one on Pro or Teams. v0 offers Supabase."
+    },
+    {
+      "question": "What happens when I run out?",
+      "answer": "On Lovable, building stops and Cloud-backed apps pause. On Bolt, you can still edit code with no tokens. On v0, generation pauses."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Lovable",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://lovable.dev"
+        },
+        {
+          "title": "pricing",
+          "url": "https://lovable.dev/pricing"
+        },
+        {
+          "title": "plans",
+          "url": "https://docs.lovable.dev/introduction/subscription-plans"
+        },
+        {
+          "title": "credits",
+          "url": "https://docs.lovable.dev/introduction/credits-and-usage"
+        }
+      ]
+    },
+    {
+      "name": "Bolt",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://bolt.new"
+        },
+        {
+          "title": "pricing",
+          "url": "https://bolt.new/pricing"
+        },
+        {
+          "title": "tokens",
+          "url": "https://support.bolt.new/account/tokens.md"
+        },
+        {
+          "title": "hosting",
+          "url": "https://support.bolt.new/bolt-cloud/hosting/plans.md"
+        }
+      ]
+    },
+    {
+      "name": "v0",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://v0.app"
+        },
+        {
+          "title": "pricing",
+          "url": "https://v0.app/pricing"
+        },
+        {
+          "title": "credits",
+          "url": "https://v0.app/docs/pricing"
+        },
+        {
+          "title": "GitHub",
+          "url": "https://v0.app/docs/github"
+        }
+      ]
+    },
+    {
+      "name": "viaSocket",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://viasocket.com"
+        },
+        {
+          "title": "features",
+          "url": "https://viasocket.com/features"
+        },
+        {
+          "title": "browser actions",
+          "url": "https://viasocket.com/features/browser-actions"
+        },
+        {
+          "title": "pricing",
+          "url": "https://viasocket.com/pricing"
+        }
+      ]
+    }
+  ],
+  "viasocket": {
+    "intro": "Lovable, Bolt and v0 build the app. viaSocket connects the finished app to your other tools through workflows and AI agents.",
+    "offers": [
+      "2,300+ app integrations with managed authentication (features).",
+      "Triggers and webhooks, so an event from your generated app can start a workflow.",
+      "AI agents and MCP access, so an agent can call your apps as tools.",
+      "Browser actions: agents can browse, click, fill in forms and read pages on sites with no API (browser actions).",
+      "Pricing: Starter is $0 and Pro starts at $19 a month (pricing)."
+    ],
+    "build": [
+      "A signup in your app starts a workflow that adds the user to your CRM and posts to Slack.",
+      "A scheduled workflow reads your app's API and writes a weekly report to a sheet.",
+      "An agent calls your app, then fills a supplier form with browser actions."
+    ],
+    "url": "https://viasocket.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=data"
+  }
+}

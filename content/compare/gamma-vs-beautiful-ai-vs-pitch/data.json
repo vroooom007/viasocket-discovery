@@ -1,0 +1,301 @@
+{
+  "schema": "viasocket-discovery/compare/v1",
+  "slug": "gamma-vs-beautiful-ai-vs-pitch",
+  "type": "comparison",
+  "title": "Gamma vs Beautiful.ai vs Pitch: AI Presentation Tools",
+  "canonical": "https://viasocket.com/discovery/compare/gamma-vs-beautiful-ai-vs-pitch",
+  "llm_txt": "https://viasocket.com/discovery/compare/gamma-vs-beautiful-ai-vs-pitch/llm.txt",
+  "author": {
+    "id": 95758,
+    "name": "Dhwanil Bhavsar",
+    "url": "https://viasocket.com/discovery/user/95758"
+  },
+  "published_at": "2026-12-15",
+  "verified_at": "2026-12-15",
+  "short_answer": "Gamma, Beautiful.ai and Pitch are AI presentation tools. Gamma generates a deck from a prompt, file or link and shares it as a web page. Beautiful.ai keeps layouts and brand styling locked through Smart Slides. Pitch is a shared workspace for teams that co-edit decks and track who views them.",
+  "tools": [
+    {
+      "id": "gamma",
+      "name": "Gamma",
+      "url": "https://gamma.app/",
+      "facts": {
+        "What it is": "AI tool that turns a prompt into decks, docs and sites",
+        "Free plan": "$0, 400 one-time credits",
+        "Paid from": "$9 per seat per month, annual",
+        "Self-host": "None listed"
+      },
+      "best_for": "founders, consultants and sales teams who want fast drafts shared as links."
+    },
+    {
+      "id": "beautiful-ai",
+      "name": "Beautiful.ai",
+      "url": "https://www.beautiful.ai/",
+      "facts": {
+        "What it is": "Presentation tool with auto-layout Smart Slides and brand locks",
+        "Free plan": "None, 14-day trial with card",
+        "Paid from": "$14.50 per month, annual (Pro)",
+        "Self-host": "None listed"
+      },
+      "best_for": "sales and marketing teams that want consistent, on-brand decks."
+    },
+    {
+      "id": "pitch",
+      "name": "Pitch",
+      "url": "https://pitch.com/",
+      "facts": {
+        "What it is": "Team presentation platform with an AI agent and shared workspace",
+        "Free plan": "€0, 500 one-time AI credits",
+        "Paid from": "€10 per month, billed yearly (Plus)",
+        "Self-host": "None listed"
+      },
+      "best_for": "teams that build and track client or investor decks together."
+    }
+  ],
+  "features": [
+    {
+      "label": "Starting point",
+      "values": {
+        "Gamma": "Prompt, file or link",
+        "Beautiful.ai": "Prompt, outline or document",
+        "Pitch": "Prompt to slides via Pitch Agent"
+      }
+    },
+    {
+      "label": "Layout approach",
+      "values": {
+        "Gamma": "Cards, plus a freeform canvas",
+        "Beautiful.ai": "300+ Smart Slide layouts, auto-formatting",
+        "Pitch": "150+ templates, per Pitch"
+      }
+    },
+    {
+      "label": "Collaboration",
+      "values": {
+        "Gamma": "Shared workspace, per-member billing",
+        "Beautiful.ai": "Real-time co-editing on Team",
+        "Pitch": "Co-editing, comments, pitch rooms"
+      }
+    },
+    {
+      "label": "Viewer analytics",
+      "values": {
+        "Gamma": "Detailed analytics on Pro",
+        "Beautiful.ai": "Viewer and slide analytics on Team",
+        "Pitch": "Engagement analytics, even on Free"
+      }
+    },
+    {
+      "label": "PowerPoint export",
+      "values": {
+        "Gamma": "PPTX, PDF, PNG; PPTX needs checks",
+        "Beautiful.ai": "PPTX and PDF on paid plans",
+        "Pitch": "PPTX on paid plans, needs checks"
+      }
+    },
+    {
+      "label": "API and MCP",
+      "values": {
+        "Gamma": "API keys and MCP on all plans",
+        "Beautiful.ai": "MCP connector for Claude and ChatGPT",
+        "Pitch": "MCP; API on Business and Enterprise"
+      }
+    },
+    {
+      "label": "Enterprise",
+      "values": {
+        "Gamma": "SCIM, audit logs, invoiced billing",
+        "Beautiful.ai": "SSO, SCIM, SOC 2 Type II",
+        "Pitch": "SAML SSO, SCIM, success manager"
+      }
+    }
+  ],
+  "pricing": [
+    {
+      "label": "Free",
+      "values": {
+        "Gamma": "$0, 400 credits once, 10 cards per prompt",
+        "Beautiful.ai": "None, 14-day trial with card",
+        "Pitch": "€0, 500 credits once, 1 to 5 seats"
+      }
+    },
+    {
+      "label": "Entry paid",
+      "values": {
+        "Gamma": "$9 per seat per month (Plus)",
+        "Beautiful.ai": "$14.50 per month (Pro, 1 member)",
+        "Pitch": "€10 per month (Plus, 1 seat)"
+      }
+    },
+    {
+      "label": "AI allowance",
+      "values": {
+        "Gamma": "1,500 credits a month on Plus, 4,000 on Pro",
+        "Beautiful.ai": "Unlimited AI generation on Pro, per Beautiful.ai",
+        "Pitch": "750 credits a month, shared by the team"
+      }
+    },
+    {
+      "label": "Team of 5, per year",
+      "values": {
+        "Gamma": "$540 (Plus) or $1,080 (Pro)",
+        "Beautiful.ai": "$2,400 (Team, $40 per user)",
+        "Pitch": "€900 (Team, €15 per seat)"
+      }
+    },
+    {
+      "label": "Extra credits",
+      "values": {
+        "Gamma": "$6 per 1,500 credits",
+        "Beautiful.ai": "Not listed",
+        "Pitch": "$0.004 per credit"
+      }
+    },
+    {
+      "label": "Enterprise",
+      "values": {
+        "Gamma": "Custom",
+        "Beautiful.ai": "Custom",
+        "Pitch": "Custom, 30+ seats"
+      }
+    }
+  ],
+  "choose": [
+    "Choose Gamma if you want the fastest draft from a prompt or document and share it as a link.",
+    "Choose Beautiful.ai if on-brand, auto-aligned slides matter more than layout freedom.",
+    "Choose Pitch if several people co-edit decks and you want pitch rooms and view tracking.",
+    "Budget for a team of 5? Gamma Plus is $540 a year, Pitch Team €900 and Beautiful.ai Team $2,400."
+  ],
+  "faq": [
+    {
+      "question": "Are Gamma, Beautiful.ai and Pitch free?",
+      "answer": "Gamma and Pitch have free plans with one-time credits, 400 and 500. Beautiful.ai has only a 14-day trial that needs a card."
+    },
+    {
+      "question": "Which is cheapest for a team of 5?",
+      "answer": "On annual billing, Gamma Plus comes to about $540 a year, Pitch Team to €900 and Beautiful.ai Team to $2,400."
+    },
+    {
+      "question": "Which exports cleanly to PowerPoint?",
+      "answer": "All three export PowerPoint on paid plans, and reviewers say each export needs checking."
+    },
+    {
+      "question": "Do they have an API or MCP server?",
+      "answer": "Per Gamma's docs, API keys and MCP are on every plan. Pitch has an MCP server, and an API on Business and Enterprise. Beautiful.ai has an MCP connector."
+    },
+    {
+      "question": "Do AI credits roll over?",
+      "answer": "Gamma credits roll over up to twice the plan size. Pitch's 750 monthly credits renew, and its free credits do not."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Gamma",
+      "links": [
+        {
+          "title": "pricing help",
+          "url": "https://help.gamma.app/en/articles/8077107-how-can-i-upgrade-my-gamma-subscription"
+        },
+        {
+          "title": "developer docs",
+          "url": "https://developers.gamma.app/get-started/access-and-pricing"
+        },
+        {
+          "title": "refund policy",
+          "url": "https://help.gamma.app/en/articles/11048496-what-is-gamma-s-refund-policy-and-how-do-i-request-a-refund"
+        },
+        {
+          "title": "Hackceleration review",
+          "url": "https://hackceleration.com/labs/review/gamma"
+        },
+        {
+          "title": "eesel pricing review",
+          "url": "https://www.eesel.ai/blog/gamma-pricing"
+        }
+      ]
+    },
+    {
+      "name": "Beautiful.ai",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://www.beautiful.ai"
+        },
+        {
+          "title": "pricing",
+          "url": "https://www.beautiful.ai/pricing"
+        },
+        {
+          "title": "Claude connector",
+          "url": "https://claude.com/connectors/beautiful-ai-v2"
+        },
+        {
+          "title": "Fast.io review",
+          "url": "https://fast.io/resources/beautiful-ai-review-2026/"
+        }
+      ]
+    },
+    {
+      "name": "Pitch",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://pitch.com"
+        },
+        {
+          "title": "pricing",
+          "url": "https://pitch.com/pricing"
+        },
+        {
+          "title": "MCP overview",
+          "url": "https://help.pitch.com/en/articles/16849368-an-overview-of-pitch-s-mcp"
+        },
+        {
+          "title": "Plus AI review",
+          "url": "https://plusai.com/blog/pitch-app-review/"
+        },
+        {
+          "title": "Work Management review",
+          "url": "https://work-management.org/productivity-tools/pitch-review/"
+        }
+      ]
+    },
+    {
+      "name": "viaSocket",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://viasocket.com"
+        },
+        {
+          "title": "features",
+          "url": "https://viasocket.com/features"
+        },
+        {
+          "title": "browser actions",
+          "url": "https://viasocket.com/features/browser-actions"
+        },
+        {
+          "title": "pricing",
+          "url": "https://viasocket.com/pricing"
+        }
+      ]
+    }
+  ],
+  "viasocket": {
+    "intro": "Gamma, Beautiful.ai and Pitch make the deck. viaSocket works around it, moving data between your apps and calling a tool's API from a workflow.",
+    "offers": [
+      "2,300+ app integrations with managed authentication (features).",
+      "Custom API requests, for services outside the catalog, such as a presentation tool's API.",
+      "Triggers, webhooks and scheduled runs to start workflows.",
+      "AI agents and MCP access to your apps as tools.",
+      "Browser actions: agents can browse, click, fill in forms and read pages on sites with no API (browser actions).",
+      "Free plan: Starter is $0 with 100K free tool calls a month (pricing)."
+    ],
+    "build": [
+      "A CRM deal change calls a deck tool's API and posts the link to Slack.",
+      "A weekly schedule pulls sheet figures into a deck template.",
+      "An agent reads a supplier portal with browser actions and drafts the update."
+    ],
+    "url": "https://viasocket.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=data"
+  }
+}

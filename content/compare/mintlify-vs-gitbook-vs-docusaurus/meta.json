@@ -1,0 +1,27 @@
+{
+  "title": "Mintlify vs GitBook vs Docusaurus: Pricing and Fit",
+  "description": "Mintlify Pro is $450 a month, GitBook starts at $65 per site, Docusaurus is free but self-hosted. Pricing, AI credits and fit compared.",
+  "canonical": "https://viasocket.com/discovery/compare/mintlify-vs-gitbook-vs-docusaurus",
+  "authorId": 6485,
+  "authorName": "Vaishali Raghuvanshi",
+  "publishedAt": "2026-12-15",
+  "category": "Compare",
+  "h1": "Mintlify vs GitBook vs Docusaurus: which docs platform fits your team",
+  "readMinutes": 6,
+  "type": "comparison",
+  "dateModified": "2026-12-15",
+  "tools": [
+    {
+      "name": "Mintlify",
+      "url": "https://www.mintlify.com/"
+    },
+    {
+      "name": "GitBook",
+      "url": "https://www.gitbook.com/"
+    },
+    {
+      "name": "Docusaurus",
+      "url": "https://docusaurus.io/"
+    }
+  ]
+}

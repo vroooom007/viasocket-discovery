@@ -1,0 +1,318 @@
+{
+  "schema": "viasocket-discovery/compare/v1",
+  "slug": "mintlify-vs-gitbook-vs-docusaurus",
+  "type": "comparison",
+  "title": "Mintlify vs GitBook vs Docusaurus: Pricing and Fit",
+  "canonical": "https://viasocket.com/discovery/compare/mintlify-vs-gitbook-vs-docusaurus",
+  "llm_txt": "https://viasocket.com/discovery/compare/mintlify-vs-gitbook-vs-docusaurus/llm.txt",
+  "author": {
+    "id": 6485,
+    "name": "Vaishali Raghuvanshi",
+    "url": "https://viasocket.com/discovery/user/6485"
+  },
+  "published_at": "2026-12-15",
+  "verified_at": "2026-12-15",
+  "short_answer": "Mintlify, GitBook and Docusaurus all publish developer docs from Markdown. Mintlify is a hosted platform with a free plan for 5 editors and Pro at $450 a month. GitBook is a hosted visual editor priced per site, from $65 a month. Docusaurus is a free, MIT-licensed generator that you build and host yourself.",
+  "tools": [
+    {
+      "id": "mintlify",
+      "name": "Mintlify",
+      "url": "https://www.mintlify.com/",
+      "facts": {
+        "What it is": "Hosted docs platform, MDX in Git, with a web editor",
+        "Free plan": "5 editors, custom domain, no AI credits",
+        "Paid from": "$450 a month, billed annually (Pro)",
+        "Self-host": "Enterprise plan only"
+      },
+      "best_for": "developer-led teams that want polished docs and will budget for AI usage."
+    },
+    {
+      "id": "gitbook",
+      "name": "GitBook",
+      "url": "https://www.gitbook.com/",
+      "facts": {
+        "What it is": "Hosted docs platform with a visual editor and Git Sync",
+        "Free plan": "1 user, no custom domain",
+        "Paid from": "$65 per site a month, billed annually (Essential)",
+        "Self-host": "Open-source repo, no official support"
+      },
+      "best_for": "mixed teams where non-engineers write and edit the docs."
+    },
+    {
+      "id": "docusaurus",
+      "name": "Docusaurus",
+      "url": "https://docusaurus.io/",
+      "facts": {
+        "What it is": "Open-source docs site generator built on React",
+        "Free plan": "Free, MIT license",
+        "Paid from": "No paid plan; you pay for hosting",
+        "Self-host": "Yes, you host static files"
+      },
+      "best_for": "engineering teams that want no license cost and full control."
+    }
+  ],
+  "features": [
+    {
+      "label": "Authoring",
+      "values": {
+        "Mintlify": "MDX in Git, plus a web editor",
+        "GitBook": "Visual editor, with Git Sync",
+        "Docusaurus": "Markdown and MDX files in your repo"
+      }
+    },
+    {
+      "label": "Git sync",
+      "values": {
+        "Mintlify": "Git-based, Free plan included",
+        "GitBook": "GitHub and GitLab, all plans",
+        "Docusaurus": "The repo is the source"
+      }
+    },
+    {
+      "label": "Search",
+      "values": {
+        "Mintlify": "Built in",
+        "GitBook": "Full-text search, all plans",
+        "Docusaurus": "Algolia DocSearch or community plugins"
+      }
+    },
+    {
+      "label": "AI assistant",
+      "values": {
+        "Mintlify": "Pro and Enterprise only",
+        "GitBook": "Essential and above, credit-metered",
+        "Docusaurus": "Not built in"
+      }
+    },
+    {
+      "label": "MCP server",
+      "values": {
+        "Mintlify": "Included, Free plan too",
+        "GitBook": "Included on all plans",
+        "Docusaurus": "Not listed"
+      }
+    },
+    {
+      "label": "Versioning and i18n",
+      "values": {
+        "Mintlify": "Version and language navigation",
+        "GitBook": "Site variants and version history",
+        "Docusaurus": "Built in"
+      }
+    },
+    {
+      "label": "API reference",
+      "values": {
+        "Mintlify": "OpenAPI pages with playground",
+        "GitBook": "Auto-updating interactive API docs",
+        "Docusaurus": "Third-party plugin"
+      }
+    },
+    {
+      "label": "SSO",
+      "values": {
+        "Mintlify": "Enterprise only",
+        "GitBook": "SAML on Enterprise",
+        "Docusaurus": "Not applicable"
+      }
+    }
+  ],
+  "pricing": [
+    {
+      "label": "Free",
+      "values": {
+        "Mintlify": "$0, 5 editors, no AI credits",
+        "GitBook": "$0, 1 user, no custom domain",
+        "Docusaurus": "$0, MIT license"
+      }
+    },
+    {
+      "label": "Entry paid",
+      "values": {
+        "Mintlify": "$450 a month, annual (Pro)",
+        "GitBook": "$65 per site a month, annual (Essential)",
+        "Docusaurus": "No paid plan"
+      }
+    },
+    {
+      "label": "Extra seats",
+      "values": {
+        "Mintlify": "Unlimited editors, Pro",
+        "GitBook": "$12 per user a month, annual",
+        "Docusaurus": "Not applicable"
+      }
+    },
+    {
+      "label": "Team of 5, one site, per year",
+      "values": {
+        "Mintlify": "$0 on Free, $5,400 on Pro",
+        "GitBook": "$1,500 (Essential)",
+        "Docusaurus": "$0 plus hosting and upkeep"
+      }
+    },
+    {
+      "label": "AI answers included",
+      "values": {
+        "Mintlify": "10,000 credits, about 400 answers a month (Pro)",
+        "GitBook": "2,000 credits, about 100 questions a month (Essential)",
+        "Docusaurus": "No built-in assistant"
+      }
+    },
+    {
+      "label": "Top tier",
+      "values": {
+        "Mintlify": "Enterprise, contact sales",
+        "GitBook": "$249 per site a month (Ultimate), then Enterprise",
+        "Docusaurus": "Not applicable"
+      }
+    }
+  ],
+  "choose": [
+    "Choose Mintlify if developers own the docs and you want a hosted site with a custom domain at $0 for up to 5 editors.",
+    "Choose GitBook if non-engineers write the docs and you want a visual editor with Git Sync.",
+    "Choose Docusaurus if you have front-end engineers, want no license cost and will host the build yourself.",
+    "Need an AI assistant? Mintlify Pro includes 10,000 credits a month, GitBook Essential 2,000."
+  ],
+  "faq": [
+    {
+      "question": "Is Mintlify free?",
+      "answer": "Mintlify Free covers up to 5 editors, a custom domain, Git sync and an MCP server. The AI assistant starts at Pro, $450 a month billed annually."
+    },
+    {
+      "question": "Which is cheapest for a team of 5?",
+      "answer": "Docusaurus has no license fee, but you host it. Mintlify Free is $0 for 5 editors, without the assistant. GitBook Essential is about $1,500 a year for 5 users."
+    },
+    {
+      "question": "Can non-developers edit the docs?",
+      "answer": "Yes on GitBook, through its visual editor, and on Mintlify, through a web editor that commits to Git. Docusaurus has no editor."
+    },
+    {
+      "question": "Does Docusaurus include AI search?",
+      "answer": "No. Search goes through Algolia DocSearch, which it supports out of the box, or community plugins."
+    },
+    {
+      "question": "What did the GitBook security incident involve?",
+      "answer": "Per GitBook's post-mortem, an attacker could reach API tokens, integration secrets and assistant questions. GitBook says it found no evidence of content changes and told customers to rotate tokens."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Mintlify",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://www.mintlify.com"
+        },
+        {
+          "title": "pricing",
+          "url": "https://www.mintlify.com/pricing"
+        },
+        {
+          "title": "credits",
+          "url": "https://www.mintlify.com/docs/credits"
+        },
+        {
+          "title": "quickstart",
+          "url": "https://www.mintlify.com/docs/quickstart"
+        }
+      ]
+    },
+    {
+      "name": "GitBook",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://www.gitbook.com"
+        },
+        {
+          "title": "pricing",
+          "url": "https://www.gitbook.com/pricing"
+        },
+        {
+          "title": "Git Sync",
+          "url": "https://gitbook.com/docs/getting-started/git-sync"
+        },
+        {
+          "title": "incident post-mortem",
+          "url": "https://www.gitbook.com/status/security-incident-2026-11-03"
+        }
+      ]
+    },
+    {
+      "name": "Docusaurus",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://docusaurus.io"
+        },
+        {
+          "title": "deployment",
+          "url": "https://docusaurus.io/docs/deployment"
+        },
+        {
+          "title": "search",
+          "url": "https://docusaurus.io/docs/search"
+        },
+        {
+          "title": "GitHub",
+          "url": "https://github.com/facebook/docusaurus"
+        }
+      ]
+    },
+    {
+      "name": "Independent",
+      "links": [
+        {
+          "title": "Docusaurus build issue",
+          "url": "https://github.com/facebook/docusaurus/issues/9754"
+        },
+        {
+          "title": "Docusaurus large-site thread",
+          "url": "https://github.com/facebook/docusaurus/discussions/3132"
+        },
+        {
+          "title": "Docusaurus review",
+          "url": "https://dev.to/missamarakay/my-docusaurus-pros-and-cons-list-4n0"
+        }
+      ]
+    },
+    {
+      "name": "viaSocket",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://viasocket.com"
+        },
+        {
+          "title": "features",
+          "url": "https://viasocket.com/features"
+        },
+        {
+          "title": "browser actions",
+          "url": "https://viasocket.com/features/browser-actions"
+        },
+        {
+          "title": "pricing",
+          "url": "https://viasocket.com/pricing"
+        }
+      ]
+    }
+  ],
+  "viasocket": {
+    "intro": "Documentation platforms publish your docs; viaSocket automates the work around them, connecting the apps around a docs site so publishes, feedback and tickets move between tools.",
+    "offers": [
+      "2,300+ app integrations with managed authentication (features).",
+      "Triggers, webhooks and schedules, with retries.",
+      "Custom API requests, for endpoints without a ready-made action.",
+      "AI agents and MCP access, so agents can use your apps as tools.",
+      "Browser actions: agents can browse, click, fill in forms and read pages on sites with no API (browser actions).",
+      "Free plan: $0 Starter with 100K free tool calls a month (pricing)."
+    ],
+    "build": [
+      "A flow that posts to a channel when a docs change is published.",
+      "A flow that turns docs feedback into a ticket.",
+      "An agent that checks a changelog against your docs and logs gaps in a sheet."
+    ],
+    "url": "https://viasocket.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=data"
+  }
+}

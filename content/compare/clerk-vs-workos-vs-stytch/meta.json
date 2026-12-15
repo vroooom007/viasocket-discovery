@@ -1,0 +1,27 @@
+{
+  "title": "Clerk vs WorkOS vs Stytch: Pricing and Features",
+  "description": "Clerk includes 50,000 retained users free, WorkOS 1 million MAU, Stytch 10,000 plus 5 SSO connections. Auth providers compared on SSO and cost.",
+  "canonical": "https://viasocket.com/discovery/compare/clerk-vs-workos-vs-stytch",
+  "authorId": 99440,
+  "authorName": "Yashraj Sharma",
+  "publishedAt": "2026-12-15",
+  "category": "Compare",
+  "h1": "Clerk vs WorkOS vs Stytch: which auth provider fits your app",
+  "readMinutes": 6,
+  "type": "comparison",
+  "dateModified": "2026-12-15",
+  "tools": [
+    {
+      "name": "Clerk",
+      "url": "https://clerk.com/"
+    },
+    {
+      "name": "WorkOS",
+      "url": "https://workos.com/"
+    },
+    {
+      "name": "Stytch",
+      "url": "https://stytch.com/"
+    }
+  ]
+}

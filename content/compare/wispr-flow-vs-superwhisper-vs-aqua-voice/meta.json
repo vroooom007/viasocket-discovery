@@ -1,0 +1,27 @@
+{
+  "title": "Wispr Flow vs Superwhisper vs Aqua Voice Compared",
+  "description": "Superwhisper runs offline with local models: Pro is $8.49 a month or $249.99 once. Wispr Flow Pro is $12 a month annual, Aqua Voice Pro $10.",
+  "canonical": "https://viasocket.com/discovery/compare/wispr-flow-vs-superwhisper-vs-aqua-voice",
+  "authorId": 92927,
+  "authorName": "Ragini Mahobiya",
+  "publishedAt": "2026-12-15",
+  "category": "Compare",
+  "h1": "Wispr Flow vs Superwhisper vs Aqua Voice: voice dictation apps compared",
+  "readMinutes": 6,
+  "type": "comparison",
+  "dateModified": "2026-12-15",
+  "tools": [
+    {
+      "name": "Wispr Flow",
+      "url": "https://wisprflow.ai/"
+    },
+    {
+      "name": "Superwhisper",
+      "url": "https://superwhisper.com/"
+    },
+    {
+      "name": "Aqua Voice",
+      "url": "https://aquavoice.com/"
+    }
+  ]
+}

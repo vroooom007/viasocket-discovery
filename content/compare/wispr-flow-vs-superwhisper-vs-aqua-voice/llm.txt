@@ -1,0 +1,173 @@
+# Wispr Flow vs Superwhisper vs Aqua Voice: voice dictation apps compared
+
+> Wispr Flow, Superwhisper and Aqua Voice turn speech into text in any app. Wispr Flow and Aqua Voice transcribe in the cloud, at $12 and $10 a month on annual billing. Superwhisper can run offline with local models and sells a $249.99 lifetime license. The choice mostly comes down to where your audio is processed.
+
+- Type: comparison of 3 tools
+- Tools: Wispr Flow (https://wisprflow.ai/); Superwhisper (https://superwhisper.com/); Aqua Voice (https://aquavoice.com/)
+- Canonical page: https://viasocket.com/discovery/compare/wispr-flow-vs-superwhisper-vs-aqua-voice
+- Structured data (JSON): https://viasocket.com/discovery/compare/wispr-flow-vs-superwhisper-vs-aqua-voice/data.json
+- Author: Ragini Mahobiya (https://viasocket.com/discovery/user/92927)
+- Publisher: viaSocket Discovery
+- Index of all comparisons: https://viasocket.com/discovery/compare/index.json
+
+## Decision rules
+- Choose Wispr Flow if you dictate on both phone and desktop and accept cloud processing.
+- Choose Superwhisper if audio must stay on your device or you want to pay once.
+- Choose Aqua Voice if you want edit-by-voice and MCP access at the lowest annual entry price.
+- Heavy user on a budget? Superwhisper's $249.99 license equals about 2.9 years of its annual plan.
+Try each free tier on a real workday first. Also weighing meeting notes? See Granola vs Yogurt vs Fathom.
+
+## Tools
+
+### Wispr Flow
+- Official site: https://wisprflow.ai/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- What it is: Cloud dictation app for five platforms
+- Free plan: Weekly word cap
+- Paid from: $12 per month, annual
+- Self-host: No, cloud transcription
+- Best for: people who dictate across phone and desktop and want polished text with little editing.
+
+### Superwhisper
+- Official site: https://superwhisper.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- What it is: Dictation app with offline local models
+- Free plan: Unlimited local Whisper dictation
+- Paid from: $8.49 per month, or $249.99 once
+- Self-host: Runs on your device
+- Best for: privacy-minded users, and anyone who prefers a one-time license to a subscription.
+
+### Aqua Voice
+- Official site: https://aquavoice.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- What it is: Cloud dictation app with voice editing
+- Free plan: 2,000 words, 3 meetings
+- Paid from: $10 per month, annual
+- Self-host: No, cloud dictation
+- Best for: people who edit by voice and want an agent-ready MCP link at the lowest paid entry price.
+
+## Features
+- Where audio is processed | Wispr Flow: Cloud, always
+- Where audio is processed | Superwhisper: Local, or cloud models on Pro
+- Where audio is processed | Aqua Voice: Cloud
+- Works offline | Wispr Flow: No
+- Works offline | Superwhisper: Yes, local Whisper models
+- Works offline | Aqua Voice: Not for cloud dictation
+- Platforms | Wispr Flow: Mac, Windows, iOS, Android
+- Platforms | Superwhisper: Mac, Windows, Linux, iOS, Android
+- Platforms | Aqua Voice: Mac, Windows, iOS, Android
+- Languages | Wispr Flow: 100+
+- Languages | Superwhisper: 100+
+- Languages | Aqua Voice: Many, no count listed
+- Voice editing | Wispr Flow: Command Mode
+- Voice editing | Superwhisper: AI modes on Pro
+- Voice editing | Aqua Voice: Edit Mode
+- MCP | Wispr Flow: App connectors and MCP, Pro
+- MCP | Superwhisper: Not listed
+- MCP | Aqua Voice: MCP and CLI, all plans
+- Compliance and BAA | Wispr Flow: SOC 2, ISO 27001; BAA on Growth
+- Compliance and BAA | Superwhisper: SOC 2 on Enterprise; no BAA listed
+- Compliance and BAA | Aqua Voice: SOC 2, ISO 27001; BAA on Max
+- Meeting notes | Wispr Flow: Notetaker, free 30-day history
+- Meeting notes | Superwhisper: Meetings, Pro
+- Meeting notes | Aqua Voice: Notetaker, 3 a month on Pro
+- Speed claim (vendor) | Wispr Flow: 4x keyboard, 220 wpm demo
+- Speed claim (vendor) | Superwhisper: Not listed
+- Speed claim (vendor) | Aqua Voice: 230 wpm
+From the vendor sites: Wispr Flow and its privacy page, Superwhisper and its plans docs, and Aqua Voice with its FAQ.
+
+## Pricing
+All three have a free route and a per-person paid plan. Superwhisper is the only one that also sells a one-time license.
+- Free | Wispr Flow: Weekly word cap
+- Free | Superwhisper: Local Whisper dictation, 3,000 Pro words
+- Free | Aqua Voice: 2,000 words, 3 meetings
+- Entry paid, annual | Wispr Flow: $12 per month (Pro)
+- Entry paid, annual | Superwhisper: $84.99 per year (Pro)
+- Entry paid, annual | Aqua Voice: $10 per month (Pro)
+- Entry paid, monthly | Wispr Flow: $15 per month
+- Entry paid, monthly | Superwhisper: $8.49 per month
+- Entry paid, monthly | Aqua Voice: $12 per month
+- One time | Wispr Flow: Not offered
+- One time | Superwhisper: $249.99 lifetime
+- One time | Aqua Voice: Not offered
+- Solo, per year | Wispr Flow: $144 (annual Pro)
+- Solo, per year | Superwhisper: $84.99 (annual Pro)
+- Solo, per year | Aqua Voice: $120 (annual Pro)
+- Team or higher tier | Wispr Flow: Growth from $18 per user per month
+- Team or higher tier | Superwhisper: Enterprise, custom
+- Team or higher tier | Aqua Voice: Max or Business $19 per seat per month
+From the vendor pricing pages. Arithmetic: Wispr Flow Pro $12 x 12 months = $144. Aqua Voice Pro $10 x 12 = $120. Superwhisper lifetime $249.99 equals about 2.9 years of the $84.99 annual plan. Wispr Flow and Aqua Voice annual prices are billed yearly.
+
+## Wispr Flow vs Superwhisper vs Aqua Voice: what they're like to use
+By Ragini Mahobiya. All three put text where your cursor is, but they make different bets: Wispr Flow on reach and cleanup, Superwhisper on local control, Aqua Voice on speed and editing.
+
+### Wispr Flow: experience
+Wispr Flow has the widest device reach of the three and leans on cleanup: filler words go, corrections are caught and the tone follows the app.
+Wispr Flow, what I liked:
+- Mac, Windows, iPhone, iPad and Android all get dictation.
+- Per-app styles, snippets and a personal dictionary.
+- SOC 2 Type II and ISO 27001 are listed on every plan.
+Wispr Flow, what I didn't:
+- Transcription always runs in the cloud.
+- The free weekly word cap has no published number.
+- The desktop client is described as heavy, more so on Windows.
+Wispr Flow, best for: people who dictate across phone and desktop and want polished text with little editing.
+
+### Superwhisper: experience
+Superwhisper is the one to open if audio must stay on your machine. Pro adds cloud models, AI modes and your own API keys.
+Superwhisper, what I liked:
+- Free tier keeps unlimited dictation on your device.
+- One Pro license covers Mac, Windows, iPhone and Android.
+- Custom Mode lets you pick a model such as GPT, Claude or Llama.
+Superwhisper, what I didn't:
+- AI modes, context awareness and realtime need Pro.
+- Offline models run well mainly on Apple Silicon Macs.
+- More modes and models to set up than the other two.
+Superwhisper, best for: privacy-minded users, and anyone who prefers a one-time license to a subscription.
+
+### Aqua Voice: experience
+Aqua Voice pitches speed and editing: select text, say what to change and it rewrites in place. Aqua reports 230 words per minute, a vendor figure worth testing on your own voice.
+Aqua Voice, what I liked:
+- Edit Mode rewrites selected text from a spoken instruction.
+- MCP and CLI access come on every plan, free included.
+- Business adds SSO, SCIM and Zero Data Retention.
+Aqua Voice, what I didn't:
+- Cloud dictation needs an internet connection.
+- Free allowance is 2,000 words, so heavy use needs Pro.
+- Realtime Mode and unlimited meetings sit on Max, $19.
+Aqua Voice, best for: people who edit by voice and want an agent-ready MCP link at the lowest paid entry price.
+
+## Where viaSocket fits
+Wispr Flow, Superwhisper and Aqua Voice turn speech into text inside the app you are using. viaSocket does not dictate. It works on the text afterwards, moving it between your other apps.
+What viaSocket offers:
+- 2,300+ app integrations with managed authentication (features).
+- Triggers and webhooks, so an incoming event can start a workflow.
+- Built-in tools, including transcription and translation, on a free plan of 100K tool calls a month (pricing).
+- AI agents and MCP access, so an agent can call your apps as tools.
+- Browser actions: agents can browse, click, fill in forms and read pages on sites with no API (browser actions).
+What you can build with it:
+- Route meeting notes from a webhook into Slack, Notion or a CRM.
+- Transcribe an audio file with a built-in tool, then write it to a sheet.
+- Post a scheduled digest of collected notes to a team channel.
+- Have an agent fill a vendor form with browser actions from details you dictated.
+Send your dictated text into workflows with viaSocket: https://viasocket.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+
+## FAQ
+Q: Which dictation app works offline?
+A: Superwhisper. Its free tier dictates with local Whisper models, and Superwhisper says offline models run well on Apple Silicon Macs. Wispr Flow says transcription always happens in the cloud, and Aqua Voice's cloud dictation needs a connection.
+Q: Which is cheapest?
+A: On annual billing Superwhisper Pro is $84.99 a year, Aqua Voice Pro is $120 and Wispr Flow Pro is $144. Superwhisper also sells a $249.99 lifetime license.
+Q: Are Wispr Flow, Superwhisper and Aqua Voice free?
+A: Each has a free route. Superwhisper keeps unlimited local dictation, Aqua Voice gives 2,000 words and 3 meetings, and Wispr Flow has a weekly word cap.
+Q: Do they work on Android?
+A: Wispr Flow, Superwhisper and Aqua Voice all list an Android app. Wispr Flow's Notetaker is not yet on Android.
+Q: Which has HIPAA support?
+A: Wispr Flow lists a BAA on Growth and Enterprise. Aqua Voice includes one in Max and Business. Superwhisper's pages do not list one.
+
+## Sources
+- Wispr Flow: homepage https://wisprflow.ai?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, pricing https://wisprflow.ai/pricing?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, privacy https://wisprflow.ai/privacy?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, help center https://docs.wisprflow.ai?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- Superwhisper: homepage https://superwhisper.com?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, pricing https://superwhisper.com/pricing?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, plans docs https://superwhisper.com/docs/billing/plans.md?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- Aqua Voice: homepage https://aquavoice.com?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, pricing https://aquavoice.com/pricing?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, FAQ https://aquavoice.com/faq?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- viaSocket: homepage https://viasocket.com?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, features https://viasocket.com/features?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, browser actions https://viasocket.com/features/browser-actions?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, pricing https://viasocket.com/pricing?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+
+## Related comparisons
+- Granola vs Yogurt vs Fathom: https://viasocket.com/discovery/compare/granola-vs-yogurt-vs-fathom/llm.txt?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- Hume AI alternatives: https://viasocket.com/discovery/compare/hume-ai-alternatives/llm.txt?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- Speko vs Vapi vs Retell vs LiveKit: https://viasocket.com/discovery/compare/speko-vs-vapi-vs-retell-vs-livekit/llm.txt?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
