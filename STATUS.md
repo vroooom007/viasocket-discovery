@@ -1,4 +1,4 @@
-**Plan:** Not supplied · **Last updated:** 2026-12-07 · **Reviewed up to commit:** `160d3b0`
+**Plan:** Not supplied · **Last updated:** 2026-12-15 · **Reviewed up to commit:** `0e9bccd`
 
 ## Legend
 
@@ -57,7 +57,7 @@ These are in the tree and were not named by a plan. Built code that this pass di
 | Comparisons full plain text | 🟡 | `src/pages/llms-full.txt.js` serves `renderLlmsFullTxt()`. |
 | Sitemap | 🟡 | `src/pages/sitemap.xml.js` lists `/discovery/compare` and each comparison; `lastmod` from `dateModified` or `publishedAt`. |
 | Robots | 🟡 | `src/pages/robots.txt.js` allows compare paths, `llms.txt`, and named AI crawlers. |
-| Blog page | 🟡 | `src/pages/blog/[...blogId]/index.js`. The In Depth Reviews intro in `src/components/BlogComponents/BlogComponents.js` shows "We independently review every app we recommend" once (it was duplicated). App lookups use own keys only (`getOwn`), so an app named "Constructor" renders. |
+| Blog page | 🟡 | `src/pages/blog/[...blogId]/index.js`. The In Depth Reviews intro in `src/components/BlogComponents/BlogComponents.js` shows "We independently review every app we recommend" once (it was duplicated). App lookups use own keys only (`getOwn`), so an app named "Constructor" renders. App icons come from `getPluginsByName`, which reads every 200-row DbDash page and keeps one row per name, preferring the row with an `appslugname`. |
 | Edit chat | 🟡 | `src/pages/edit/[chatId]/index.js`. |
 | User profile | 🟡 | `src/pages/user/[...userId].js` loads the user, their blogs, and compare pages for that author id. |
 | Auth return | 🟡 | Prod sign-in starts at `https://viasocket.com/signup?redirect_to=/discovery/auth` when no proxy token is stored; otherwise header and popups show **Go to panel** (`flow.viasocket.com`). Callback reads `proxy_auth` or `proxy_auth_token`, persists before `getCurrentUser`, then redirects to `loginRedirectionPath` or `/discovery`. |
@@ -76,6 +76,11 @@ These are in the tree and were not named by a plan. Built code that this pass di
 
 ## Change log
 
+- 2026-12-15 · Claude · Merged PR #185 (two compare pages from `bc6eeb3`, logos); resolved `STATUS.md` conflict with `main`. · Compare articles on disk count
+- 2026-12-14 · Claude · Browser-hour FAQ range on `browserbase-vs-steel-vs-hyperbrowser` now starts at $0.06 (Browser Use). · Compare articles on disk; status unchanged 🟡
+- 2026-12-13 · Claude (docs refresh) · Docs only: guides and DbDash plugin paging added to `docs/architecture.md` and the AGENTS.md task map; `docs/maintenance.md` reviewed revision moved to `0e9bccd`. Reviewed up to `0e9bccd`. · no row changes
+- 2026-12-12 · Claude · Compare page `browserbase-vs-steel-vs-hyperbrowser` adds Browser Use as a fourth tool (glance card, feature and pricing columns, review, choose, FAQ, sources) in `body.html` and `llm.txt`; `meta.json` title, description and `dateModified` updated. Content only. Reviewed up to `0e9bccd`. · Compare articles on disk; status unchanged 🟡
+- 2026-12-09 · Claude · Blog app icons: `getPluginsByName` now follows DbDash `offset` paging and keeps one row per name (preferring the real plugin row with `appslugname`); `getIntegrations` skips rows without `appslugname`. The plugins table holds hundreds of stray per-name rows, so Clipy's real row fell past the first 200-row page and its heading showed the puzzle placeholder (#186 did not fix this). Reviewed up to `0fdbfad`. · Blog page row; status unchanged 🟡
 - 2026-12-07 · claude agent · Added two compare pages from vroooom007 commit `bc6eeb3` (cherry-picked as `160d3b0`): Docker MCP Gateway vs MCPJungle vs ContextForge, Onyx vs Open WebUI vs LibreChat, with logos. `next build` passes. Reviewed up to `160d3b0`. · Compare articles on disk count
 - 2026-12-04 · claude agent · Upgraded Next.js 14.2.10 → 15.5.29 and mongoose 8.6.1 → 8.24.12 (with `@next/env` and `eslint-config-next`). Build, lint, and a route-by-route comparison against the Next 14 build matched; write and signed-in flows were not exercised. The Dockerfile moved from Node 18.17 to Node 22, because Next 15 needs 18.18 or newer. Also recorded commit `23bbcad`: in-depth reviews no longer crash for an app named "Constructor". Reviewed up to `23bbcad`. · Blog page notes; no status emoji change
 - 2026-12-04 · claude agent · Merged compare PRs #180, #181, #182: four new compare pages with logos, fourteen refreshed. No conflicts. Reviewed up to `ad1b953`. · Compare articles on disk count

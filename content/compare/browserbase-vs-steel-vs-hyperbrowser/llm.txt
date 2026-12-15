@@ -1,40 +1,41 @@
-# Browserbase vs Steel vs Hyperbrowser: pricing and features
+# Browserbase vs Steel vs Hyperbrowser vs Browser Use: pricing and features
 
 URL: https://viasocket.com/discovery/compare/browserbase-vs-steel-vs-hyperbrowser
 Author: Vaishali Raghuvanshi (https://viasocket.com/discovery/user/6485)
 Publisher: viaSocket Discovery
 
 ## Short answer
-Browserbase, Steel and Hyperbrowser all run cloud browsers for AI agents. Browserbase is managed only and ships the Stagehand framework. Steel's browser server is open source and self-hostable. Hyperbrowser bundles browsers, a web data API and agent tooling on one credit balance. All three have a free plan.
+Browserbase, Steel and Hyperbrowser all run cloud browsers for AI agents. Browserbase is managed only and ships the Stagehand framework. Steel's browser server is open source and self-hostable. Hyperbrowser bundles browsers, a web data API and agent tooling on one credit balance. Browser Use pairs managed stealth browsers with an open-source agent library. All four have a free plan or trial credits.
 Listed alphabetically, not ranked.
 
 ## At a glance
 - Browserbase (https://www.browserbase.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm): What it is: Managed cloud browsers plus the Stagehand agent framework; Free plan: 1 browser hour, 3 concurrent browsers; Paid from: $20 a month; Self-host: No
 - Steel (https://steel.dev/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm): What it is: Browser API with an open-source server and a managed cloud; Free plan: $30 of credits once, 10 concurrent sessions; Paid from: $250 a month plus usage; Self-host: Yes, Apache-2.0
 - Hyperbrowser (https://www.hyperbrowser.ai/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm): What it is: Cloud browsers, web data APIs and agents on one credit balance; Free plan: 5,000 credits (50 browser hours), 1 concurrent session; Paid from: $30 a month; Self-host: Not listed
+- Browser Use (https://browser-use.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm): What it is: Managed stealth browsers plus an open-source agent library; Free plan: $1 trial credit with eligible social signup, 10 concurrent sessions; Paid from: $0.06 per browser hour, no subscription; Self-host: Agent library (MIT); on-prem browsers on Enterprise
 
 ## Features
-- Open source: Browserbase: Stagehand framework (MIT); browsers are managed | Steel: Steel Browser server (Apache-2.0, 7.9k stars) | Hyperbrowser: HyperAgent library (AGPL v3)
-- Self-hosting: Browserbase: No; private cloud for large enterprise | Steel: Yes, one Docker command | Hyperbrowser: Not listed
-- Frameworks: Browserbase: Stagehand, Playwright, Puppeteer, Selenium | Steel: Playwright, Puppeteer, Selenium | Hyperbrowser: Playwright, Puppeteer
-- CAPTCHA solving: Browserbase: From the Developer plan | Steel: Per 1,000 solves | Hyperbrowser: Paid plans
-- Stealth: Browserbase: Basic; advanced on Scale | Steel: Fingerprinting; stealth browser on Enterprise | Hyperbrowser: Basic; ultra on Enterprise
-- MCP server: Browserbase: Hosted | Steel: Open source, from GitHub | Hyperbrowser: Local, via npx
-- Compliance (per vendor): Browserbase: SOC 2 Type II; HIPAA BAA on Enterprise | Steel: HIPAA BAA on Scale and Enterprise | Hyperbrowser: SOC 2 Type 1 report on request
-From browserbase.com, steel.dev and hyperbrowser.ai, their docs and GitHub.
+- Open source: Browserbase: Stagehand framework (MIT); browsers are managed | Steel: Steel Browser server (Apache-2.0, 7.9k stars) | Hyperbrowser: HyperAgent library (AGPL v3) | Browser Use: Python agent library (MIT)
+- Self-hosting: Browserbase: No; private cloud for large enterprise | Steel: Yes, one Docker command | Hyperbrowser: Not listed | Browser Use: Agent library; on-prem browsers on Enterprise
+- Frameworks: Browserbase: Stagehand, Playwright, Puppeteer, Selenium | Steel: Playwright, Puppeteer, Selenium | Hyperbrowser: Playwright, Puppeteer | Browser Use: Browser Use, Playwright, Puppeteer
+- CAPTCHA solving: Browserbase: From the Developer plan | Steel: Per 1,000 solves | Hyperbrowser: Paid plans | Browser Use: Included for supported challenges
+- Stealth: Browserbase: Basic; advanced on Scale | Steel: Fingerprinting; stealth browser on Enterprise | Hyperbrowser: Basic; ultra on Enterprise | Browser Use: Advanced; custom Chromium fork, on by default
+- MCP server: Browserbase: Hosted | Steel: Open source, from GitHub | Hyperbrowser: Local, via npx | Browser Use: Hosted and local
+- Compliance (per vendor): Browserbase: SOC 2 Type II; HIPAA BAA on Enterprise | Steel: HIPAA BAA on Scale and Enterprise | Hyperbrowser: SOC 2 Type 1 report on request | Browser Use: SOC 2 Type II; free HIPAA BAA (US region)
+From browserbase.com, steel.dev, hyperbrowser.ai and browser-use.com, their docs and GitHub.
 
 ## Pricing
-All three meter browser time and proxy data. At 1,000 browser hours a month, before proxies, they land between about $100 and $128.
-- Free: Browserbase: $0. 1 browser hour, 3 concurrent | Steel: $0. $30 credits once, 10 concurrent | Hyperbrowser: $0. 50 browser hours, 1 concurrent
-- Entry plan: Browserbase: $20 a month. 100 hours, 25 concurrent | Steel: $250 a month. $100 credits, 100 concurrent | Hyperbrowser: $30 a month. $30 credits, 25 concurrent
-- Browser hour: Browserbase: $0.12 ($0.10 on Startup) | Steel: $0.10 ($0.08 on Scale) | Hyperbrowser: $0.10
-- Proxy per GB: Browserbase: $12 ($10 on Startup) | Steel: $10 ($6 on Scale) | Hyperbrowser: $10
-- 1,000 browser hours a month: Browserbase: About $128 on Developer ($20 + 900 hours at $0.12) | Steel: About $100 on Launch (1,000 hours at $0.10) | Hyperbrowser: About $100 on Startup ($30 + 70,000 credits)
-- Enterprise: Browserbase: Custom, 250+ concurrent | Steel: Custom, 1,000+ concurrent | Hyperbrowser: Custom, 1,000+ concurrent
-Prices from browserbase.com/pricing, steel.dev/pricing and hyperbrowser.ai/pricing.
+All four meter browser time and proxy data. At 1,000 browser hours a month, before proxies, they land between about $60 and $128.
+- Free: Browserbase: $0. 1 browser hour, 3 concurrent | Steel: $0. $30 credits once, 10 concurrent | Hyperbrowser: $0. 50 browser hours, 1 concurrent | Browser Use: $0. $1 trial credit with eligible social signup, 10 concurrent
+- Entry plan: Browserbase: $20 a month. 100 hours, 25 concurrent | Steel: $250 a month. $100 credits, 100 concurrent | Hyperbrowser: $30 a month. $30 credits, 25 concurrent | Browser Use: Pay as you go. $5 minimum top-up, no subscription
+- Browser hour: Browserbase: $0.12 ($0.10 on Startup) | Steel: $0.10 ($0.08 on Scale) | Hyperbrowser: $0.10 | Browser Use: $0.06, billed by the minute
+- Proxy per GB: Browserbase: $12 ($10 on Startup) | Steel: $10 ($6 on Scale) | Hyperbrowser: $10 | Browser Use: $5 (home-IP proxy); $0.20 with proxy off
+- 1,000 browser hours a month: Browserbase: About $128 on Developer ($20 + 900 hours at $0.12) | Steel: About $100 on Launch (1,000 hours at $0.10) | Hyperbrowser: About $100 on Startup ($30 + 70,000 credits) | Browser Use: About $60 (1,000 hours at $0.06)
+- Enterprise: Browserbase: Custom, 250+ concurrent | Steel: Custom, 1,000+ concurrent | Hyperbrowser: Custom, 1,000+ concurrent | Browser Use: Custom, 10,000+ concurrent
+Prices from browserbase.com/pricing, steel.dev/pricing, hyperbrowser.ai/pricing and browser-use.com/pricing. Browser Use credits never expire; hosted agents add model charges.
 
-## Browserbase vs Steel vs Hyperbrowser: what they're like to use
-By Vaishali Raghuvanshi. All three hand your agent a real browser you drive from Playwright or Puppeteer, so the first hour feels similar. The differences show up in where the browser runs and how you're billed.
+## Browserbase vs Steel vs Hyperbrowser vs Browser Use: what they're like to use
+By Vaishali Raghuvanshi. All four hand your agent a real browser you drive from Playwright or Puppeteer, so the first hour feels similar. The differences show up in where the browser runs and how you're billed.
 
 ### Browserbase
 The most guided start of the three: run a template in the Playground, watch it live, then replay it in the Session Inspector before you write any code.
@@ -72,14 +73,27 @@ What I didn't:
 - HyperAgent is AGPL, which needs a read before you ship it.
 Best for: teams that want browsers, a web data API and agent tooling on one meter.
 
+### Browser Use
+Create a browser and connect over CDP from Playwright or Puppeteer, or run the open-source Browser Use agent on top. Its custom Chromium fork has stealth on by default, and persistent profiles reuse logins across sessions.
+What I liked:
+- Advanced stealth and supported CAPTCHA solving are included in the browser-hour price.
+- The lowest browser-hour rate of the four, $0.06, pay as you go with no subscription.
+- SOC 2 Type II, plus on-prem deployment and SLAs for enterprise.
+What I didn't:
+- Proxy traffic is billed separately, and it is often most of the bill.
+- The open-source library does not include the managed stealth infrastructure.
+- The free trial is $1 of credit, and HIPAA projects need the US region.
+Best for: teams that need stealth browsers, usage-based pricing and enterprise deployment options.
+
 ## Which to choose
 - Choose Browserbase for managed browsers, replay tooling and a first-party agent framework.
 - Choose Steel if you may need to self-host the browser layer, or want an open-source server.
 - Choose Hyperbrowser for browsers, scraping and agent steps billed from one credit balance.
+- Choose Browser Use for built-in stealth, the lowest per-hour rate and enterprise on-prem options.
 Each has a free plan, so test on your own target sites first, especially captcha-heavy ones.
 
 ## Where viaSocket fits
-viaSocket is not part of this comparison, but it also gives AI agents a browser. Where the three tools above are browser infrastructure you drive with your own code, viaSocket is an integration layer: browser actions sit next to 2,300+ app integrations, so an agent can use a website with no API and the apps that have one in the same task.
+viaSocket is not part of this comparison, but it also gives AI agents a browser. Where the four tools above are browser infrastructure you drive with your own code, viaSocket is an integration layer: browser actions sit next to 2,300+ app integrations, so an agent can use a website with no API and the apps that have one in the same task.
 What viaSocket offers:
 - Browser actions for AI agents: browse, click, fill in forms and read pages on sites with no API (per viaSocket).
 - Browser and API steps in one task: mix browser steps with actions from 2,300+ apps.
@@ -95,19 +109,22 @@ What you can build with it:
 Give your agents a browser with viaSocket: https://viasocket.com/features/browser-actions?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
 
 ## FAQ
-Q: What is the difference between Browserbase, Steel and Hyperbrowser?
-A: All three run cloud browsers for AI agents. Browserbase is managed only and ships Stagehand. Steel offers an Apache-2.0 server you can self-host. Hyperbrowser bundles browsers, a web data API and agent tooling on one credit balance.
+Q: What is the difference between Browserbase, Steel, Hyperbrowser and Browser Use?
+A: All four run cloud browsers for AI agents. Browserbase is managed only and ships Stagehand. Steel offers an Apache-2.0 server you can self-host. Hyperbrowser bundles browsers, a web data API and agent tooling on one credit balance. Browser Use offers managed stealth browsers and an MIT agent library.
 Q: Which has the biggest free plan?
-A: Hyperbrowser's free plan lists 50 browser hours with 1 concurrent session. Steel gives $30 of credits once with 10 concurrent sessions. Browserbase gives 1 browser hour with 3 concurrent browsers.
+A: Hyperbrowser's free plan lists 50 browser hours with 1 concurrent session. Steel gives $30 of credits once with 10 concurrent sessions. Browserbase gives 1 browser hour with 3 concurrent browsers. Browser Use gives $1 of trial credit with an eligible social signup.
 Q: Can I self-host any of them?
-A: Steel, yes: its browser server is Apache-2.0 and runs from Docker. Browserbase is managed only. Hyperbrowser does not list self-hosting.
+A: Steel, yes: its browser server is Apache-2.0 and runs from Docker. Browserbase is managed only. Hyperbrowser does not list self-hosting. Browser Use's agent library is MIT and runs locally, and on-prem browsers come with Enterprise.
 Q: Do they support MCP?
-A: Yes. Browserbase has a hosted MCP server, Steel publishes one on GitHub, and Hyperbrowser's runs locally with npx.
+A: Yes. Browserbase has a hosted MCP server, Steel publishes one on GitHub, and Hyperbrowser's runs locally with npx. Browser Use offers hosted and local MCP.
 Q: How much does a browser hour cost?
-A: About $0.10 to $0.12 at entry level: Browserbase charges $0.12 past the Developer plan's hours, Steel $0.10 on Launch and Hyperbrowser 100 credits ($0.10). At 1,000 hours a month that is about $128, $100 and $100.
+A: About $0.06 to $0.12 at entry level: Browserbase charges $0.12 past the Developer plan's hours, Steel $0.10 on Launch and Hyperbrowser 100 credits ($0.10). At 1,000 hours a month that is about $128, $100 and $100. Browser Use charges $0.06, about $60 for 1,000 hours, before traffic.
+Q: Is Browser Use enterprise ready?
+A: It lists SOC 2 Type II, a self-serve US HIPAA BAA and a DPA. Enterprise agreements add on-prem deployment, custom SLAs and dedicated support.
 
 ## Sources
 - Browserbase: pricing https://www.browserbase.com/pricing?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, homepage https://www.browserbase.com?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, docs https://docs.browserbase.com/introduction/getting-started?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, Stagehand on GitHub https://github.com/browserbase/stagehand?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, MCP repository https://github.com/browserbase/mcp-server-browserbase?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
 - Steel: pricing https://steel.dev/pricing?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, homepage https://steel.dev?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, docs https://docs.steel.dev?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, GitHub https://github.com/steel-dev/steel-browser?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, GitHub issues https://github.com/steel-dev/steel-browser/issues?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, MCP server https://github.com/steel-dev/steel-mcp-server?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
 - Hyperbrowser: pricing https://www.hyperbrowser.ai/pricing?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, homepage https://www.hyperbrowser.ai?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, docs https://hyperbrowser.ai/docs?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, credit rates https://hyperbrowser.ai/docs/pricing.md?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, HyperAgent on GitHub https://github.com/hyperbrowserai/HyperAgent?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, trust center https://trust.hyperbrowser.ai?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- Browser Use: pricing https://browser-use.com/pricing?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, homepage https://browser-use.com?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, stealth docs https://docs.browser-use.com/cloud/browser/stealth?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, CDP integration https://docs.browser-use.com/cloud/browser/playwright-puppeteer-selenium?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, enterprise https://browser-use.com/enterprise?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, MCP https://browser-use.com/integrations/mcp?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, GitHub https://github.com/browser-use/browser-use?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
 - viaSocket: browser actions https://viasocket.com/features/browser-actions?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, pricing https://viasocket.com/pricing?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, homepage https://viasocket.com?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm

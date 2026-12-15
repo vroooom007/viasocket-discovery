@@ -1,6 +1,6 @@
 # AGENTS.md
 
-viaSocket Discovery: a Next.js 15 pages-router app served under `/discovery` on viasocket.com. It has AI-written blogs in MongoDB and file-based compare pages in `content/compare/`. There is no VISION.md or plan yet.
+viaSocket Discovery: a Next.js 15 pages-router app served under `/discovery` on viasocket.com. It has AI-written blogs in MongoDB file-based compare pages in `content/compare/`, and file-based guides in `content/guides/`. There is no VISION.md or plan yet.
 
 ## Progress tracker
 
@@ -26,6 +26,7 @@ Every change to a feature, screen, rule, table or decision updates STATUS.md in 
 | Task | Read |
 | --- | --- |
 | Add or edit a compare page | [README → Compare pages](README.md#compare-pages) |
+| Add or edit a guide | [architecture.md → content systems](docs/architecture.md#three-content-systems), `src/lib/guideContent.js` |
 | Find a route, service, model, or integration | [docs/architecture.md](docs/architecture.md) |
 | Touch auth, API routes, env vars, caching, SEO files, or deploy | [docs/security-and-operations.md](docs/security-and-operations.md) |
 | Set up, build, and verify a change | [docs/development.md](docs/development.md) |

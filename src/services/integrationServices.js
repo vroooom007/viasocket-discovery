@@ -3,17 +3,34 @@ const axios = require('axios');
 async function getPluginsByName(pluginNames, fields,environment, firstTime) {
     const url = `${process.env.DBDASH_URL}/${process.env.PLUGINS_DBID}/${process.env.PLUGINS_TABLEID}`
     const escapedNames = pluginNames.map(p => `'${p.replace(/'/g, "''")}'`).join(',');
-    const plugins = await axios.get(url, {
-        params: {
-            filter: `name ILIKE ANY (ARRAY[${escapedNames}]) AND audience = 'Public'`,
-            fields: fields
-        },
-        headers: {
-            'auth-key' : process.env.PLUGINS_AUTHKEY    
-        }
-    }).catch(err => {
-        console.error(err);
-    }).then(res => res.data.data.rows);
+    // The table returns at most 200 rows per page and holds many stray rows per
+    // name (appslugname empty), so read every page, then keep one row per name,
+    // preferring the real plugin row (the one with an appslugname).
+    const rows = [];
+    let offset;
+    do {
+        const page = await axios.get(url, {
+            params: {
+                filter: `name ILIKE ANY (ARRAY[${escapedNames}]) AND audience = 'Public'`,
+                fields: fields?.length ? [...new Set([...fields, 'appslugname'])] : fields,
+                ...(offset ? { offset } : {})
+            },
+            headers: {
+                'auth-key' : process.env.PLUGINS_AUTHKEY    
+            }
+        }).catch(err => {
+            console.error(err);
+        }).then(res => res.data.data);
+        rows.push(...page.rows);
+        offset = page.offset;
+    } while (offset);
+
+    const byName = new Map();
+    rows.forEach(row => {
+        const key = row.name.toLowerCase();
+        if (!byName.has(key) || (!byName.get(key).appslugname && row.appslugname)) byName.set(key, row);
+    });
+    const plugins = [...byName.values()];
 
     let pluginsSet =  pluginNames.reduce((acc,name)=>{
         acc[name.toLowerCase()] = name; 
@@ -29,7 +46,8 @@ async function getPluginsByName(pluginNames, fields,environment, firstTime) {
 }
 
 async function getIntegrations(pluginNames,environment){
-    const plugins = await getPluginsByName(pluginNames,[],environment);
+    const plugins = (await getPluginsByName(pluginNames, ['name', 'appslugname'], environment))
+        .filter(plugin => plugin.appslugname);
     const allIntegrations = await Promise.allSettled(plugins.map(plugin => {
         return axios.get('https://socket-plug-services-h7duexlbuq-el.a.run.app/api/v1/plugins/recommend/integrations', 
             {
