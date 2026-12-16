@@ -1,0 +1,31 @@
+{
+  "title": "Postbird vs DBeaver vs pgAdmin vs TablePlus",
+  "description": "Postbird, DBeaver Community and pgAdmin are free; TablePlus is $99 one time. Compare Postgres GUI clients on databases, platforms, features and price.",
+  "canonical": "https://viasocket.com/discovery/compare/postbird-vs-dbeaver-vs-pgadmin-vs-tableplus",
+  "authorId": 92927,
+  "authorName": "Ragini Mahobiya",
+  "publishedAt": "2026-12-16",
+  "category": "Compare",
+  "h1": "Postbird vs DBeaver vs pgAdmin vs TablePlus: Postgres GUIs compared",
+  "readMinutes": 6,
+  "type": "comparison",
+  "dateModified": "2026-12-16",
+  "tools": [
+    {
+      "name": "Postbird",
+      "url": "https://postbirdapp.com/"
+    },
+    {
+      "name": "DBeaver Community",
+      "url": "https://dbeaver.io/"
+    },
+    {
+      "name": "pgAdmin",
+      "url": "https://www.pgadmin.org/"
+    },
+    {
+      "name": "TablePlus",
+      "url": "https://tableplus.com/"
+    }
+  ]
+}

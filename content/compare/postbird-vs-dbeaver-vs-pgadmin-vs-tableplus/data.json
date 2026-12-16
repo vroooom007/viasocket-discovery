@@ -1,0 +1,309 @@
+{
+  "schema": "viasocket-discovery/compare/v1",
+  "slug": "postbird-vs-dbeaver-vs-pgadmin-vs-tableplus",
+  "type": "comparison",
+  "title": "Postbird vs DBeaver vs pgAdmin vs TablePlus",
+  "canonical": "https://viasocket.com/discovery/compare/postbird-vs-dbeaver-vs-pgadmin-vs-tableplus",
+  "llm_txt": "https://viasocket.com/discovery/compare/postbird-vs-dbeaver-vs-pgadmin-vs-tableplus/llm.txt",
+  "author": {
+    "id": 92927,
+    "name": "Ragini Mahobiya",
+    "url": "https://viasocket.com/discovery/user/92927"
+  },
+  "published_at": "2026-12-16",
+  "verified_at": "2026-12-16",
+  "short_answer": "Postbird, DBeaver Community and pgAdmin are free and open source; TablePlus is closed source at $99 for one device. Postbird and pgAdmin focus on PostgreSQL, while DBeaver and TablePlus also cover many other databases. Postbird is the newest, with an AI SQL assistant and a small footprint; pgAdmin has the deepest Postgres administration tools.",
+  "tools": [
+    {
+      "id": "postbird",
+      "name": "Postbird",
+      "url": "https://postbirdapp.com/",
+      "facts": {
+        "What it is": "Lightweight open-source PostgreSQL client",
+        "Free plan": "Free, no paid tier",
+        "Paid from": "None",
+        "License": "MIT; PostgreSQL only"
+      },
+      "best_for": "Developers who want a fast, free, Postgres-only client."
+    },
+    {
+      "id": "dbeaver-community",
+      "name": "DBeaver Community",
+      "url": "https://dbeaver.io/",
+      "facts": {
+        "What it is": "Free universal database tool and SQL client",
+        "Free plan": "Community edition, free",
+        "Paid from": "$113 a year (PRO Lite)",
+        "License": "Apache-2.0; many databases"
+      },
+      "best_for": "Teams juggling several databases who want one free client."
+    },
+    {
+      "id": "pgadmin",
+      "name": "pgAdmin",
+      "url": "https://www.pgadmin.org/",
+      "facts": {
+        "What it is": "Open-source PostgreSQL administration and development tool",
+        "Free plan": "Free",
+        "Paid from": "None",
+        "License": "PostgreSQL licence; Postgres only"
+      },
+      "best_for": "DBAs and teams that want full Postgres administration, free."
+    },
+    {
+      "id": "tableplus",
+      "name": "TablePlus",
+      "url": "https://tableplus.com/",
+      "facts": {
+        "What it is": "Native multi-database client for Mac, Windows, Linux",
+        "Free plan": "Limited free version",
+        "Paid from": "$99 one time",
+        "License": "Proprietary; many databases"
+      },
+      "best_for": "Developers who want a native multi-database client and will pay once."
+    }
+  ],
+  "features": [
+    {
+      "label": "Databases",
+      "values": {
+        "Postbird": "PostgreSQL 10 to 18.2+",
+        "DBeaver Community": "MySQL, SQL Server, Postgres, SQLite and more",
+        "pgAdmin": "PostgreSQL and EDB Postgres",
+        "TablePlus": "Postgres, MySQL, SQLite, Redis, MongoDB, more"
+      }
+    },
+    {
+      "label": "Platforms",
+      "values": {
+        "Postbird": "macOS, Windows, Linux",
+        "DBeaver Community": "Windows, macOS, Linux",
+        "pgAdmin": "Windows, macOS, Linux, containers",
+        "TablePlus": "macOS, Windows, Linux, iOS"
+      }
+    },
+    {
+      "label": "License",
+      "values": {
+        "Postbird": "MIT",
+        "DBeaver Community": "Apache-2.0 (Community)",
+        "pgAdmin": "PostgreSQL licence",
+        "TablePlus": "Proprietary"
+      }
+    },
+    {
+      "label": "Data editing",
+      "values": {
+        "Postbird": "Inline edit; JSONB viewer",
+        "DBeaver Community": "Data Editor; SQL Editor",
+        "pgAdmin": "Fast datagrid; query tool",
+        "TablePlus": "Inline edit; filters; safe mode"
+      }
+    },
+    {
+      "label": "Administration",
+      "values": {
+        "Postbird": "Live connection monitoring",
+        "DBeaver Community": "Maintenance tools",
+        "pgAdmin": "Dashboard, backup, vacuum, job agent",
+        "TablePlus": "Database sync; code review"
+      }
+    },
+    {
+      "label": "Schema tools",
+      "values": {
+        "Postbird": "Structure, indexes, foreign keys",
+        "DBeaver Community": "ER diagrams in PRO editions",
+        "pgAdmin": "ERD tool, schema diff",
+        "TablePlus": "Structure editing"
+      }
+    },
+    {
+      "label": "AI help",
+      "values": {
+        "Postbird": "AI assistant (Cmd+K)",
+        "DBeaver Community": "AI Chat and @ai command",
+        "pgAdmin": "Not listed",
+        "TablePlus": "Not listed"
+      }
+    },
+    {
+      "label": "Deployment",
+      "values": {
+        "Postbird": "Desktop app",
+        "DBeaver Community": "Desktop app",
+        "pgAdmin": "Desktop or web server",
+        "TablePlus": "Desktop app"
+      }
+    }
+  ],
+  "pricing": [
+    {
+      "label": "Free",
+      "values": {
+        "Postbird": "$0. MIT, all features",
+        "DBeaver Community": "$0. Community edition",
+        "pgAdmin": "$0. Open source",
+        "TablePlus": "Free version. 2 tabs, 2 windows, 2 filters"
+      }
+    },
+    {
+      "label": "Entry paid",
+      "values": {
+        "Postbird": "None",
+        "DBeaver Community": "PRO Lite, $113 a year",
+        "pgAdmin": "None",
+        "TablePlus": "Basic, $99. 1 device, 1 year of updates"
+      }
+    },
+    {
+      "label": "More seats",
+      "values": {
+        "Postbird": "None",
+        "DBeaver Community": "Enterprise, $255 a year",
+        "pgAdmin": "Server mode for teams",
+        "TablePlus": "Standard, $129. 2 devices; Team, $79 a seat from 3"
+      }
+    },
+    {
+      "label": "Subscription",
+      "values": {
+        "Postbird": "None",
+        "DBeaver Community": "Yearly for PRO",
+        "pgAdmin": "None",
+        "TablePlus": "None; renew for updates"
+      }
+    }
+  ],
+  "choose": [
+    "Choose Postbird if you only use Postgres and want a fast, free, minimal client with an AI assistant.",
+    "Choose DBeaver Community if you query several database types and want one free tool.",
+    "Choose pgAdmin if you administer Postgres servers and want ERD, schema diff and a job agent.",
+    "Choose TablePlus if you want a native multi-database app and a $99 one-time license is fine."
+  ],
+  "faq": [
+    {
+      "question": "Which Postgres GUI is free?",
+      "answer": "Postbird (MIT), DBeaver Community (Apache-2.0) and pgAdmin (PostgreSQL licence) are free and open source. TablePlus has a limited free version."
+    },
+    {
+      "question": "How much does TablePlus cost?",
+      "answer": "Basic is $99 for one device with a year of updates, Standard is $129 for two devices, and Team is $79 per seat from three seats. Licenses are one time."
+    },
+    {
+      "question": "Is Postbird only for PostgreSQL?",
+      "answer": "Yes. Postbird supports PostgreSQL 10 to 18.2 and later, on macOS, Windows and Linux."
+    },
+    {
+      "question": "What does DBeaver PRO add?",
+      "answer": "Per DBeaver, PRO adds NoSQL and cloud database support, advanced security and development tools. PRO Lite is $113 a year and Enterprise is $255 a year."
+    },
+    {
+      "question": "Can pgAdmin run on a server?",
+      "answer": "Yes. pgAdmin has a desktop mode and a server mode that supports multiple users over the web."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Postbird",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://postbirdapp.com"
+        },
+        {
+          "title": "GitHub",
+          "url": "https://github.com/Paxa/postbird"
+        },
+        {
+          "title": "Show HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50803342"
+        }
+      ]
+    },
+    {
+      "name": "DBeaver",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://dbeaver.io"
+        },
+        {
+          "title": "editions and pricing",
+          "url": "https://dbeaver.com/edition/"
+        },
+        {
+          "title": "GitHub",
+          "url": "https://github.com/dbeaver/dbeaver"
+        }
+      ]
+    },
+    {
+      "name": "pgAdmin",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://www.pgadmin.org"
+        },
+        {
+          "title": "features",
+          "url": "https://www.pgadmin.org/features/"
+        },
+        {
+          "title": "GitHub",
+          "url": "https://github.com/pgadmin-org/pgadmin4"
+        }
+      ]
+    },
+    {
+      "name": "TablePlus",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://tableplus.com"
+        },
+        {
+          "title": "pricing",
+          "url": "https://tableplus.com/pricing"
+        }
+      ]
+    },
+    {
+      "name": "viaSocket",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://viasocket.com"
+        },
+        {
+          "title": "features",
+          "url": "https://viasocket.com/features"
+        },
+        {
+          "title": "browser actions",
+          "url": "https://viasocket.com/features/browser-actions"
+        },
+        {
+          "title": "pricing",
+          "url": "https://viasocket.com/pricing"
+        }
+      ]
+    }
+  ],
+  "viasocket": {
+    "intro": "viaSocket is not a database client and is not part of this comparison. A client lets you query Postgres by hand; viaSocket connects the results to other apps and agents.",
+    "offers": [
+      "2,300+ app integrations: push query results to Sheets, Slack or a CRM (per viaSocket).",
+      "Triggers and webhooks: start a workflow when an app event or webhook arrives.",
+      "Scheduled execution: run recurring workflows on a schedule (features).",
+      "AI agents and browser actions: agents can call app actions and browse, click and fill in forms on sites with no API (browser actions).",
+      "Free plan: 100K free tool calls a month (pricing)."
+    ],
+    "build": [
+      "A scheduled workflow that sends a daily Postgres report to Slack.",
+      "An agent that reads a vendor portal with no API and logs the result in a sheet.",
+      "A webhook that adds new signups to a CRM."
+    ],
+    "url": "https://viasocket.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=data"
+  }
+}

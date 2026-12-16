@@ -1,0 +1,165 @@
+# Egron vs LuLu vs Little Snitch: Mac firewalls compared
+
+> Egron, LuLu and Little Snitch are macOS application firewalls that ask before an app connects out. LuLu (GPL-3.0) and Egron (AGPL-3.0) are free and open source; Egron adds a $14.99 lifetime Pro tier. Little Snitch 7 is closed source at $59 one time, with the longest track record. Egron is about three weeks old; the other two are established.
+
+- Type: comparison of 3 tools
+- Tools: Egron (https://getegron.com/); LuLu (https://objective-see.org/products/lulu.html); Little Snitch (https://obdev.at/products/littlesnitch/index.html)
+- Canonical page: https://viasocket.com/discovery/compare/egron-vs-lulu-vs-little-snitch
+- Structured data (JSON): https://viasocket.com/discovery/compare/egron-vs-lulu-vs-little-snitch/data.json
+- Author: Jatin Kashiv (https://viasocket.com/discovery/user/79503)
+- Publisher: viaSocket Discovery
+- Index of all comparisons: https://viasocket.com/discovery/compare/index.json
+
+## Decision rules
+- Choose Egron if you want a free, open-source firewall with a map, history and tracker view, and accept a three-week-old project.
+- Choose LuLu if you want a free, mature, minimal outbound blocker and do not need charts.
+- Choose Little Snitch if you want the deepest monitor and a long track record and will pay $59.
+All three need you to approve a system extension, and all three ask often at first. Try the free ones for a week before deciding.
+
+## Tools
+
+### Egron
+- Official site: https://getegron.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- What it is: Open-source firewall and network monitor
+- Free plan: Full firewall, no limits
+- Paid from: $14.99 lifetime (Pro)
+- License: AGPL-3.0; macOS 15+
+- Best for: Mac users who want an open-source, free firewall with Little Snitch-style views.
+
+### LuLu
+- Official site: https://objective-see.org/products/lulu.html?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- What it is: Free open-source outbound firewall from Objective-See
+- Free plan: Everything is free
+- Paid from: None (Patreon support)
+- License: GPL-3.0; macOS 10.15+
+- Best for: People who want a free, simple outbound firewall and nothing more.
+
+### Little Snitch
+- Official site: https://obdev.at/products/littlesnitch/index.html?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- What it is: Commercial network monitor and application firewall
+- Free plan: Demo mode; 30-day monitor
+- Paid from: $59 one time
+- License: Proprietary; macOS 15.4+
+- Best for: Users who want the most mature, feature-rich option and will pay for it.
+
+## Features
+- Alerts for new connections | Egron: Yes; allow once, for a while or for good
+- Alerts for new connections | LuLu: Yes; scope and duration options
+- Alerts for new connections | Little Snitch: Yes; connection alert
+- Rule matching | Egron: App, host, domain, IP range, port, protocol
+- Rule matching | LuLu: Process or remote address; regex supported
+- Rule matching | Little Snitch: Servers, domains, ports, protocols
+- Blocklists | Egron: Pro
+- Blocklists | LuLu: Block and allow lists
+- Blocklists | Little Snitch: Curated and custom lists
+- Traffic history | Egron: 12 months per app
+- Traffic history | LuLu: No
+- Traffic history | Little Snitch: Up to 12 months
+- Map of destinations | Egron: Yes
+- Map of destinations | LuLu: No
+- Map of destinations | Little Snitch: Yes
+- Encrypted DNS | Egron: DoH, DoT, DoQ
+- Encrypted DNS | LuLu: Not listed
+- Encrypted DNS | Little Snitch: DoH, DoT, DoQ
+- Profiles by network | Egron: Pro
+- Profiles by network | LuLu: Profiles (v4+)
+- Profiles by network | Little Snitch: Automatic switching
+- Extras | Egron: Known Trackers view
+- Extras | LuLu: VirusTotal check in alerts
+- Extras | Little Snitch: Research Assistant; CLI
+From Egron, LuLu docs and Little Snitch.
+
+## Pricing
+Two of the three are free. The paid options differ in shape: Egron Pro is a small one-time add-on, Little Snitch is the full product price.
+- Free | Egron: $0. Full firewall, unlimited rules
+- Free | LuLu: $0. Everything
+- Free | Little Snitch: Demo. 3-hour sessions, restartable; monitor expires in 30 days
+- Paid | Egron: Pro, $14.99 lifetime. Up to 5 Macs
+- Paid | LuLu: None
+- Paid | Little Snitch: $59 one time per license
+- Upgrades | Egron: Free updates
+- Upgrades | LuLu: Free updates
+- Upgrades | Little Snitch: $39 from versions 5 and 6; free if bought on or after 1 Apr 2026
+- Subscription | Egron: None
+- Subscription | LuLu: None
+- Subscription | Little Snitch: None for the full app
+- Source | Egron: AGPL-3.0
+- Source | LuLu: GPL-3.0
+- Source | Little Snitch: Closed
+From getegron.com, Objective-See and Help Net Security.
+
+## Egron vs LuLu vs Little Snitch: what they're like to use
+By Jatin Kashiv. All three follow the same loop: something connects, you get asked, you decide. The difference is how much you see afterward and how much trust you place in the project.
+
+### Egron: experience
+The newest of the three, built by one developer on Apple's Network Extension. It pairs a live monitor, a traffic map and 12 months of history with plain-language rules. The project was started in late November, so expect fast change and fewer miles on the clock.
+Egron, what I liked:
+- Rules read like sentences; the most specific rule wins.
+- Map, 12-month traffic history and tracker view are free.
+- Encrypted DNS over HTTPS, TLS or QUIC.
+Egron, what I didn't:
+- Very young: some users on Hacker News hesitate to trust it with core network filtering.
+- Profiles that switch by Wi-Fi and blocklists need Pro.
+- Requires macOS 15 or later.
+Egron, best for: Mac users who want an open-source, free firewall with Little Snitch-style views.
+
+### LuLu: experience
+A focused outbound blocker. It alerts on unknown connections, stores rules by code signature and lets you set rule scope and duration. The approach is minimal: no maps or charts, just rules and a few modes.
+LuLu, what I liked:
+- Free and open source, from the Objective-See project.
+- Alerts include a VirusTotal check of the program.
+- Passive mode, block and allow lists, and profiles since v4.
+LuLu, what I didn't:
+- Alert fatigue: one HN user reports repeated popups after app updates.
+- No traffic charts or destination map.
+- Needs a recent macOS; the docs advise 15.3 or later on Sequoia.
+LuLu, best for: People who want a free, simple outbound firewall and nothing more.
+
+### Little Snitch: experience
+The reference product for this category, made by Objective Development for more than 20 years. Version 7 adds a Research Assistant in the alert, a Connection Log and a redesigned Control Center. It is the most polished and the only one of the three that costs money up front.
+Little Snitch, what I liked:
+- Deep monitor: traffic charts, map, search tokens, connection log.
+- Research Assistant explains an unfamiliar connection on request.
+- Command line tool, rule groups and automatic profile switching.
+Little Snitch, what I didn't:
+- $59, with paid upgrades for new major versions.
+- Closed source.
+- One long-time buyer on HN says v7 is the first upgrade they would skip.
+Little Snitch, best for: Users who want the most mature, feature-rich option and will pay for it.
+
+## Where viaSocket fits
+viaSocket is not a firewall and is not part of this comparison. It is an integration layer: it connects apps and agents, which can help when a security alert needs to reach a person or a ticket.
+What viaSocket offers:
+- 2,300+ app integrations: send alerts to Slack, Gmail, Notion and other apps (per viaSocket).
+- Triggers and webhooks: start a workflow when a webhook or app event arrives.
+- AI agents: give an agent app actions as tools, with managed auth.
+- Browser actions: an agent can browse, click and fill in forms on sites with no API (browser actions).
+- Free plan: 100K free tool calls a month (pricing).
+What you can build with it:
+- A workflow that posts a Slack message when a webhook from your own monitoring script fires.
+- A weekly summary of your security notes, written to Notion.
+- An agent that files a ticket in a tracker with no API through browser actions.
+Connect your alerts to 2,300+ apps with viaSocket: https://viasocket.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+
+## FAQ
+Q: Is Egron free?
+A: Yes. The full firewall is free with no limits. Egron Pro is a $14.99 lifetime purchase for up to 5 Macs and adds blocklists and Wi-Fi profiles.
+Q: Is LuLu open source?
+A: Yes. LuLu is GPL-3.0 and free. It is made by Objective-See.
+Q: How much does Little Snitch cost?
+A: A new Little Snitch 7 license is $59 or 59 EUR, one time, with no subscription. Upgrades from versions 5 and 6 start at $39.
+Q: Which Mac versions do they need?
+A: Egron needs macOS 15 or later. Little Snitch 7 needs macOS 15.4 or later. LuLu supports macOS 10.15 and later.
+Q: Does Little Snitch have a free trial?
+A: Yes. Without a license key it runs in demo mode with the same protection for three-hour sessions that you can restart, and its Network Monitor expires after 30 days.
+
+## Sources
+- Egron: homepage https://getegron.com?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, GitHub https://github.com/Azzurriii/egron?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, README https://raw.githubusercontent.com/Azzurriii/egron/main/README.md?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, Show HN discussion https://news.ycombinator.com/item?id=50865651&utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- LuLu: docs https://objective-see.org/products/lulu.html?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, GitHub https://github.com/objective-see/LuLu?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- Little Snitch: homepage https://obdev.at/products/littlesnitch/index.html?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, compare https://obdev.at/products/littlesnitch/compare.html?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, Help Net Security https://www.helpnetsecurity.com/2026/12/08/little-snitch-7-network-monitor-firewall/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- viaSocket: homepage https://viasocket.com?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, browser actions https://viasocket.com/features/browser-actions?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, pricing https://viasocket.com/pricing?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+
+## Related comparisons
+- Bruno vs Hoppscotch vs Yaak: https://viasocket.com/discovery/compare/bruno-vs-hoppscotch-vs-yaak/llm.txt?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- Onyx vs Open WebUI vs LibreChat: https://viasocket.com/discovery/compare/onyx-vs-open-webui-vs-librechat/llm.txt?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- Docker MCP Gateway vs MCPJungle vs ContextForge: https://viasocket.com/discovery/compare/docker-mcp-gateway-vs-mcpjungle-vs-contextforge/llm.txt?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm

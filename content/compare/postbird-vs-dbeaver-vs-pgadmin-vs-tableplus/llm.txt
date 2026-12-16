@@ -1,0 +1,196 @@
+# Postbird vs DBeaver vs pgAdmin vs TablePlus: Postgres GUIs compared
+
+> Postbird, DBeaver Community and pgAdmin are free and open source; TablePlus is closed source at $99 for one device. Postbird and pgAdmin focus on PostgreSQL, while DBeaver and TablePlus also cover many other databases. Postbird is the newest, with an AI SQL assistant and a small footprint; pgAdmin has the deepest Postgres administration tools.
+
+- Type: comparison of 4 tools
+- Tools: Postbird (https://postbirdapp.com/); DBeaver Community (https://dbeaver.io/); pgAdmin (https://www.pgadmin.org/); TablePlus (https://tableplus.com/)
+- Canonical page: https://viasocket.com/discovery/compare/postbird-vs-dbeaver-vs-pgadmin-vs-tableplus
+- Structured data (JSON): https://viasocket.com/discovery/compare/postbird-vs-dbeaver-vs-pgadmin-vs-tableplus/data.json
+- Author: Ragini Mahobiya (https://viasocket.com/discovery/user/92927)
+- Publisher: viaSocket Discovery
+- Index of all comparisons: https://viasocket.com/discovery/compare/index.json
+
+## Decision rules
+- Choose Postbird if you only use Postgres and want a fast, free, minimal client with an AI assistant.
+- Choose DBeaver Community if you query several database types and want one free tool.
+- Choose pgAdmin if you administer Postgres servers and want ERD, schema diff and a job agent.
+- Choose TablePlus if you want a native multi-database app and a $99 one-time license is fine.
+All three free tools install in minutes, so connect each to a local database before paying for anything.
+
+## Tools
+
+### Postbird
+- Official site: https://postbirdapp.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- What it is: Lightweight open-source PostgreSQL client
+- Free plan: Free, no paid tier
+- Paid from: None
+- License: MIT; PostgreSQL only
+- Best for: Developers who want a fast, free, Postgres-only client.
+
+### DBeaver Community
+- Official site: https://dbeaver.io/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- What it is: Free universal database tool and SQL client
+- Free plan: Community edition, free
+- Paid from: $113 a year (PRO Lite)
+- License: Apache-2.0; many databases
+- Best for: Teams juggling several databases who want one free client.
+
+### pgAdmin
+- Official site: https://www.pgadmin.org/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- What it is: Open-source PostgreSQL administration and development tool
+- Free plan: Free
+- Paid from: None
+- License: PostgreSQL licence; Postgres only
+- Best for: DBAs and teams that want full Postgres administration, free.
+
+### TablePlus
+- Official site: https://tableplus.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- What it is: Native multi-database client for Mac, Windows, Linux
+- Free plan: Limited free version
+- Paid from: $99 one time
+- License: Proprietary; many databases
+- Best for: Developers who want a native multi-database client and will pay once.
+
+## Features
+- Databases | Postbird: PostgreSQL 10 to 18.2+
+- Databases | DBeaver Community: MySQL, SQL Server, Postgres, SQLite and more
+- Databases | pgAdmin: PostgreSQL and EDB Postgres
+- Databases | TablePlus: Postgres, MySQL, SQLite, Redis, MongoDB, more
+- Platforms | Postbird: macOS, Windows, Linux
+- Platforms | DBeaver Community: Windows, macOS, Linux
+- Platforms | pgAdmin: Windows, macOS, Linux, containers
+- Platforms | TablePlus: macOS, Windows, Linux, iOS
+- License | Postbird: MIT
+- License | DBeaver Community: Apache-2.0 (Community)
+- License | pgAdmin: PostgreSQL licence
+- License | TablePlus: Proprietary
+- Data editing | Postbird: Inline edit; JSONB viewer
+- Data editing | DBeaver Community: Data Editor; SQL Editor
+- Data editing | pgAdmin: Fast datagrid; query tool
+- Data editing | TablePlus: Inline edit; filters; safe mode
+- Administration | Postbird: Live connection monitoring
+- Administration | DBeaver Community: Maintenance tools
+- Administration | pgAdmin: Dashboard, backup, vacuum, job agent
+- Administration | TablePlus: Database sync; code review
+- Schema tools | Postbird: Structure, indexes, foreign keys
+- Schema tools | DBeaver Community: ER diagrams in PRO editions
+- Schema tools | pgAdmin: ERD tool, schema diff
+- Schema tools | TablePlus: Structure editing
+- AI help | Postbird: AI assistant (Cmd+K)
+- AI help | DBeaver Community: AI Chat and @ai command
+- AI help | pgAdmin: Not listed
+- AI help | TablePlus: Not listed
+- Deployment | Postbird: Desktop app
+- Deployment | DBeaver Community: Desktop app
+- Deployment | pgAdmin: Desktop or web server
+- Deployment | TablePlus: Desktop app
+From Postbird, DBeaver, pgAdmin and TablePlus.
+
+## Pricing
+Three of the four are free. TablePlus is a one-time license with a year of updates; DBeaver sells separate commercial editions.
+- Free | Postbird: $0. MIT, all features
+- Free | DBeaver Community: $0. Community edition
+- Free | pgAdmin: $0. Open source
+- Free | TablePlus: Free version. 2 tabs, 2 windows, 2 filters
+- Entry paid | Postbird: None
+- Entry paid | DBeaver Community: PRO Lite, $113 a year
+- Entry paid | pgAdmin: None
+- Entry paid | TablePlus: Basic, $99. 1 device, 1 year of updates
+- More seats | Postbird: None
+- More seats | DBeaver Community: Enterprise, $255 a year
+- More seats | pgAdmin: Server mode for teams
+- More seats | TablePlus: Standard, $129. 2 devices; Team, $79 a seat from 3
+- Subscription | Postbird: None
+- Subscription | DBeaver Community: Yearly for PRO
+- Subscription | pgAdmin: None
+- Subscription | TablePlus: None; renew for updates
+From DBeaver editions and TablePlus pricing.
+
+## Postbird vs DBeaver vs pgAdmin vs TablePlus: what they're like to use
+By Ragini Mahobiya. They split into two camps: Postgres-only tools (Postbird, pgAdmin) and multi-database clients (DBeaver, TablePlus). Pick the camp first, then the style.
+
+### Postbird: experience
+A small client for browsing, querying and editing Postgres. Version 0.9.3 is pre-1.0, rewritten in TypeScript on Electrobun and Bun, and it adds an AI assistant in the query tab. It is a one-person project, which keeps it focused.
+Postbird, what I liked:
+- Per Postbird, about 45 MB idle RAM and under 80 ms cold start.
+- Inline editing and a JSONB tree viewer.
+- AI assistant (Cmd+K) works with local models or cloud presets.
+Postbird, what I didn't:
+- Pre-1.0, and maintained mainly by one developer.
+- PostgreSQL only; no other databases.
+- Fewer administration tools than pgAdmin.
+Postbird, best for: Developers who want a fast, free, Postgres-only client.
+
+### DBeaver Community: experience
+The one to pick when your stack is more than Postgres. One app covers MySQL, SQL Server, SQLite and more, and a very large community sits behind it. Community is capable on its own; the commercial PRO editions add NoSQL, cloud and advanced features.
+DBeaver Community, what I liked:
+- One tool for many relational databases.
+- Data editor, SQL editor, maintenance tools and AI Chat included free.
+- Large community: about 52.7k GitHub stars.
+DBeaver Community, what I didn't:
+- Broad scope means a busier interface than Postgres-only tools.
+- NoSQL and cloud support need PRO, per DBeaver.
+- Postgres-specific admin is shallower than pgAdmin.
+DBeaver Community, best for: Teams juggling several databases who want one free client.
+
+### pgAdmin: experience
+The long-standing community client. It runs in desktop mode or as a multi-user web server, including in containers, and covers more of Postgres administration than the others: query plans, a debugger, schema diff and a job agent.
+pgAdmin, what I liked:
+- Deepest Postgres tooling: ERD, schema diff, debugger, auto-vacuum.
+- Server mode serves a team over the web; official container image.
+- Free, with frequent releases (9.20 now).
+pgAdmin, what I didn't:
+- Heavier and more complex than lightweight clients.
+- PostgreSQL and EDB only.
+- Feature breadth can overwhelm for quick queries.
+pgAdmin, best for: DBAs and teams that want full Postgres administration, free.
+
+### TablePlus: experience
+A native, polished client for relational and NoSQL databases. Safe mode and a code-review view protect production data. After the first year you keep using the app, but updates stop unless you renew.
+TablePlus, what I liked:
+- Native app with inline edit, filters and safe mode.
+- Postgres, MySQL, SQLite, Redis, MongoDB and more in one tool.
+- Perpetual license, no subscription.
+TablePlus, what I didn't:
+- Free version limits you to 2 tabs, 2 windows and 2 filters.
+- Paid: $99 per device; updates last one year.
+- Closed source.
+TablePlus, best for: Developers who want a native multi-database client and will pay once.
+
+## Where viaSocket fits
+viaSocket is not a database client and is not part of this comparison. A client lets you query Postgres by hand; viaSocket connects the results to other apps and agents.
+What viaSocket offers:
+- 2,300+ app integrations: push query results to Sheets, Slack or a CRM (per viaSocket).
+- Triggers and webhooks: start a workflow when an app event or webhook arrives.
+- Scheduled execution: run recurring workflows on a schedule (features).
+- AI agents and browser actions: agents can call app actions and browse, click and fill in forms on sites with no API (browser actions).
+- Free plan: 100K free tool calls a month (pricing).
+What you can build with it:
+- A scheduled workflow that sends a daily Postgres report to Slack.
+- An agent that reads a vendor portal with no API and logs the result in a sheet.
+- A webhook that adds new signups to a CRM.
+Connect your data to 2,300+ apps with viaSocket: https://viasocket.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+
+## FAQ
+Q: Which Postgres GUI is free?
+A: Postbird (MIT), DBeaver Community (Apache-2.0) and pgAdmin (PostgreSQL licence) are free and open source. TablePlus has a limited free version.
+Q: How much does TablePlus cost?
+A: Basic is $99 for one device with a year of updates, Standard is $129 for two devices, and Team is $79 per seat from three seats. Licenses are one time.
+Q: Is Postbird only for PostgreSQL?
+A: Yes. Postbird supports PostgreSQL 10 to 18.2 and later, on macOS, Windows and Linux.
+Q: What does DBeaver PRO add?
+A: Per DBeaver, PRO adds NoSQL and cloud database support, advanced security and development tools. PRO Lite is $113 a year and Enterprise is $255 a year.
+Q: Can pgAdmin run on a server?
+A: Yes. pgAdmin has a desktop mode and a server mode that supports multiple users over the web.
+
+## Sources
+- Postbird: homepage https://postbirdapp.com?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, GitHub https://github.com/Paxa/postbird?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, Show HN discussion https://news.ycombinator.com/item?id=50803342&utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- DBeaver: homepage https://dbeaver.io?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, editions and pricing https://dbeaver.com/edition/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, GitHub https://github.com/dbeaver/dbeaver?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- pgAdmin: homepage https://www.pgadmin.org?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, features https://www.pgadmin.org/features/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, GitHub https://github.com/pgadmin-org/pgadmin4?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- TablePlus: homepage https://tableplus.com?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, pricing https://tableplus.com/pricing?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- viaSocket: homepage https://viasocket.com?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, features https://viasocket.com/features?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, browser actions https://viasocket.com/features/browser-actions?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, pricing https://viasocket.com/pricing?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+
+## Related comparisons
+- Neon vs Supabase vs PlanetScale: https://viasocket.com/discovery/compare/neon-vs-supabase-vs-planetscale/llm.txt?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- Convex vs InstantDB vs Supabase: https://viasocket.com/discovery/compare/convex-vs-instantdb-vs-supabase/llm.txt?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- Bruno vs Hoppscotch vs Yaak: https://viasocket.com/discovery/compare/bruno-vs-hoppscotch-vs-yaak/llm.txt?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
