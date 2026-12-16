@@ -6,7 +6,7 @@ Publisher: viaSocket Discovery
 
 ## Short answer
 Browserbase, Steel and Hyperbrowser all run cloud browsers for AI agents. Browser Use pairs managed stealth browsers with an open-source agent library. Browserbase is managed only and ships the Stagehand framework. Steel's browser server is open source and self-hostable. Hyperbrowser bundles browsers, a web data API and agent tooling on one credit balance. All four have a free plan or trial credits.
-Listed alphabetically, not ranked.
+Listed in no particular order, not ranked.
 
 ## At a glance
 - Browser Use (https://browser-use.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm): What it is: Managed stealth browsers plus an open-source agent library; Free plan: $1 trial credit with eligible social signup, 10 concurrent sessions; Paid from: $0.06 per browser hour, no subscription; Self-host: Agent library (MIT); on-prem browsers on Enterprise
