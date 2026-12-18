@@ -1,0 +1,27 @@
+{
+  "title": "PostHog vs Amplitude vs Mixpanel for analytics",
+  "description": "Amplitude's free plan has 2M events. At 10M events a month, listed prices are about $324 on PostHog and $576 on Mixpanel.",
+  "canonical": "https://viasocket.com/discovery/compare/posthog-vs-amplitude-vs-mixpanel",
+  "authorId": 22351,
+  "authorName": "Abhijeet Singh",
+  "publishedAt": "2026-12-18",
+  "category": "Compare",
+  "h1": "PostHog vs Amplitude vs Mixpanel: product analytics compared",
+  "readMinutes": 6,
+  "type": "comparison",
+  "dateModified": "2026-12-18",
+  "tools": [
+    {
+      "name": "PostHog",
+      "url": "https://posthog.com/"
+    },
+    {
+      "name": "Amplitude",
+      "url": "https://amplitude.com/"
+    },
+    {
+      "name": "Mixpanel",
+      "url": "https://mixpanel.com/"
+    }
+  ]
+}

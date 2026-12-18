@@ -1,0 +1,152 @@
+<p class="answer"><strong>Short answer:</strong> Pangolin, Tailscale and Cloudflare Tunnel reach private apps without open inbound ports. Pangolin is an AGPL-3.0 tunneled reverse proxy and VPN you can self-host; its cloud starts at $4 per user per month. Tailscale is a hosted WireGuard mesh at $8 per user. Cloudflare Tunnel is Cloudflare's connector, with a $0 Zero Trust plan for up to 50 users.</p>
+
+<h2 id="glance">At a glance</h2>
+<div class="glance">
+<div class="gc"><div class="hd"><img src="/discovery/compare-logos/pangolin.png" alt="Pangolin logo" width="36" height="36"><b>Pangolin</b></div>
+<div><div class="lab">What it is</div>Open-source tunneled reverse proxy and identity-based VPN</div>
+<div><div class="lab">Free plan</div>Cloud Basic: 5 users; self-hosting free</div>
+<div><div class="lab">Paid from</div>$4 per user per month (Team)</div>
+<div><div class="lab">Self-host</div>Yes; AGPL-3.0 plus commercial edition</div>
+<a class="btn" href="https://pangolin.net/?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=glance" rel="noopener">Visit Pangolin</a></div>
+<div class="gc"><div class="hd"><img src="/discovery/compare-logos/tailscale.png" alt="Tailscale logo" width="36" height="36"><b>Tailscale</b></div>
+<div><div class="lab">What it is</div>Hosted WireGuard mesh VPN with identity-based access</div>
+<div><div class="lab">Free plan</div>Personal: 6 users, non-commercial</div>
+<div><div class="lab">Paid from</div>$8 per user per month (Standard)</div>
+<div><div class="lab">License</div>Client BSD-3-Clause; hosted control plane</div>
+<a class="btn" href="https://tailscale.com/?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=glance" rel="noopener">Visit Tailscale</a></div>
+<div class="gc"><div class="hd"><img src="/discovery/compare-logos/cloudflare-tunnel.png" alt="Cloudflare Tunnel logo" width="36" height="36"><b>Cloudflare Tunnel</b></div>
+<div><div class="lab">What it is</div>Cloudflare's outbound connector into its Zero Trust network</div>
+<div><div class="lab">Free plan</div>$0, up to 50 users</div>
+<div><div class="lab">Paid from</div>$7 per user per month</div>
+<div><div class="lab">License</div>cloudflared Apache-2.0; hosted by Cloudflare</div>
+<a class="btn" href="https://www.cloudflare.com/products/tunnel/?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=glance" rel="noopener">Visit Cloudflare Tunnel</a></div>
+</div>
+
+<h2 id="features">Pangolin vs Tailscale vs Cloudflare Tunnel features</h2>
+<div class="scroll"><table>
+<thead><tr><th>Feature</th><th><span><img src="/discovery/compare-logos/pangolin.png" alt="Pangolin logo" width="36" height="36"> Pangolin</span></th><th><span><img src="/discovery/compare-logos/tailscale.png" alt="Tailscale logo" width="36" height="36"> Tailscale</span></th><th><span><img src="/discovery/compare-logos/cloudflare-tunnel.png" alt="Cloudflare Tunnel logo" width="36" height="36"> Cloudflare Tunnel</span></th></tr></thead>
+<tbody>
+<tr><td>Core model</td><td>Tunneled reverse proxy plus VPN</td><td>Mesh VPN between devices</td><td>Outbound connector to Cloudflare</td></tr>
+<tr><td>Hosting</td><td>Self-host or Pangolin Cloud</td><td>Hosted by Tailscale</td><td>Hosted by Cloudflare</td></tr>
+<tr><td>Client license</td><td>AGPL-3.0; Enterprise Edition commercial</td><td>BSD-3-Clause; some GUIs closed</td><td>cloudflared Apache-2.0</td></tr>
+<tr><td>Public web apps</td><td>Yes; reverse proxy, automatic SSL</td><td>Funnel (beta); ports 443, 8443, 10000</td><td>Yes; public hostnames</td></tr>
+<tr><td>Private access</td><td>Clients on 5 platforms</td><td>Core use; mesh of devices</td><td>Cloudflare One Client with routes</td></tr>
+<tr><td>Protocols</td><td>HTTP(S), SSH, RDP, VNC</td><td>Device-to-device; Tailscale SSH</td><td>HTTP, SSH, RDP and others</td></tr>
+<tr><td>Identity</td><td>Any OIDC provider; roles per resource</td><td>Identity-based ACLs and grants</td><td>Gateway policies by identity, posture</td></tr>
+<tr><td>Traffic path</td><td>Peer-to-peer WireGuard or your server</td><td>Direct peers, relay fallback</td><td>Via nearest Cloudflare data center</td></tr>
+<tr><td>What you run</td><td>Pangolin, Traefik, optional Gerbil; Docker</td><td>Client on each device</td><td>cloudflared connector at the origin</td></tr>
+</tbody></table></div>
+<p class="src">From <a href="https://pangolin.net/?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=features" rel="nofollow noopener">Pangolin</a>, <a href="https://github.com/fosrl/pangolin?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=features" rel="nofollow noopener">Pangolin GitHub</a>, <a href="https://tailscale.com/?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=features" rel="nofollow noopener">Tailscale</a>, <a href="https://tailscale.com/kb/1223/funnel?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=features" rel="nofollow noopener">Tailscale Funnel docs</a> and <a href="https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=features" rel="nofollow noopener">Cloudflare Tunnel docs</a>.</p>
+
+<h2 id="pricing">Pangolin vs Tailscale vs Cloudflare Tunnel pricing</h2>
+<p>All three have a free tier. Pangolin Cloud is the lowest per seat; Pangolin also has a self-hosted license that is free under a revenue threshold.</p>
+<div class="scroll"><table>
+<thead><tr><th>Plan</th><th><span><img src="/discovery/compare-logos/pangolin.png" alt="Pangolin logo" width="36" height="36"> Pangolin</span></th><th><span><img src="/discovery/compare-logos/tailscale.png" alt="Tailscale logo" width="36" height="36"> Tailscale</span></th><th><span><img src="/discovery/compare-logos/cloudflare-tunnel.png" alt="Cloudflare Tunnel logo" width="36" height="36"> Cloudflare Tunnel</span></th></tr></thead>
+<tbody>
+<tr><td>Free</td><td><b>$0.</b> Cloud Basic: 5 users, 5 sites; Community Edition self-host</td><td><b>$0.</b> 6 users, unlimited devices, non-commercial</td><td><b>$0.</b> Zero Trust Free: up to 50 users</td></tr>
+<tr><td>Entry paid</td><td><b>$4</b> per user per month (Team, up to 50 users)</td><td><b>$8</b> per user per month (Standard)</td><td><b>$7</b> per user per month (pay-as-you-go)</td></tr>
+<tr><td>Higher tier</td><td><b>$9</b> per user per month (Business, 250 users)</td><td><b>$18</b> per user per month (Premium)</td><td>Enterprise contract, custom price</td></tr>
+<tr><td>10 users, monthly</td><td><b>$40</b> (Team)</td><td><b>$80</b> (Standard)</td><td><b>$70</b> (pay-as-you-go) or $0 on Free</td></tr>
+<tr><td>Self-hosted license</td><td><b>$15</b> per user and <b>$7</b> per site per year above $100,000 revenue; free below</td><td>Not applicable</td><td>Not applicable</td></tr>
+<tr><td>Enterprise</td><td>Custom; SLA and SIEM log streaming</td><td>Custom</td><td>Custom</td></tr>
+</tbody></table></div>
+<p class="src">From <a href="https://pangolin.net/pricing?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=pricing" rel="nofollow noopener">Pangolin pricing</a>, <a href="https://tailscale.com/pricing?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=pricing" rel="nofollow noopener">Tailscale pricing</a> and <a href="https://www.cloudflare.com/plans/zero-trust-services/?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=pricing" rel="nofollow noopener">Cloudflare Zero Trust plans</a>. The 10-user row is rate times 10.</p>
+
+<h2 id="experience">Pangolin vs Tailscale vs Cloudflare Tunnel: what they're like to use</h2>
+<p>The real split is who runs the middle. Pangolin lets you run it, Tailscale and Cloudflare run it for you. After that, it comes down to whether you publish apps to the web or connect devices to each other.</p>
+
+<h3 style="display:flex;align-items:center;gap:12px"><img src="/discovery/compare-logos/pangolin.png" alt="Pangolin logo" width="36" height="36">Pangolin</h3>
+<p>Pangolin puts public web apps and private client access in one stack that you can run on a small server or use as a cloud service. Reading the quick install, you download a script, answer prompts for edition, domain and email, then create the admin account with a token from the container logs. It needs a server with a public IP.</p>
+<p><strong>What I liked</strong></p>
+<ul>
+<li>One platform covers public HTTPS apps and private network access.</li>
+<li>Self-hosting is free under AGPL-3.0, with a short Docker installer.</li>
+<li>Browser access to SSH, RDP and VNC with no open ports at the site.</li>
+</ul>
+<p><strong>What I didn't</strong></p>
+<ul>
+<li>You run and secure the server: public IP, domain and four open ports.</li>
+<li>Dual licensing draws questions: users on Hacker News pressed on the commercial edition.</li>
+<li>Throughput numbers are not published; commenters asked about 4K streaming.</li>
+</ul>
+<p><strong>Best for:</strong> Self-hosters who want public apps and private access from one server they control.</p>
+
+<h3 style="display:flex;align-items:center;gap:12px"><img src="/discovery/compare-logos/tailscale.png" alt="Tailscale logo" width="36" height="36">Tailscale</h3>
+<p>Tailscale is the device-to-device option: every machine joins a private network and policies decide who reaches what. Users on Hacker News praise how little configuration it needs across Linux, Windows, macOS and mobile.</p>
+<p><strong>What I liked</strong></p>
+<ul>
+<li>Devices connect directly when they can, with relay fallback.</li>
+<li>Personal plan allows 6 users and unlimited devices.</li>
+<li>Client code is BSD-3-Clause and widely used across platforms.</li>
+</ul>
+<p><strong>What I didn't</strong></p>
+<ul>
+<li>The control plane is hosted by Tailscale; some users look to Headscale.</li>
+<li>Free plan is for non-commercial use, and paid seats are billed even if vacant.</li>
+<li>Public sharing through Funnel is in beta and limited to three ports.</li>
+</ul>
+<p><strong>Best for:</strong> Teams and individuals who want a private mesh between devices with minimal setup.</p>
+
+<h3 style="display:flex;align-items:center;gap:12px"><img src="/discovery/compare-logos/cloudflare-tunnel.png" alt="Cloudflare Tunnel logo" width="36" height="36">Cloudflare Tunnel</h3>
+<p>The cloudflared daemon opens outbound connections to the nearest Cloudflare data center, so you can block all inbound traffic. It publishes web apps and, with the Cloudflare One Client, private networks.</p>
+<p><strong>What I liked</strong></p>
+<ul>
+<li>Outbound-only: no inbound listener, no open ports.</li>
+<li>Tunnels are included on the $0 Zero Trust plan.</li>
+<li>cloudflared is Apache-2.0 and installs on Linux, macOS, Windows and Docker.</li>
+</ul>
+<p><strong>What I didn't</strong></p>
+<ul>
+<li>Traffic runs through Cloudflare; Hacker News commenters note TLS ends there.</li>
+<li>Per Cloudflare, video and large files on public hostnames need a paid service on lower plans.</li>
+<li>gRPC works only through private subnet routing.</li>
+</ul>
+<p><strong>Best for:</strong> Teams who want a managed connector and accept Cloudflare as a hosted dependency.</p>
+
+<h2 id="choose">Which to choose</h2>
+<ul>
+<li><b>Choose Pangolin</b> if you want to run the server yourself and publish web apps and private resources from one place.</li>
+<li><b>Choose Tailscale</b> if you mainly connect your own devices and want direct connections with little setup.</li>
+<li><b>Choose Cloudflare Tunnel</b> if you want a managed connector, under 50 users on the $0 plan, and accept traffic through Cloudflare.</li>
+</ul>
+<p class="fit">All three keep inbound ports closed on the protected side. Pangolin is the one that needs a server you maintain.</p>
+
+<h2 id="viasocket">Where viaSocket fits</h2>
+<p>viaSocket is not a tunnel or VPN and is not part of this comparison. It is an integration layer for apps and AI agents, and it can help once a service is reachable, for example by acting on alerts or webhooks from your own infrastructure.</p>
+<p><strong>What viaSocket offers</strong></p>
+<ul>
+<li><b>2,300+ app integrations:</b> connect apps such as Slack, Gmail and Notion (<a href="https://viasocket.com?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=fits" rel="noopener">per viaSocket</a>).</li>
+<li><b>Triggers and webhooks:</b> start a workflow when an event or webhook arrives.</li>
+<li><b>AI agents and MCP:</b> give an agent app actions as tools, with managed auth.</li>
+<li><b>Browser actions:</b> an agent can browse, click, fill in forms and read pages on sites with no API (<a href="https://viasocket.com/features/browser-actions?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=fits" rel="noopener">browser actions</a>).</li>
+<li><b>Free plan:</b> 100K free tool calls a month (<a href="https://viasocket.com/pricing?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=fits" rel="noopener">pricing</a>).</li>
+</ul>
+<p><strong>What you can build with it</strong></p>
+<ul>
+<li>A workflow that posts to Slack when your uptime script calls a webhook.</li>
+<li>A log of access or deploy events written to a sheet or Notion.</li>
+<li>An agent that fills in a form on a portal with no API through browser actions.</li>
+</ul>
+<a class="btnp" href="https://viasocket.com/?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=fits">Connect your infrastructure alerts to 2,300+ apps with viaSocket &rarr;</a>
+
+<h2 id="faq">FAQ</h2>
+<details><summary>Is Pangolin open source?</summary><p>The Community Edition is AGPL-3.0. The Enterprise Edition is under the Fossorial Commercial License and is free for personal use and for businesses under $100,000 in annual revenue, per Pangolin.</p></details>
+<details><summary>How much does Tailscale cost?</summary><p>Tailscale Personal is $0 for up to 6 users and non-commercial use. Standard is $8 per user per month and Premium is $18, with Enterprise on custom pricing.</p></details>
+<details><summary>Is Cloudflare Tunnel free?</summary><p>Tunnels are listed as included on all Cloudflare Zero Trust plans. The Free plan is $0 for up to 50 users; pay-as-you-go is $7 per user per month.</p></details>
+<details><summary>Do I need a server for Pangolin?</summary><p>For self-hosting, yes: a Linux server with a public IP, a domain, Docker and ports 80, 443, 51820 and 21820 open. Pangolin Cloud removes that need.</p></details>
+<details><summary>Can Cloudflare Tunnel stream video?</summary><p>On Free, Pro and Business plans, Cloudflare says public hostnames need a specific paid service for video and other large files. Private network routes are not subject to that restriction.</p></details>
+
+<h2>Sources</h2>
+<ul class="srcs">
+<li>Pangolin: <a href="https://pangolin.net/?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="nofollow noopener">homepage</a>, <a href="https://pangolin.net/pricing?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="nofollow noopener">pricing</a>, <a href="https://github.com/fosrl/pangolin?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="nofollow noopener">GitHub</a>, <a href="https://docs.pangolin.net/self-host/quick-install?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="nofollow noopener">quick install</a>, <a href="https://news.ycombinator.com/item?id=44526015&amp;utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="nofollow noopener">Show HN launch</a>, <a href="https://news.ycombinator.com/item?id=47022745&amp;utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="nofollow noopener">Show HN identity VPN</a></li>
+<li>Tailscale: <a href="https://tailscale.com/?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="nofollow noopener">homepage</a>, <a href="https://tailscale.com/pricing?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="nofollow noopener">pricing</a>, <a href="https://github.com/tailscale/tailscale?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="nofollow noopener">GitHub</a>, <a href="https://tailscale.com/kb/1223/funnel?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="nofollow noopener">Funnel docs</a>, <a href="https://news.ycombinator.com/item?id=47063005&amp;utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="nofollow noopener">HN discussion</a>, <a href="https://news.ycombinator.com/item?id=43270835&amp;utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="nofollow noopener">HN discussion on speed and relays</a></li>
+<li>Cloudflare Tunnel: <a href="https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="nofollow noopener">docs</a>, <a href="https://www.cloudflare.com/plans/zero-trust-services/?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="nofollow noopener">plans</a>, <a href="https://github.com/cloudflare/cloudflared?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="nofollow noopener">cloudflared GitHub</a>, <a href="https://developers.cloudflare.com/cloudflare-one/faq/cloudflare-tunnels-faq/?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="nofollow noopener">Tunnel FAQ</a>, <a href="https://news.ycombinator.com/item?id=49754785&amp;utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="nofollow noopener">HN on Quick Tunnels</a>, <a href="https://news.ycombinator.com/item?id=45946865&amp;utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="nofollow noopener">HN on Zero Trust tunnels</a></li>
+<li>viaSocket: <a href="https://viasocket.com?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="noopener">homepage</a>, <a href="https://viasocket.com/features?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="noopener">features</a>, <a href="https://viasocket.com/features/browser-actions?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="noopener">browser actions</a>, <a href="https://viasocket.com/pricing?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="noopener">pricing</a></li>
+</ul>
+
+<h2>More comparisons</h2>
+<div class="more">
+<a href="https://viasocket.com/discovery/compare/egron-vs-lulu-vs-little-snitch?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=more">Egron vs LuLu vs Little Snitch<small>Compare</small></a>
+<a href="https://viasocket.com/discovery/compare/onyx-vs-open-webui-vs-librechat?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=more">Onyx vs Open WebUI vs LibreChat<small>Compare</small></a>
+<a href="https://viasocket.com/discovery/compare/docker-mcp-gateway-vs-mcpjungle-vs-contextforge?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=more">Docker MCP Gateway vs MCPJungle vs ContextForge<small>Compare</small></a>
+</div>

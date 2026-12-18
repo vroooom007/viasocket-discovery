@@ -1,0 +1,27 @@
+{
+  "title": "Pangolin vs Tailscale vs Cloudflare Tunnel",
+  "description": "Pangolin is self-hostable (AGPL-3.0); Tailscale is a hosted mesh at $8 per user; Cloudflare Tunnel is $0 up to 50 users. Compare hosting, access and price.",
+  "canonical": "https://viasocket.com/discovery/compare/pangolin-vs-tailscale-vs-cloudflare-tunnel",
+  "authorId": 6485,
+  "authorName": "Vaishali Raghuvanshi",
+  "publishedAt": "2026-12-18",
+  "category": "Compare",
+  "h1": "Pangolin vs Tailscale vs Cloudflare Tunnel: identity-based access compared",
+  "readMinutes": 6,
+  "type": "comparison",
+  "dateModified": "2026-12-18",
+  "tools": [
+    {
+      "name": "Pangolin",
+      "url": "https://pangolin.net/"
+    },
+    {
+      "name": "Tailscale",
+      "url": "https://tailscale.com/"
+    },
+    {
+      "name": "Cloudflare Tunnel",
+      "url": "https://www.cloudflare.com/products/tunnel/"
+    }
+  ]
+}

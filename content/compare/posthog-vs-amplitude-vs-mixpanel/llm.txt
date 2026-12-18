@@ -1,0 +1,165 @@
+# PostHog vs Amplitude vs Mixpanel: product analytics compared
+
+> PostHog, Amplitude and Mixpanel are product analytics platforms. PostHog bundles analytics, replay and flags, and can be self-hosted. Amplitude pairs analytics with AI agents and experimentation. Mixpanel focuses on reports with published tier prices. At 10M events a month, listed prices work out to about $324 on PostHog and $576 on Mixpanel (annual billing); Amplitude lists no rate.
+
+- Type: comparison of 3 tools
+- Tools: PostHog (https://posthog.com/); Amplitude (https://amplitude.com/); Mixpanel (https://mixpanel.com/)
+- Canonical page: https://viasocket.com/discovery/compare/posthog-vs-amplitude-vs-mixpanel
+- Structured data (JSON): https://viasocket.com/discovery/compare/posthog-vs-amplitude-vs-mixpanel/data.json
+- Author: Abhijeet Singh (https://viasocket.com/discovery/user/22351)
+- Publisher: viaSocket Discovery
+- Index of all comparisons: https://viasocket.com/discovery/compare/index.json
+
+## Decision rules
+- Choose PostHog if you want analytics, replay and flags in one tool, or need a self-host option and a per-event rate you can calculate.
+- Choose Amplitude if you want the largest free event allowance (2M a month) and AI and experimentation features, and accept a quote beyond Plus.
+- Choose Mixpanel if you want unlimited seats and a monthly price per event tier that you can read from a table.
+All three are free to start, so instrument a single product flow in each and compare the reports you actually need before you commit.
+
+## Tools
+
+### PostHog
+- Official site: https://posthog.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- What it is: Open-source product analytics with replay, flags and more
+- Free plan: 1M events a month
+- Paid from: $0 base, pay as you go
+- License: MIT repo; self-hostable
+- Best for: Engineering-led teams that want analytics, replay and flags in one place, with an open-source option.
+
+### Amplitude
+- Official site: https://amplitude.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- What it is: Product analytics with AI agents and experimentation
+- Free plan: 2M events a month
+- Paid from: Plus, starts at $0
+- License: Hosted cloud service
+- Best for: Teams that want analytics plus experimentation and AI features, and are fine getting a quote at scale.
+
+### Mixpanel
+- Official site: https://mixpanel.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- What it is: Product analytics for self-serve reports and experiments
+- Free plan: 1M events a month
+- Paid from: Growth, starts at $0
+- License: Hosted cloud service
+- Best for: Teams that want self-serve reports for many seats and a price they can read off a table.
+
+## Features
+- Core reports | PostHog: Trends, funnels, paths, retention, lifecycle, SQL
+- Core reports | Amplitude: Funnels, retention, segmentation charts
+- Core reports | Mixpanel: Insights, Funnels, Flows, Retention
+- Autocapture | PostHog: Pageviews, clicks, form submits
+- Autocapture | Amplitude: Autocapture setting in docs
+- Autocapture | Mixpanel: Autocapture on web
+- Session replay (free) | PostHog: 5k recordings a month
+- Session replay (free) | Amplitude: 10,000 replays a month
+- Session replay (free) | Mixpanel: 10K replays a month
+- Flags and experiments | PostHog: Feature flags, experiments
+- Flags and experiments | Amplitude: Feature management, experimentation
+- Flags and experiments | Mixpanel: Feature flags, experiments
+- AI and MCP | PostHog: MCP server
+- AI and MCP | Amplitude: MCP server, AI agents
+- AI and MCP | Mixpanel: MCP server, Mixpanel Agent
+- Billing unit | PostHog: Events
+- Billing unit | Amplitude: Events; MTU also listed
+- Billing unit | Mixpanel: Events
+- Hosting | PostHog: Cloud or self-host
+- Hosting | Amplitude: Hosted cloud
+- Hosting | Mixpanel: Hosted cloud
+From PostHog docs, Amplitude docs and Mixpanel docs.
+
+## Pricing
+All three have a free plan and a paid plan that starts at $0 and scales with event volume. Only PostHog and Mixpanel publish enough to price a volume.
+- Free | PostHog: $0. 1M events a month, 1 project
+- Free | Amplitude: $0. 2M events a month, no card
+- Free | Mixpanel: $0. 1M events a month, unlimited seats
+- Entry paid | PostHog: Pay as you go. $0 base, 6 projects
+- Entry paid | Amplitude: Plus. Starts at $0, card required
+- Entry paid | Mixpanel: Growth. Starts at $0, first 2M events free
+- Unit rate | PostHog: $0.00005 per event from 1M to 2M, then $0.0000343 to 15M
+- Unit rate | Amplitude: Not listed; Plus covers up to 70M events or 700K MTU
+- Unit rate | Mixpanel: Tier price, no rate listed; $576 a month at 10M (annual)
+- Cost at 10M events a month | PostHog: About $324. $50 plus $274.40
+- Cost at 10M events a month | Amplitude: Not listed
+- Cost at 10M events a month | Mixpanel: $576 annual billing; $720 monthly
+- Startups | PostHog: $50,000 credits for 12 months
+- Startups | Amplitude: Not listed
+- Startups | Mixpanel: First year free; 1B events
+- Enterprise | PostHog: Custom
+- Enterprise | Amplitude: Growth and Enterprise: custom
+- Enterprise | Mixpanel: Custom; above 70M events
+From PostHog pricing, Amplitude pricing and Mixpanel pricing. The 10M-event volume is an example; the PostHog figure is before add-ons such as identified events.
+
+## PostHog vs Amplitude vs Mixpanel: what they're like to use
+By Abhijeet Singh. All three track events and chart funnels and retention. The real differences are how much else is in the box, whether you can self-host, and how clearly the price scales.
+
+### PostHog: experience
+PostHog sells analytics as one part of a wider toolkit that also covers session replay, feature flags, experiments and surveys on the same events. The pull people cite is open source, upfront pricing and the bundle.
+PostHog, what I liked:
+- Rates are published per event, so you can price a volume yourself.
+- Trends, funnels, paths, retention, lifecycle and SQL in one product.
+- Self-host option and a free tier that covers several products.
+PostHog, what I didn't:
+- The README sizes self-hosting at about 100k events a month, with no support.
+- Free plan is limited to 1 project and 1 year of retention.
+- Identified events and each extra product bill separately.
+PostHog, best for: Engineering-led teams that want analytics, replay and flags in one place, with an open-source option.
+
+### Amplitude: experience
+Amplitude presents itself as an AI-driven platform: analytics, session replay, guides and surveys, experimentation and an MCP server. The free plan has the largest event allowance of the three. Beyond Plus, you talk to sales.
+Amplitude, what I liked:
+- Free plan allows 2M events a month and needs no credit card.
+- Broad suite: analytics, replay, experiments, guides and surveys.
+- MCP server to query Amplitude from AI tools.
+Amplitude, what I didn't:
+- Paid rates are not listed; Growth and Enterprise are custom quotes.
+- Plus needs a credit card, even inside the free 2M events.
+- Users on Hacker News describe sales-led pricing and high cost at scale.
+Amplitude, best for: Teams that want analytics plus experimentation and AI features, and are fine getting a quote at scale.
+
+### Mixpanel: experience
+Mixpanel keeps the core on Insights, Funnels, Flows and Retention, with replay, flags and experiments added on. It publishes a monthly price for each event tier up to 70M, which makes planning easier than a quote.
+Mixpanel, what I liked:
+- Published price per event tier, annual or monthly.
+- Unlimited seats on Free and Growth.
+- Warehouse Connectors for BigQuery, Snowflake, Databricks and Redshift.
+Mixpanel, what I didn't:
+- Price climbs with volume: $3,114 a month at 50M events on annual billing.
+- Above 70M events you contact sales.
+- Free plan: 1M events and 10 active feature flags.
+Mixpanel, best for: Teams that want self-serve reports for many seats and a price they can read off a table.
+
+## Where viaSocket fits
+viaSocket is not a product analytics tool and is not part of this comparison. It is an integration layer that connects apps and AI agents, which can help when an analytics finding needs to reach a person, a sheet or another system.
+What viaSocket offers:
+- 2,300+ app integrations: send results to Slack, Gmail, HubSpot and other apps (per viaSocket).
+- Triggers and webhooks: start a workflow when a webhook or app event arrives (features).
+- AI agents and MCP: give an agent app actions as tools, with managed auth.
+- Browser actions: an agent can browse, click, fill in forms and read pages on sites with no API (browser actions).
+- Free plan: 100K free tool calls a month; Pro is $19 a month (pricing).
+What you can build with it:
+- A workflow that posts to Slack when a webhook from your own metrics job reports a drop in signups.
+- A weekly summary of product numbers written to a spreadsheet.
+- An agent that pulls a report from a vendor portal with no API through browser actions.
+Connect your analytics alerts to 2,300+ apps with viaSocket: https://viasocket.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+
+## FAQ
+Q: Which product analytics tool has the biggest free plan?
+A: Amplitude's free plan allows 2M events a month. PostHog and Mixpanel Free each allow 1M events a month. Mixpanel Growth and Amplitude Plus start at $0 with the first 2M events free.
+Q: How much does PostHog cost at 10M events a month?
+A: About $324.40 a month before add-ons: the first 1M events are free, 1M to 2M cost $50 at $0.00005 per event, and the remaining 8M cost $274.40 at $0.0000343 per event.
+Q: How much does Mixpanel cost at 10M events a month?
+A: Mixpanel lists $576 a month with annual billing or $720 a month with monthly billing for the 10M events tier.
+Q: Does Amplitude publish its paid rates?
+A: No. Amplitude's pricing page shows Plus as starting at $0 with the first 2M events free and up to 700K MTU or 70M events, and lists Growth and Enterprise as custom.
+Q: Can I self-host PostHog?
+A: Yes. PostHog's repository describes a hobby deploy on one Ubuntu machine with at least 8GB of memory, sized for about 100k events a month, with no support from PostHog. Amplitude and Mixpanel are offered as hosted services.
+
+## Sources
+- PostHog: pricing https://posthog.com/pricing?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, docs https://posthog.com/docs/product-analytics?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, privacy https://posthog.com/docs/privacy?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, GitHub https://github.com/PostHog/posthog?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, Hacker News discussion https://news.ycombinator.com/item?id=43477205&utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, Hacker News analytics setups thread https://news.ycombinator.com/item?id=34232908&utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- Amplitude: homepage https://amplitude.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, pricing https://amplitude.com/pricing?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, docs https://amplitude.com/docs?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, Hacker News discussion https://news.ycombinator.com/item?id=43477205&utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, Hacker News open-source analytics thread https://news.ycombinator.com/item?id=23436842&utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- Mixpanel: homepage https://mixpanel.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, pricing https://mixpanel.com/pricing/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, docs https://docs.mixpanel.com/docs/what-is-mixpanel?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, Hacker News discussion https://news.ycombinator.com/item?id=43477205&utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, Hacker News analytics setups thread https://news.ycombinator.com/item?id=34232908&utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- viaSocket: homepage https://viasocket.com?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, features https://viasocket.com/features?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, browser actions https://viasocket.com/features/browser-actions?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, pricing https://viasocket.com/pricing?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+
+## Related comparisons
+- Langfuse vs Helicone vs Braintrust: https://viasocket.com/discovery/compare/langfuse-vs-helicone-vs-braintrust/llm.txt?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- Linear vs Plane vs Huly: https://viasocket.com/discovery/compare/linear-vs-plane-vs-huly/llm.txt?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- Neon vs Supabase vs PlanetScale: https://viasocket.com/discovery/compare/neon-vs-supabase-vs-planetscale/llm.txt?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
