@@ -74,7 +74,7 @@ Composio if you want an agent working across many apps on a hosted catalog with 
 - Are they open source? Composio's SDK repository and Arcade's arcade-mcp framework are both MIT licensed. Arcade's prebuilt catalog is hosted.
 
 ## Another option: viaSocket
-viaSocket also sells an integration layer; it is not part of this comparison. In short, an integration layer for SaaS products and AI agents with 2,300+ integrations. One OAuth popup; viaSocket stores and refreshes tokens, keeps each user's connections separate, and handles monitoring, webhooks, polling and retries. Free plan lists 100K free tool calls a month and unlimited connected accounts. If you need identity-provider authorization on every action or an air-gapped runtime, Arcade is the closer fit; for a hosted tool catalog wired into agent frameworks and MCP clients, Composio is.
+viaSocket also sells an integration layer; it is not part of this comparison. In short, an integration layer for SaaS products and AI agents with 2,300+ integrations. One OAuth popup; viaSocket stores and refreshes tokens, keeps each user's connections separate, and handles monitoring, webhooks, polling and retries. Free plan is 100K free tool calls a month plus a $2 viaSocket Pass, with unlimited connected accounts. If you need identity-provider authorization on every action or an air-gapped runtime, Arcade is the closer fit; for a hosted tool catalog wired into agent frameworks and MCP clients, Composio is.
 https://viasocket.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
 
 ## Sources
