@@ -1,0 +1,27 @@
+{
+  "title": "Coolify vs Dokploy vs CapRover: Features, Pricing",
+  "description": "Coolify, Dokploy and CapRover are free to self-host. Cloud starts at $5 (Coolify) or $19.99 (Dokploy). Compare servers, RAM, databases and licenses.",
+  "canonical": "https://viasocket.com/discovery/compare/coolify-vs-dokploy-vs-caprover",
+  "authorId": 99440,
+  "authorName": "Yashraj Sharma",
+  "publishedAt": "2026-12-21",
+  "category": "Compare",
+  "h1": "Coolify vs Dokploy vs CapRover: self-hosted PaaS compared",
+  "readMinutes": 6,
+  "type": "comparison",
+  "dateModified": "2026-12-21",
+  "tools": [
+    {
+      "name": "Coolify",
+      "url": "https://coolify.io/"
+    },
+    {
+      "name": "Dokploy",
+      "url": "https://dokploy.com/"
+    },
+    {
+      "name": "CapRover",
+      "url": "https://caprover.com/"
+    }
+  ]
+}

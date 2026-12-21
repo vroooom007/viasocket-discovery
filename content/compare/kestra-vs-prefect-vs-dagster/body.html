@@ -1,0 +1,151 @@
+<p class="answer"><strong>Short answer:</strong> Kestra, Prefect and Dagster are Apache 2.0 workflow orchestrators you can self-host. Kestra defines workflows in YAML and runs any language. Prefect turns Python functions into flows with decorators. Dagster models pipelines as data assets with lineage. Hosted plans start at $10 per month (Dagster Solo) and $100 (Prefect Starter); Kestra Cloud is usage-based.</p>
+
+<h2 id="glance">At a glance</h2>
+<div class="glance">
+<div class="gc"><div class="hd"><img src="/discovery/compare-logos/kestra.png" alt="Kestra logo" width="36" height="36"><b>Kestra</b></div>
+<div><div class="lab">What it is</div>Declarative YAML orchestrator for data, infrastructure and AI workflows</div>
+<div><div class="lab">Free plan</div>Core: $0, unlimited flows and executions</div>
+<div><div class="lab">Paid from</div>Cloud is usage-based; price not listed</div>
+<div><div class="lab">Self-host</div>Yes; Apache 2.0</div>
+<a class="btn" href="https://kestra.io/?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=glance" rel="noopener">Visit Kestra</a></div>
+<div class="gc"><div class="hd"><img src="/discovery/compare-logos/prefect.png" alt="Prefect logo" width="36" height="36"><b>Prefect</b></div>
+<div><div class="lab">What it is</div>Python orchestrator for data pipelines and AI agent workflows</div>
+<div><div class="lab">Free plan</div>Hobby: 2 users, 5 deployments</div>
+<div><div class="lab">Paid from</div>$100 per month (Starter)</div>
+<div><div class="lab">Self-host</div>Yes; Apache 2.0</div>
+<a class="btn" href="https://www.prefect.io/?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=glance" rel="noopener">Visit Prefect</a></div>
+<div class="gc"><div class="hd"><img src="/discovery/compare-logos/dagster.png" alt="Dagster logo" width="36" height="36"><b>Dagster</b></div>
+<div><div class="lab">What it is</div>Asset-based data orchestrator with lineage and quality checks</div>
+<div><div class="lab">Free plan</div>Open source; hosted plans have a 30-day trial</div>
+<div><div class="lab">Paid from</div>$10 per month (Solo)</div>
+<div><div class="lab">Self-host</div>Yes; Apache 2.0</div>
+<a class="btn" href="https://dagster.io/?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=glance" rel="noopener">Visit Dagster</a></div>
+</div>
+
+<h2 id="features">Kestra vs Prefect vs Dagster features</h2>
+<div class="scroll"><table>
+<thead><tr><th>Feature</th><th><span><img src="/discovery/compare-logos/kestra.png" alt="Kestra logo" width="36" height="36"> Kestra</span></th><th><span><img src="/discovery/compare-logos/prefect.png" alt="Prefect logo" width="36" height="36"> Prefect</span></th><th><span><img src="/discovery/compare-logos/dagster.png" alt="Dagster logo" width="36" height="36"> Dagster</span></th></tr></thead>
+<tbody>
+<tr><td>Defined in</td><td>YAML flows</td><td>Python <code>@flow</code> and <code>@task</code></td><td>Python <code>@dg.asset</code> functions</td></tr>
+<tr><td>Core model</td><td>Tasks inside declarative flows</td><td>Flows and tasks</td><td>Software-defined data assets</td></tr>
+<tr><td>Languages</td><td>Any, via script plugins or Docker</td><td>Python</td><td>Python</td></tr>
+<tr><td>Triggers</td><td>Schedule, webhook, flow and event triggers</td><td>Schedules, events, API, automations</td><td>Schedules and sensors</td></tr>
+<tr><td>Integrations</td><td>3,000+ plugins</td><td>Python packages and custom blocks</td><td>dbt, Snowflake, Fivetran and more</td></tr>
+<tr><td>Local UI</td><td>Docker; localhost:8080</td><td><code>prefect server start</code>; localhost:4200</td><td><code>dg dev</code>; localhost:3000</td></tr>
+<tr><td>Access control</td><td>SSO and RBAC on Cloud and Enterprise</td><td>SSO and RBAC on Enterprise</td><td>RBAC in Dagster+</td></tr>
+<tr><td>Adoption</td><td>30.6k GitHub stars</td><td>24.4k stars; 10.3M monthly PyPI downloads</td><td>16.6k stars; 10.3M monthly PyPI downloads</td></tr>
+</tbody></table></div>
+<p class="src">From <a href="https://kestra.io/docs/why-kestra?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=features" rel="nofollow noopener">Kestra docs</a>, <a href="https://www.prefect.io/docs/v3/get-started?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=features" rel="nofollow noopener">Prefect docs</a>, <a href="https://dagster.io/docs?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=features" rel="nofollow noopener">Dagster docs</a>, <a href="https://github.com/kestra-io/kestra?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=features" rel="nofollow noopener">GitHub</a> and PyPI.</p>
+
+<h2 id="pricing">Kestra vs Prefect vs Dagster pricing</h2>
+<p>All three are free to self-host. Hosted pricing differs in kind: Kestra by usage, Prefect by plan and seat, Dagster by plan plus credits.</p>
+<div class="scroll"><table>
+<thead><tr><th>Plan</th><th><span><img src="/discovery/compare-logos/kestra.png" alt="Kestra logo" width="36" height="36"> Kestra</span></th><th><span><img src="/discovery/compare-logos/prefect.png" alt="Prefect logo" width="36" height="36"> Prefect</span></th><th><span><img src="/discovery/compare-logos/dagster.png" alt="Dagster logo" width="36" height="36"> Dagster</span></th></tr></thead>
+<tbody>
+<tr><td>Free</td><td><b>$0.</b> Core, self-hosted, unlimited executions</td><td><b>$0.</b> Hobby: 2 users, 5 deployments</td><td><b>$0</b> open source; hosted trial 30 days</td></tr>
+<tr><td>Entry paid</td><td>Cloud, usage-based; no price listed</td><td><b>$100</b> per month (Starter, 3 users)</td><td><b>$10</b> per month (Solo, 1 user)</td></tr>
+<tr><td>Unit rates</td><td>Task runs and compute seconds; amounts not listed</td><td><b>$100</b> per user per month (Team, 4 to 8 users)</td><td><b>$0.040</b> per credit (Solo); <b>$0.035</b> (Starter, $100)</td></tr>
+<tr><td>Team of 4, base price</td><td>Not published</td><td><b>$400</b> per month (Team)</td><td>Contact sales (Pro)</td></tr>
+<tr><td>Enterprise</td><td>Instance-based, self-hosted or air-gapped</td><td>Custom; SSO, 99.9% uptime SLA</td><td>Pro: custom</td></tr>
+</tbody></table></div>
+<p class="src">From <a href="https://kestra.io/pricing?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=pricing" rel="nofollow noopener">Kestra pricing</a>, <a href="https://www.prefect.io/pricing?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=pricing" rel="nofollow noopener">Prefect pricing</a> and <a href="https://dagster.io/pricing?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=pricing" rel="nofollow noopener">Dagster pricing</a>. The Team row is $100 times 4 users.</p>
+
+<h2 id="experience">Kestra vs Prefect vs Dagster: what they're like to use</h2>
+<p>The split is how you describe work: Kestra in YAML, Prefect in Python functions, Dagster in the data your pipelines produce.</p>
+
+<h3 style="display:flex;align-items:center;gap:12px"><img src="/discovery/compare-logos/kestra.png" alt="Kestra logo" width="36" height="36">Kestra</h3>
+<p>Kestra is the language-neutral option. One Docker command starts the server on localhost:8080, and you build flows in a YAML editor or a no-code editor that stay in sync.</p>
+<p><strong>What I liked</strong></p>
+<ul>
+<li>Any language runs as a task, with 3,000+ plugins.</li>
+<li>Flows are YAML files, so Git review and CI/CD fit naturally.</li>
+<li>Open source Core has no limit on flows or executions.</li>
+</ul>
+<p><strong>What I didn't</strong></p>
+<ul>
+<li>Core has basic authentication only; SSO, RBAC and audit logs are paid.</li>
+<li>Reviewers say complex dynamic branching gets verbose in YAML.</li>
+<li>Cloud pricing is not published; you ask sales.</li>
+</ul>
+<p><strong>Best for:</strong> mixed-language teams that want workflows as reviewable config.</p>
+
+<h3 style="display:flex;align-items:center;gap:12px"><img src="/discovery/compare-logos/prefect.png" alt="Prefect logo" width="36" height="36">Prefect</h3>
+<p>Prefect is the lightest start if you already write Python. You add <code>@flow</code> and <code>@task</code> to existing functions, run the file, and start a local server with <code>prefect server start</code> to see runs in a UI on localhost:4200. Users on Hacker News call it quick to pick up.</p>
+<p><strong>What I liked</strong></p>
+<ul>
+<li>Plain Python with decorators; no rewrite of your code.</li>
+<li>Retries, timeouts and persisted results skip finished steps.</li>
+<li>Pauses for human input, then resumes the run.</li>
+</ul>
+<p><strong>What I didn't</strong></p>
+<ul>
+<li>Python only; other languages need wrapping.</li>
+<li>Locally you must set the API URL or runs go to a temporary server.</li>
+<li>Team plan needs at least 4 users; SSO is Enterprise only.</li>
+</ul>
+<p><strong>Best for:</strong> Python teams that want orchestration with the least ceremony.</p>
+
+<h3 style="display:flex;align-items:center;gap:12px"><img src="/discovery/compare-logos/dagster.png" alt="Dagster logo" width="36" height="36">Dagster</h3>
+<p>Dagster asks you to describe the data you produce, not the steps. A quickstart scaffolds a project with <code>create-dagster</code>, and <code>dg dev</code> opens a UI on localhost:3000 with an asset lineage view and a Materialize button.</p>
+<p><strong>What I liked</strong></p>
+<ul>
+<li>Lineage, dependencies and health attach to each asset.</li>
+<li>Built-in data quality checks, partitions and backfills.</li>
+<li>Native dbt, Snowflake and Fivetran support, per Dagster.</li>
+</ul>
+<p><strong>What I didn't</strong></p>
+<ul>
+<li>Steeper learning curve; comparisons often call the asset model the hardest start.</li>
+<li>Python 3.11 or later and a project scaffold are required.</li>
+<li>No free hosted plan is listed; Solo is $10 per month.</li>
+</ul>
+<p><strong>Best for:</strong> data platform teams that run dbt and want lineage first.</p>
+
+<h2 id="choose">Which to choose</h2>
+<ul>
+<li><b>Choose Kestra</b> if your steps run in several languages, or you want workflows as YAML reviewed in Git.</li>
+<li><b>Choose Prefect</b> if your code is Python and you want orchestration added with decorators.</li>
+<li><b>Choose Dagster</b> if your work centers on dbt and warehouse tables and you need lineage and quality checks.</li>
+</ul>
+<p class="fit">All three are Apache 2.0, so start with the free self-hosted version and run one real pipeline in each.</p>
+
+<h2 id="viasocket">Where viaSocket fits</h2>
+<p>viaSocket is not a data or pipeline orchestrator and is not part of this comparison. It is an integration layer for apps and AI agents, and it fits around an orchestrator by connecting the apps a pipeline touches.</p>
+<p><strong>What viaSocket offers</strong></p>
+<ul>
+<li><b>2,300+ app integrations:</b> connect apps such as Slack, Gmail and Notion (<a href="https://viasocket.com?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=fits" rel="noopener">per viaSocket</a>).</li>
+<li><b>Triggers and webhooks:</b> start a workflow when an event or webhook arrives.</li>
+<li><b>Scheduling, retries and monitoring:</b> background runs with logs (<a href="https://viasocket.com/features?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=fits" rel="noopener">features</a>).</li>
+<li><b>AI agents and MCP:</b> give an agent app actions as tools, with managed auth.</li>
+<li><b>Browser actions:</b> an agent can browse, click, fill in forms and read pages on sites with no API (<a href="https://viasocket.com/features/browser-actions?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=fits" rel="noopener">browser actions</a>).</li>
+<li><b>Free plan:</b> 100K free tool calls a month (<a href="https://viasocket.com/pricing?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=fits" rel="noopener">pricing</a>).</li>
+</ul>
+<p><strong>What you can build with it</strong></p>
+<ul>
+<li>A Slack message when your Kestra, Prefect or Dagster run calls a webhook on failure.</li>
+<li>Run results logged to a sheet or Notion page.</li>
+<li>An agent that fetches a report from a portal with no API through browser actions.</li>
+</ul>
+<a class="btnp" href="https://viasocket.com/?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=fits">Connect your pipeline alerts to 2,300+ apps with viaSocket &rarr;</a>
+
+<h2 id="faq">FAQ</h2>
+<details><summary>What is the difference between Kestra, Prefect and Dagster?</summary><p>Kestra defines workflows in YAML and runs any language. Prefect uses Python decorators on functions. Dagster models pipelines as data assets with lineage. All three are Apache 2.0.</p></details>
+<details><summary>Are Kestra, Prefect and Dagster free?</summary><p>Yes to self-host. Kestra Core has no flow or execution limits. Prefect Hobby is free for 2 users, and Dagster hosted plans start at $10 per month with a 30-day trial.</p></details>
+<details><summary>Which is easiest to start with?</summary><p>Prefect is the lightest start if you already write Python. Dagster has a steeper learning curve because of its asset model. Kestra starts with one Docker command and a YAML or no-code editor.</p></details>
+<details><summary>Did Prefect acquire Dagster?</summary><p>Prefect announced it is acquiring Dagster Labs. Dagster says it continues under its own brand, with Dagster OSS central to the strategy.</p></details>
+
+<h2>Sources</h2>
+<ul class="srcs">
+<li>Kestra: <a href="https://kestra.io/?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="nofollow noopener">homepage</a>, <a href="https://kestra.io/pricing?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="nofollow noopener">pricing</a>, <a href="https://kestra.io/docs/getting-started/quickstart?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="nofollow noopener">quickstart</a>, <a href="https://kestra.io/docs/why-kestra?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="nofollow noopener">docs</a>, <a href="https://github.com/kestra-io/kestra?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="nofollow noopener">GitHub</a>, <a href="https://news.ycombinator.com/item?id=30790047&amp;utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="nofollow noopener">Show HN</a></li>
+<li>Prefect: <a href="https://www.prefect.io/?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="nofollow noopener">homepage</a>, <a href="https://www.prefect.io/pricing?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="nofollow noopener">pricing</a>, <a href="https://www.prefect.io/docs/v3/get-started/quickstart?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="nofollow noopener">quickstart</a>, <a href="https://github.com/PrefectHQ/prefect?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="nofollow noopener">GitHub</a>, <a href="https://news.ycombinator.com/item?id=43439939&amp;utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="nofollow noopener">Ask HN on orchestrators</a></li>
+<li>Dagster: <a href="https://dagster.io/?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="nofollow noopener">homepage</a>, <a href="https://dagster.io/pricing?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="nofollow noopener">pricing</a>, <a href="https://dagster.io/docs/getting-started/quickstart?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="nofollow noopener">quickstart</a>, <a href="https://github.com/dagster-io/dagster?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="nofollow noopener">GitHub</a>, <a href="https://dagster.io/blog/prefect-is-acquiring-dagster?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="nofollow noopener">acquisition letter</a></li>
+<li>Independent: <a href="https://www.zenml.io/blog/dagster-vs-prefect?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="nofollow noopener">ZenML comparison</a>, <a href="https://dataengineeringcentral.substack.com/p/review-of-data-orchestration-landscape?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="nofollow noopener">Data Engineering Central review</a></li>
+<li>viaSocket: <a href="https://viasocket.com?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="noopener">homepage</a>, <a href="https://viasocket.com/features?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="noopener">features</a>, <a href="https://viasocket.com/features/browser-actions?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="noopener">browser actions</a>, <a href="https://viasocket.com/pricing?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="noopener">pricing</a></li>
+</ul>
+
+<h2>More comparisons</h2>
+<div class="more">
+<a href="https://viasocket.com/discovery/compare/trigger-dev-vs-inngest-vs-temporal?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=more">Trigger.dev vs Inngest vs Temporal<small>Compare</small></a>
+<a href="https://viasocket.com/discovery/compare/activepieces-vs-windmill-vs-n8n?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=more">Activepieces vs Windmill vs n8n<small>Compare</small></a>
+<a href="https://viasocket.com/discovery/compare/best-integration-layers-for-ai-agents?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=more">Best AI agent integration platforms<small>Compare</small></a>
+</div>

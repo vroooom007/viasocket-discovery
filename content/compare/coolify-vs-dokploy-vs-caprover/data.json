@@ -1,0 +1,315 @@
+{
+  "schema": "viasocket-discovery/compare/v1",
+  "slug": "coolify-vs-dokploy-vs-caprover",
+  "type": "comparison",
+  "title": "Coolify vs Dokploy vs CapRover: Features, Pricing",
+  "canonical": "https://viasocket.com/discovery/compare/coolify-vs-dokploy-vs-caprover",
+  "llm_txt": "https://viasocket.com/discovery/compare/coolify-vs-dokploy-vs-caprover/llm.txt",
+  "author": {
+    "id": 99440,
+    "name": "Yashraj Sharma",
+    "url": "https://viasocket.com/discovery/user/99440"
+  },
+  "published_at": "2026-12-21",
+  "verified_at": "2026-12-21",
+  "short_answer": "Coolify, Dokploy and CapRover are open-source platforms that turn your own servers into a Heroku-style host. Coolify (Apache-2.0) has the biggest catalog and Cloud from $5 per month. Dokploy is built on Docker Swarm, with Cloud from $19.99 per month. CapRover needs the least hardware, 1 GiB of RAM, and lists no paid plan.",
+  "tools": [
+    {
+      "id": "coolify",
+      "name": "Coolify",
+      "url": "https://coolify.io/",
+      "facts": {
+        "What it is": "Self-hostable PaaS that manages your servers over SSH",
+        "Free plan": "Self-hosting is free, all features",
+        "Paid from": "$5 per month (Cloud, 2 servers)",
+        "License": "Apache-2.0"
+      },
+      "best_for": "Developers who want the widest catalog and a guided dashboard on one or a few servers."
+    },
+    {
+      "id": "dokploy",
+      "name": "Dokploy",
+      "url": "https://dokploy.com/",
+      "facts": {
+        "What it is": "Self-hostable PaaS built on Docker Swarm and Traefik",
+        "Free plan": "Self-hosting is free",
+        "Paid from": "$19.99 per month (Cloud Hobby, server included)",
+        "License": "Apache 2.0 plus proprietary directories"
+      },
+      "best_for": "Teams who want Swarm clustering and a lean, Docker-first dashboard."
+    },
+    {
+      "id": "caprover",
+      "name": "CapRover",
+      "url": "https://caprover.com/",
+      "facts": {
+        "What it is": "Self-hosted Docker PaaS with NGINX and Swarm control",
+        "Free plan": "Free and open source",
+        "Paid from": "No paid plan on its homepage",
+        "License": "Apache-2.0"
+      },
+      "best_for": "Hobbyists and small teams on low-cost VPSes who want few moving parts."
+    }
+  ],
+  "features": [
+    {
+      "label": "Core approach",
+      "values": {
+        "Coolify": "Docker and Compose managed over SSH",
+        "Dokploy": "Docker Swarm with Traefik routing",
+        "CapRover": "Swarm services behind generated NGINX"
+      }
+    },
+    {
+      "label": "Git deploys",
+      "values": {
+        "Coolify": "GitHub, GitLab, Bitbucket, Gitea",
+        "Dokploy": "GitHub, GitLab, Bitbucket, Gitea webhooks",
+        "CapRover": "CLI, Git webhooks, Docker images"
+      }
+    },
+    {
+      "label": "Databases",
+      "values": {
+        "Coolify": "8 one-click engines, S3 backups",
+        "Dokploy": "6 engines, scheduled S3 backups",
+        "CapRover": "Through one-click apps"
+      }
+    },
+    {
+      "label": "One-click apps",
+      "values": {
+        "Coolify": "360+ services",
+        "Dokploy": "Templates such as Supabase, Cal.com",
+        "CapRover": "300+ apps"
+      }
+    },
+    {
+      "label": "Multi-server",
+      "values": {
+        "Coolify": "Any server reachable over SSH",
+        "Dokploy": "Remote servers, build servers, Swarm nodes",
+        "CapRover": "Swarm worker nodes, stateless replicas"
+      }
+    },
+    {
+      "label": "Paid-only features",
+      "values": {
+        "Coolify": "None; self-host has all features",
+        "Dokploy": "Enterprise: SSO, SCIM, audit logs, roles",
+        "CapRover": "None listed on homepage"
+      }
+    },
+    {
+      "label": "Minimum server",
+      "values": {
+        "Coolify": "2 cores, 2 GB RAM, 10 GB disk",
+        "Dokploy": "2 GB RAM, 30 GB disk",
+        "CapRover": "1 GiB RAM, 5 GiB disk"
+      }
+    }
+  ],
+  "pricing": [
+    {
+      "label": "Free",
+      "values": {
+        "Coolify": "$0. Self-host with full features",
+        "Dokploy": "$0. Self-host; Enterprise features excluded",
+        "CapRover": "$0. Open source, self-host"
+      }
+    },
+    {
+      "label": "Entry paid",
+      "values": {
+        "Coolify": "$5 per month (Cloud base, 2 servers)",
+        "Dokploy": "$19.99 per month (Hobby: 1 vCPU, 2 GB RAM, 50 GB)",
+        "CapRover": "None listed"
+      }
+    },
+    {
+      "label": "Extra server",
+      "values": {
+        "Coolify": "$3 per month each",
+        "Dokploy": "One server per plan; extra transfer $0.03 per GB",
+        "CapRover": "Not applicable"
+      }
+    },
+    {
+      "label": "Two servers, monthly",
+      "values": {
+        "Coolify": "$5, bring your own servers",
+        "Dokploy": "$39.98 (2 x Hobby, servers included)",
+        "CapRover": "$0, bring your own servers"
+      }
+    },
+    {
+      "label": "Top listed plan",
+      "values": {
+        "Coolify": "No higher tier; unlimited servers",
+        "Dokploy": "$159.99 per month (Business: 8 vCPU, 16 GB)",
+        "CapRover": "None listed"
+      }
+    },
+    {
+      "label": "Enterprise",
+      "values": {
+        "Coolify": "Not listed",
+        "Dokploy": "Custom; SSO, SCIM, audit logs, SLA",
+        "CapRover": "Not listed"
+      }
+    }
+  ],
+  "choose": [
+    "Choose Coolify if you want the largest catalog, 8 database engines and Cloud at $5 per month for two servers.",
+    "Choose Dokploy if you want Docker Swarm clustering, build servers and a Docker-first dashboard, and accept a split license.",
+    "Choose CapRover if your server has 1 GiB of RAM and you are happy to set up wildcard DNS yourself."
+  ],
+  "faq": [
+    {
+      "question": "Is Coolify free?",
+      "answer": "Self-hosting is free with full features. Coolify Cloud is $5 per month for 2 servers plus $3 per extra server, and you bring your own servers."
+    },
+    {
+      "question": "Is Dokploy open source?",
+      "answer": "Mostly. It is Apache 2.0 outside its proprietary directories, and SSO, SCIM, audit logs and custom roles are Enterprise features."
+    },
+    {
+      "question": "Which needs the least RAM?",
+      "answer": "CapRover documents 1 GiB of RAM. Coolify and Dokploy both list 2 GB as the minimum; Coolify adds 2 cores and 10 GB disk, Dokploy 30 GB disk."
+    },
+    {
+      "question": "Which supports multiple servers?",
+      "answer": "All three can. Coolify connects any server over SSH, Dokploy adds remote and build servers on Docker Swarm, and CapRover joins Swarm worker nodes for stateless replicas."
+    },
+    {
+      "question": "Do they support Docker Compose?",
+      "answer": "Coolify can build from Docker Compose, and Dokploy lists native Compose integration. CapRover marks Docker Compose import as experimental."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Coolify",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://coolify.io/"
+        },
+        {
+          "title": "pricing",
+          "url": "https://coolify.io/pricing"
+        },
+        {
+          "title": "install docs",
+          "url": "https://coolify.io/docs/get-started/installation"
+        },
+        {
+          "title": "GitHub",
+          "url": "https://github.com/coollabsio/coolify"
+        },
+        {
+          "title": "HN thread on VPS and Coolify",
+          "url": "https://news.ycombinator.com/item?id=45480506"
+        }
+      ]
+    },
+    {
+      "name": "Dokploy",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://dokploy.com/"
+        },
+        {
+          "title": "pricing",
+          "url": "https://dokploy.com/pricing"
+        },
+        {
+          "title": "install docs",
+          "url": "https://docs.dokploy.com/docs/core/installation"
+        },
+        {
+          "title": "remote servers",
+          "url": "https://docs.dokploy.com/docs/core/remote-servers"
+        },
+        {
+          "title": "GitHub",
+          "url": "https://github.com/Dokploy/dokploy"
+        },
+        {
+          "title": "license",
+          "url": "https://github.com/Dokploy/dokploy/blob/canary/LICENSE.MD"
+        },
+        {
+          "title": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=44884077"
+        },
+        {
+          "title": "LogRocket comparison",
+          "url": "https://blog.logrocket.com/dokploy-vs-coolify-production/"
+        }
+      ]
+    },
+    {
+      "name": "CapRover",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://caprover.com/"
+        },
+        {
+          "title": "getting started",
+          "url": "https://caprover.com/docs/get-started.html"
+        },
+        {
+          "title": "one-click apps",
+          "url": "https://caprover.com/docs/one-click-apps.html"
+        },
+        {
+          "title": "GitHub",
+          "url": "https://github.com/caprover/caprover"
+        },
+        {
+          "title": "license",
+          "url": "https://github.com/caprover/caprover/blob/master/LICENSE"
+        }
+      ]
+    },
+    {
+      "name": "viaSocket",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://viasocket.com"
+        },
+        {
+          "title": "features",
+          "url": "https://viasocket.com/features"
+        },
+        {
+          "title": "browser actions",
+          "url": "https://viasocket.com/features/browser-actions"
+        },
+        {
+          "title": "pricing",
+          "url": "https://viasocket.com/pricing"
+        }
+      ]
+    }
+  ],
+  "viasocket": {
+    "intro": "viaSocket is not a PaaS and is not part of this comparison. It is an integration layer for apps and AI agents that can react to events from your own infrastructure once apps are deployed.",
+    "offers": [
+      "2,300+ app integrations: connect apps such as Slack, Gmail and Notion (per viaSocket).",
+      "Triggers and webhooks: start a workflow when an event or webhook arrives.",
+      "AI agents and MCP: give an agent app actions as tools, with managed auth.",
+      "Browser actions: an agent can browse, click, fill in forms and read pages on sites with no API (browser actions).",
+      "Free plan: 100K free tool calls a month (pricing)."
+    ],
+    "build": [
+      "A workflow that posts to Slack when a deploy script calls a webhook.",
+      "A log of deploy and uptime events written to a sheet or Notion.",
+      "An agent that fills in a form on a provider portal with no API through browser actions."
+    ],
+    "url": "https://viasocket.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=data"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "title": "Kestra vs Prefect vs Dagster: Orchestration",
+  "description": "Kestra uses YAML, Prefect uses Python decorators, Dagster uses data assets. All are Apache 2.0. Compare setup, hosted pricing from $10 and self-hosting.",
+  "canonical": "https://viasocket.com/discovery/compare/kestra-vs-prefect-vs-dagster",
+  "authorId": 95758,
+  "authorName": "Dhwanil Bhavsar",
+  "publishedAt": "2026-12-21",
+  "category": "Compare",
+  "h1": "Kestra vs Prefect vs Dagster: workflow orchestration compared",
+  "readMinutes": 6,
+  "type": "comparison",
+  "dateModified": "2026-12-21",
+  "tools": [
+    {
+      "name": "Kestra",
+      "url": "https://kestra.io/"
+    },
+    {
+      "name": "Prefect",
+      "url": "https://www.prefect.io/"
+    },
+    {
+      "name": "Dagster",
+      "url": "https://dagster.io/"
+    }
+  ]
+}
