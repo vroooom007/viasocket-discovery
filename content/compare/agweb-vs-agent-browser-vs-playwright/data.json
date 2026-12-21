@@ -1,0 +1,272 @@
+{
+  "schema": "viasocket-discovery/compare/v1",
+  "slug": "agweb-vs-agent-browser-vs-playwright",
+  "type": "comparison",
+  "title": "agweb vs agent-browser vs Playwright for Agents",
+  "canonical": "https://viasocket.com/discovery/compare/agweb-vs-agent-browser-vs-playwright",
+  "llm_txt": "https://viasocket.com/discovery/compare/agweb-vs-agent-browser-vs-playwright/llm.txt",
+  "author": {
+    "id": 6485,
+    "name": "Vaishali Raghuvanshi",
+    "url": "https://viasocket.com/discovery/user/6485"
+  },
+  "published_at": "2026-11-17",
+  "verified_at": "2026-12-21",
+  "short_answer": "All three are free and open source and let a coding agent read a page as a tree and click by reference. agweb is a macOS app on WebKit that never steals focus. agent-browser is a Rust command line tool on Chrome. Playwright ships a CLI and an MCP server. The key difference is engine and platform.",
+  "tools": [
+    {
+      "id": "agweb",
+      "name": "agweb",
+      "url": "https://github.com/paul-nameless/agweb",
+      "facts": {
+        "What it is": "macOS browser app built for coding agents",
+        "Free plan": "Free, MIT license",
+        "Paid from": "No paid tier",
+        "Engine": "WebKit, macOS 15.4 or later"
+      },
+      "best_for": "Mac users who run several coding agents at once and want to watch them."
+    },
+    {
+      "id": "agent-browser",
+      "name": "agent-browser",
+      "url": "https://github.com/vercel-labs/agent-browser",
+      "facts": {
+        "What it is": "Native Rust CLI that drives a browser for agents",
+        "Free plan": "Free, Apache 2.0",
+        "Paid from": "No paid tier",
+        "Engine": "Chrome for Testing by default"
+      },
+      "best_for": "teams that want one cross-platform CLI with room to move to cloud browsers."
+    },
+    {
+      "id": "playwright-cli-and-mcp",
+      "name": "Playwright CLI and MCP",
+      "url": "https://github.com/microsoft/playwright-cli",
+      "facts": {
+        "What it is": "Microsoft's Playwright for agents, as CLI or MCP",
+        "Free plan": "Free, Apache 2.0",
+        "Paid from": "No paid tier",
+        "Engine": "Playwright browsers; headless by default"
+      },
+      "best_for": "teams already on Playwright who want agents on the same stack."
+    }
+  ],
+  "features": [
+    {
+      "label": "Interface",
+      "values": {
+        "agweb": "CLI plus macOS app",
+        "agent-browser": "CLI, plus MCP over stdio",
+        "Playwright CLI and MCP": "CLI with skills, or MCP server"
+      }
+    },
+    {
+      "label": "Engine",
+      "values": {
+        "agweb": "WebKit",
+        "agent-browser": "Chrome for Testing, others optional",
+        "Playwright CLI and MCP": "Playwright browsers"
+      }
+    },
+    {
+      "label": "Platform",
+      "values": {
+        "agweb": "macOS 15.4 or later",
+        "agent-browser": "npm or Homebrew; Linux supported",
+        "Playwright CLI and MCP": "Node.js 20 or newer"
+      }
+    },
+    {
+      "label": "Page format",
+      "values": {
+        "agweb": "Snapshot tree with refs",
+        "agent-browser": "Compact snapshot with refs",
+        "Playwright CLI and MCP": "Accessibility snapshots"
+      }
+    },
+    {
+      "label": "Many agents at once",
+      "values": {
+        "agweb": "Workspaces, one dashboard",
+        "agent-browser": "One session per daemon",
+        "Playwright CLI and MCP": "Named sessions"
+      }
+    },
+    {
+      "label": "Saved logins",
+      "values": {
+        "agweb": "Named profiles, shared live",
+        "agent-browser": "Session persistence option",
+        "Playwright CLI and MCP": "Persistent profile flag"
+      }
+    },
+    {
+      "label": "Cloud browsers",
+      "values": {
+        "agweb": "None",
+        "agent-browser": "Browserbase, Kernel, more",
+        "Playwright CLI and MCP": "Not stated in its README"
+      }
+    },
+    {
+      "label": "GitHub stars",
+      "values": {
+        "agweb": "About 320",
+        "agent-browser": "About 56,600",
+        "Playwright CLI and MCP": "MCP 41,300; CLI 16,100"
+      }
+    }
+  ],
+  "pricing": [
+    {
+      "label": "Price",
+      "values": {
+        "agweb": "$0",
+        "agent-browser": "$0",
+        "Playwright CLI and MCP": "$0"
+      }
+    },
+    {
+      "label": "License",
+      "values": {
+        "agweb": "MIT",
+        "agent-browser": "Apache 2.0",
+        "Playwright CLI and MCP": "Apache 2.0"
+      }
+    },
+    {
+      "label": "Hosted option",
+      "values": {
+        "agweb": "None",
+        "agent-browser": "Optional cloud providers, billed by them",
+        "Playwright CLI and MCP": "Not stated in its README"
+      }
+    },
+    {
+      "label": "Token cost",
+      "values": {
+        "agweb": "Replies report changes, fewer snapshots (per agweb)",
+        "agent-browser": "Compact snapshots",
+        "Playwright CLI and MCP": "CLI lighter than MCP (per Microsoft)"
+      }
+    },
+    {
+      "label": "Memory, five idle pages",
+      "values": {
+        "agweb": "590 MB (per agweb)",
+        "agent-browser": "Not published",
+        "Playwright CLI and MCP": "Headless Chrome 730 MB, Playwright Chrome 1.6 GB (per agweb)"
+      }
+    },
+    {
+      "label": "Enterprise",
+      "values": {
+        "agweb": "None",
+        "agent-browser": "None",
+        "Playwright CLI and MCP": "None"
+      }
+    }
+  ],
+  "choose": [
+    "Choose agweb if you are on a Mac, run several agents and want a calm window you can watch.",
+    "Choose agent-browser if you need a cross-platform CLI and the option to move to a cloud browser.",
+    "Choose Playwright CLI or MCP if your team already uses Playwright and wants one stack for tests and agents."
+  ],
+  "faq": [
+    {
+      "question": "What is the best browser for coding agents?",
+      "answer": "It depends on your setup. agweb suits Macs running many agents, agent-browser suits a portable CLI on Chrome, and Playwright suits teams already using it."
+    },
+    {
+      "question": "Are agweb, agent-browser and Playwright free?",
+      "answer": "Yes. agweb is MIT licensed, and agent-browser and Playwright are Apache 2.0. Your costs are model tokens and any cloud browser you add."
+    },
+    {
+      "question": "Should I use Playwright MCP or Playwright CLI?",
+      "answer": "Microsoft says coding agents often do better with the CLI because it uses fewer tokens. It keeps MCP for longer exploratory loops with persistent state."
+    },
+    {
+      "question": "Does agweb work on Windows or Linux?",
+      "answer": "No. Its README says it needs macOS 15.4 or later and is built on WebKit."
+    },
+    {
+      "question": "Can an agent drive my own Chrome?",
+      "answer": "agent-browser can attach to a running Chrome over CDP with its --cdp or --auto-connect options. agweb cannot, since it uses WebKit."
+    }
+  ],
+  "sources": [
+    {
+      "name": "agweb",
+      "links": [
+        {
+          "title": "GitHub",
+          "url": "https://github.com/paul-nameless/agweb"
+        }
+      ]
+    },
+    {
+      "name": "agent-browser",
+      "links": [
+        {
+          "title": "GitHub",
+          "url": "https://github.com/vercel-labs/agent-browser"
+        },
+        {
+          "title": "docs",
+          "url": "https://agent-browser.dev"
+        }
+      ]
+    },
+    {
+      "name": "Playwright",
+      "links": [
+        {
+          "title": "Playwright MCP",
+          "url": "https://github.com/microsoft/playwright-mcp"
+        },
+        {
+          "title": "Playwright CLI",
+          "url": "https://github.com/microsoft/playwright-cli"
+        }
+      ]
+    },
+    {
+      "name": "viaSocket",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://viasocket.com"
+        },
+        {
+          "title": "features",
+          "url": "https://viasocket.com/features"
+        },
+        {
+          "title": "browser actions",
+          "url": "https://viasocket.com/features/browser-actions"
+        },
+        {
+          "title": "pricing",
+          "url": "https://viasocket.com/pricing"
+        }
+      ]
+    }
+  ],
+  "viasocket": {
+    "intro": "These tools give a coding agent a browser. viaSocket gives an agent actions across apps and a browser for the sites that have no API, so the two can sit side by side in one agent.",
+    "offers": [
+      "Browser actions: agents can browse, click, fill in forms and read pages on sites with no API (browser actions).",
+      "2,300+ app integrations with managed authentication (features).",
+      "AI agents and MCP access, so an agent can call your apps as tools.",
+      "Triggers, webhooks and schedules, with background execution and retries.",
+      "Execution monitoring and replay, so you can review each step an agent took.",
+      "Free plan: 100K free tool calls a month plus a $2 viaSocket Pass (pricing)."
+    ],
+    "build": [
+      "An agent that pulls a report from a supplier portal with no API and saves it to a sheet.",
+      "A research agent that reads pages, then posts a summary to Slack.",
+      "A support agent that mixes a browser step with an order lookup and a helpdesk reply."
+    ],
+    "url": "https://viasocket.com/features/browser-actions?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=data"
+  }
+}

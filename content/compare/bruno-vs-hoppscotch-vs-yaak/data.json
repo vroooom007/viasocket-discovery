@@ -1,0 +1,289 @@
+{
+  "schema": "viasocket-discovery/compare/v1",
+  "slug": "bruno-vs-hoppscotch-vs-yaak",
+  "type": "comparison",
+  "title": "Postman Alternatives: Bruno vs Hoppscotch vs Yaak",
+  "canonical": "https://viasocket.com/discovery/compare/bruno-vs-hoppscotch-vs-yaak",
+  "llm_txt": "https://viasocket.com/discovery/compare/bruno-vs-hoppscotch-vs-yaak/llm.txt",
+  "author": {
+    "id": 79503,
+    "name": "Jatin Kashiv",
+    "url": "https://viasocket.com/discovery/user/79503"
+  },
+  "published_at": "2026-11-26",
+  "verified_at": "2026-12-21",
+  "short_answer": "Bruno, Hoppscotch and Yaak are MIT-licensed API clients and Postman alternatives. Bruno is an offline desktop app that keeps collections as files in Git. Hoppscotch runs in the browser, desktop and CLI with a self-host option. Yaak is a desktop app, free for personal use, with a paid license for work.",
+  "tools": [
+    {
+      "id": "bruno",
+      "name": "Bruno",
+      "url": "https://www.usebruno.com/",
+      "facts": {
+        "What it is": "Offline API client with Git-friendly files",
+        "Free plan": "$0, open source",
+        "Paid from": "$6 per user per month, annual",
+        "License": "MIT"
+      },
+      "best_for": "teams that want API collections in Git next to their code."
+    },
+    {
+      "id": "hoppscotch",
+      "name": "Hoppscotch",
+      "url": "https://hoppscotch.io/",
+      "facts": {
+        "What it is": "Open-source API client for web, desktop and CLI",
+        "Free plan": "$0 forever",
+        "Paid from": "$6 per user per month, annual",
+        "License": "MIT"
+      },
+      "best_for": "teams that want a web-first client with an optional self-hosted setup."
+    },
+    {
+      "id": "yaak",
+      "name": "Yaak",
+      "url": "https://yaak.app/",
+      "facts": {
+        "What it is": "Desktop API client for REST, GraphQL and gRPC",
+        "Free plan": "Free for personal use",
+        "Paid from": "$79 per year, or $349 once",
+        "License": "MIT"
+      },
+      "best_for": "solo developers who prefer a one-time purchase over a subscription."
+    }
+  ],
+  "features": [
+    {
+      "label": "Where it runs",
+      "values": {
+        "Bruno": "Desktop app, offline only",
+        "Hoppscotch": "Web, desktop and CLI",
+        "Yaak": "Desktop app"
+      }
+    },
+    {
+      "label": "Protocols",
+      "values": {
+        "Bruno": "HTTP, REST, GraphQL, gRPC",
+        "Hoppscotch": "REST, GraphQL, realtime",
+        "Yaak": "REST, GraphQL, WebSockets, SSE, gRPC"
+      }
+    },
+    {
+      "label": "Where data lives",
+      "values": {
+        "Bruno": "Files in a folder, Git friendly",
+        "Hoppscotch": "Cloud or self-hosted workspace",
+        "Yaak": "Local desktop app"
+      }
+    },
+    {
+      "label": "Team sharing",
+      "values": {
+        "Bruno": "Through Git, deeper on Pro",
+        "Hoppscotch": "Team workspaces on Business",
+        "Yaak": "Business license, transferable seats"
+      }
+    },
+    {
+      "label": "MCP",
+      "values": {
+        "Bruno": "Not listed",
+        "Hoppscotch": "MCP server support on Business",
+        "Yaak": "Not listed"
+      }
+    },
+    {
+      "label": "API docs and mocking",
+      "values": {
+        "Bruno": "Documentation, OpenAPI sync",
+        "Hoppscotch": "Docs publishing and mocking on Business",
+        "Yaak": "Not listed"
+      }
+    },
+    {
+      "label": "SSO",
+      "values": {
+        "Bruno": "Enterprise, $18",
+        "Hoppscotch": "Enterprise, $11",
+        "Yaak": "Business, $149 per year"
+      }
+    },
+    {
+      "label": "License",
+      "values": {
+        "Bruno": "MIT, 48,941 stars",
+        "Hoppscotch": "MIT, 81,186 stars",
+        "Yaak": "MIT, 19,664 stars"
+      }
+    }
+  ],
+  "pricing": [
+    {
+      "label": "Free",
+      "values": {
+        "Bruno": "$0, open source",
+        "Hoppscotch": "$0 forever",
+        "Yaak": "Free for personal use"
+      }
+    },
+    {
+      "label": "Entry paid",
+      "values": {
+        "Bruno": "$6 per user per month (Pro)",
+        "Hoppscotch": "$6 per user per month (Business)",
+        "Yaak": "$79 per year (Individual)"
+      }
+    },
+    {
+      "label": "Mid tier",
+      "values": {
+        "Bruno": "$11 per user per month (Ultimate)",
+        "Hoppscotch": "$11 per user per month (Enterprise)",
+        "Yaak": "$349 one time (lifetime)"
+      }
+    },
+    {
+      "label": "Team of 10, per year",
+      "values": {
+        "Bruno": "About $720 (Pro)",
+        "Hoppscotch": "About $720 (Business)",
+        "Yaak": "$1,490 (Business)"
+      }
+    },
+    {
+      "label": "Top tier",
+      "values": {
+        "Bruno": "$18 per user per month (Enterprise)",
+        "Hoppscotch": "Not listed beyond Enterprise",
+        "Yaak": "Business, contact sales for bulk"
+      }
+    },
+    {
+      "label": "Trial",
+      "values": {
+        "Bruno": "14 days of Ultimate",
+        "Hoppscotch": "Free plan, no trial listed",
+        "Yaak": "30 days"
+      }
+    }
+  ],
+  "choose": [
+    "Choose Bruno if you want collections as files in Git and no cloud sync.",
+    "Choose Hoppscotch if you want a browser-first client, a self-host option and team workspaces.",
+    "Choose Yaak if you are a solo developer and prefer paying once for a desktop client.",
+    "Cost-sensitive team? At 10 users, Bruno Pro and Hoppscotch Business come to the same yearly price."
+  ],
+  "faq": [
+    {
+      "question": "Are Bruno, Hoppscotch and Yaak free?",
+      "answer": "All three have a free route. Bruno and Hoppscotch have free open-source or free plans, and Yaak is free for personal use but needs a license for work."
+    },
+    {
+      "question": "Which is cheapest for a team of 10?",
+      "answer": "Bruno Pro and Hoppscotch Business are both $6 per user per month on annual billing, about $720 a year. Yaak Business is $149 per user per year, about $1,490."
+    },
+    {
+      "question": "Does Bruno have cloud sync?",
+      "answer": "No. The Bruno README says it is offline-only with no plans for cloud sync. Teams share collections through Git."
+    },
+    {
+      "question": "Can I self-host Hoppscotch?",
+      "answer": "Yes. Its pricing page lists a Self-Host option next to Cloud, and the project is MIT-licensed on GitHub."
+    },
+    {
+      "question": "Does Yaak have a one-time license?",
+      "answer": "Yes. The Individual lifetime license is $349 one time and covers commercial use, including future updates."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bruno",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://www.usebruno.com"
+        },
+        {
+          "title": "pricing",
+          "url": "https://www.usebruno.com/pricing"
+        },
+        {
+          "title": "GitHub",
+          "url": "https://github.com/usebruno/bruno"
+        }
+      ]
+    },
+    {
+      "name": "Hoppscotch",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://hoppscotch.io"
+        },
+        {
+          "title": "pricing",
+          "url": "https://hoppscotch.com/pricing"
+        },
+        {
+          "title": "GitHub",
+          "url": "https://github.com/hoppscotch/hoppscotch"
+        }
+      ]
+    },
+    {
+      "name": "Yaak",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://yaak.app"
+        },
+        {
+          "title": "pricing",
+          "url": "https://yaak.app/pricing"
+        },
+        {
+          "title": "GitHub",
+          "url": "https://github.com/mountain-loop/yaak"
+        }
+      ]
+    },
+    {
+      "name": "viaSocket",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://viasocket.com"
+        },
+        {
+          "title": "features",
+          "url": "https://viasocket.com/features"
+        },
+        {
+          "title": "browser actions",
+          "url": "https://viasocket.com/features/browser-actions"
+        },
+        {
+          "title": "pricing",
+          "url": "https://viasocket.com/pricing"
+        }
+      ]
+    }
+  ],
+  "viasocket": {
+    "intro": "Bruno, Hoppscotch and Yaak are where you design and test API calls. viaSocket works once those calls are settled: it runs the same endpoints inside workflows, triggered by events and connected to your other apps.",
+    "offers": [
+      "2,300+ app integrations with managed authentication (features).",
+      "Custom API requests, for endpoints you have just tested in your API client.",
+      "Triggers and webhooks, so an incoming event can start a workflow.",
+      "AI agents and MCP access, so an agent can call your apps as tools.",
+      "Browser actions: agents can browse, click, fill in forms and read pages on sites with no API (browser actions).",
+      "Free plan: 100K free tool calls and a $2 viaSocket Pass a month (pricing)."
+    ],
+    "build": [
+      "Turn a tested endpoint into a scheduled workflow that writes results to a sheet.",
+      "A webhook from your API starts a workflow that notifies Slack and updates your CRM.",
+      "An agent calls your API as a tool, then fills a vendor form with browser actions."
+    ],
+    "url": "https://viasocket.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=data"
+  }
+}

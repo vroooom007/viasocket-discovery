@@ -11,8 +11,8 @@
     "url": "https://viasocket.com/discovery/user/95758"
   },
   "published_at": "2026-12-01",
-  "verified_at": "2026-12-01",
-  "short_answer": "Pomerado, ApiTap, unsurf and site2cli all turn a website into something an agent can call. Pomerado (MIT, 1.8k GitHub stars) has an AI agent build a login-aware MCP server from a plain-language task, with a Cloud plan at $0 or $50 a month. ApiTap, unsurf and site2cli are free open-source tools that capture a site's own API traffic.",
+  "verified_at": "2026-12-21",
+  "short_answer": "Pomerado, ApiTap, unsurf and site2cli all turn a website into something an agent can call. Pomerado (MIT, 1.9k GitHub stars) has an AI agent build a login-aware MCP server from a plain-language task, with a Cloud plan at $0 or $50 a month. ApiTap, unsurf and site2cli are free open-source tools that capture a site's own API traffic.",
   "tools": [
     {
       "id": "pomerado",
@@ -22,7 +22,7 @@
         "What it is": "Agent-built MCP servers for sites without APIs",
         "Free plan": "Cloud: 100 tool calls a day",
         "Paid from": "$50 a month (Premium)",
-        "License": "MIT; GitHub stars 1.8k"
+        "License": "MIT; GitHub stars 1.9k"
       },
       "best_for": "teams automating login-protected portals without writing scripts."
     },
@@ -34,7 +34,7 @@
         "What it is": "CLI and MCP server that replays a site's captured API",
         "Free plan": "Free; no hosted plan listed",
         "Paid from": "None listed",
-        "License": "Apache 2.0; GitHub stars 131"
+        "License": "Apache 2.0; GitHub stars 132"
       },
       "best_for": "developers who want a free, auditable local capture tool."
     },
@@ -58,7 +58,7 @@
         "What it is": "Python tool that discovers a site's API and writes clients",
         "Free plan": "Fully free; runs locally",
         "Paid from": "None listed",
-        "License": "MIT; GitHub stars 66"
+        "License": "MIT; GitHub stars 68"
       },
       "best_for": "Python users who want free discovery, clients and scraping."
     }
@@ -114,7 +114,7 @@
     {
       "label": "Free",
       "values": {
-        "Pomerado": "$0. Cloud: 100 tool calls a day, 10 new integrations a month",
+        "Pomerado": "$0. Cloud: 100 tool calls a day, unlimited new integrations",
         "ApiTap": "$0. Open source",
         "unsurf": "$0. Self-host; hosted price not listed",
         "site2cli": "$0. Runs locally"
@@ -123,7 +123,7 @@
     {
       "label": "Entry paid",
       "values": {
-        "Pomerado": "Premium, $50 a month. 1,000 calls a day, 100 integrations a month",
+        "Pomerado": "Premium, $50 a month. 1,000 calls a day, unlimited new integrations",
         "ApiTap": "None listed",
         "unsurf": "None listed",
         "site2cli": "None listed"
@@ -274,7 +274,7 @@
       "Browser actions: browse, click, fill in forms and read pages on sites with no API (details).",
       "MCP support for compatible clients (features).",
       "Managed authentication for each customer.",
-      "Free plan: 100K tasks and 1,000 AI credits a month (pricing)."
+      "Free plan: 100K free tool calls and a $2 viaSocket Pass a month (pricing)."
     ],
     "build": [
       "A supplier-portal report pulled in the browser and logged to a sheet.",

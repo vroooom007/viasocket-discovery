@@ -17,29 +17,29 @@
 <thead><tr><th>Feature</th><th><span><img src="/discovery/compare-logos/composio.png" alt="Composio logo" width="36" height="36"> Composio</span></th><th><span><img src="/discovery/compare-logos/nango.png" alt="Nango logo" width="36" height="36"> Nango</span></th></tr></thead>
 <tbody>
 <tr><td>Approach</td><td>Hosted tool catalog with managed auth, used through sessions per user</td><td>Code-first platform for auth, tools, syncs and webhooks; integration logic written as TypeScript functions you generate with AI, then edit and version (per Nango)</td></tr>
-<tr><td>Catalog size</td><td>2,000+ apps (per <a href="https://composio.dev?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=features" rel="nofollow noopener">Composio</a>)</td><td>1,500+ APIs and 27,000+ tools (per <a href="https://nango.dev?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=features" rel="nofollow noopener">Nango</a>)</td></tr>
+<tr><td>Catalog size</td><td>2,000+ apps (per <a href="https://composio.dev?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=features" rel="nofollow noopener">Composio</a>)</td><td>1,800+ APIs and 27,000+ tools (per <a href="https://nango.dev?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=features" rel="nofollow noopener">Nango</a>)</td></tr>
 <tr><td>Authentication</td><td>Composio-managed auth by default, connected accounts kept per user ID, a Connect Link when a task needs an account</td><td>OAuth, API keys, token refresh, scopes and credential storage</td></tr>
 <tr><td>MCP</td><td>Hosted MCP endpoint; a client such as Cursor connects by pasting one MCP URL (per Composio)</td><td>MCP server; an agent session returns an MCP URL and a session token</td></tr>
 <tr><td>Triggers and webhooks</td><td>Trigger events, billed separately from tool calls</td><td>Webhooks and triggers that react to external events</td></tr>
 <tr><td>Data sync</td><td>Not listed</td><td>Scheduled, resumable syncs with checkpoints</td></tr>
 <tr><td>Developer interface</td><td>Python and TypeScript SDKs, a REST API and a CLI</td><td>TypeScript functions; setup calls shown with curl; agent example uses the Vercel AI SDK</td></tr>
-<tr><td>Licence</td><td>SDK repository is MIT licensed (30.8k GitHub stars)</td><td>Elastic License, which is source-available; Nango calls it open source (13.0k GitHub stars)</td></tr>
-<tr><td>Self-hosting</td><td>Not listed</td><td>Free self-hosting covers API auth and proxy only, per its <a href="https://nango.dev/docs/guides/platform/self-hosting?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=features" rel="nofollow noopener">self-hosting docs</a>; full self-hosting and bring-your-own-cloud need Enterprise</td></tr>
+<tr><td>Licence</td><td>SDK repository is MIT licensed (31.7k GitHub stars)</td><td>Elastic License, which is source-available; Nango&rsquo;s README calls it open source, its homepage says source-available (13.5k GitHub stars)</td></tr>
+<tr><td>Self-hosting</td><td>Hosted by default; private VPC or self-hosted as an Enterprise arrangement (per Composio)</td><td>Free self-hosting covers API auth and proxy only, per its <a href="https://nango.dev/docs/guides/platform/self-hosting?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=features" rel="nofollow noopener">self-hosting docs</a>; full self-hosting and bring-your-own-cloud need Enterprise</td></tr>
 <tr><td>Security</td><td>SOC 2 Type II (per Composio); SSO/SCIM and customer-managed keys on Enterprise</td><td>SOC 2 Type II and HIPAA with a BAA (per Nango); RBAC, audit trail and encryption at rest and in transit</td></tr>
 <tr><td>Support</td><td>Portal on Hobby, portal and email on Pro, dedicated support and custom SLAs on Enterprise</td><td>In-app chat; private Slack on the Growth add-on and Enterprise</td></tr>
 </tbody></table></div>
 
 <h2 id="pricing">Composio vs Nango pricing</h2>
-<p>Composio bills on tool calls. Nango bills on connections, compute hours and data transfer, so the plans do not line up one to one.</p>
+<p>Composio bills on tool calls. Nango bills on connections, tool calls, webhooks, proxy requests, compute hours and data transfer, so the plans do not line up one to one.</p>
 <div class="scroll"><table>
 <thead><tr><th>Plan</th><th><span><img src="/discovery/compare-logos/composio.png" alt="Composio logo" width="36" height="36"> Composio</span></th><th><span><img src="/discovery/compare-logos/nango.png" alt="Nango logo" width="36" height="36"> Nango</span></th></tr></thead>
 <tbody>
-<tr><td>Free</td><td><b>Free, $0.</b> 10,000 tool calls a month, 3 team members, up to 5 shared connections. Usage pauses at the cap.</td><td><b>Free, $0.</b> 10 connections, 10 compute hours and 10 GB data transfer a month. Hard-capped, resets monthly.</td></tr>
-<tr><td>Paid</td><td><b>Standard, $18 per seat a month (listed as coming soon).</b> Includes $18 in credits per seat, then $0.005 per extra tool call.</td><td><b>Pay-as-you-go, $50 a month.</b> Includes $50 of credits, then $0.29 per connection, $0.72 per compute hour, $0.50 per GB.</td></tr>
-<tr><td>Support add-on</td><td>Email on Pro</td><td>Growth add-on, $450 a month: private Slack and 5 days requested integration delivery time</td></tr>
+<tr><td>Free</td><td><b>Hobby, $0.</b> 100K tool calls and 50K trigger events a month, 3 team members, unlimited connected accounts on your own apps. Usage pauses at the cap.</td><td><b>Free, $0.</b> 10 connections, 10,000 tool calls, 20,000 webhooks, 20,000 proxy requests, 10 compute hours and 10 GB data transfer a month. Hard-capped, resets monthly.</td></tr>
+<tr><td>Paid</td><td><b>Pro, $29 a month.</b> Includes $29 of usage credit and unlimited team members, then $0.0003 per extra tool call and $0.003 per extra trigger event.</td><td><b>Pay-as-you-go, $50 a month.</b> Includes $50 of credits, then $0.29 per connection, $0.001 per tool call, $0.0005 per webhook or proxy request, $0.72 per compute hour, $0.50 per GB.</td></tr>
+<tr><td>Support add-on</td><td>Email on Pro</td><td>Growth add-on, $450 a month: shared Slack channel, custom branding, unlimited environments, RBAC, log export, SAML SSO and HIPAA</td></tr>
 <tr><td>Enterprise</td><td><b>Custom.</b> SSO/SCIM, customer-managed keys, dedicated support and custom SLAs.</td><td><b>Custom.</b> Self-hosting, bring your own cloud, MSA, SLA and commitment discounts.</td></tr>
 </tbody></table></div>
-<p class="src">Prices from <a href="https://composio.dev/pricing?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=pricing" rel="nofollow noopener">composio.dev/pricing</a> and <a href="https://nango.dev/pricing?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=pricing" rel="nofollow noopener">nango.dev/pricing</a>.</p>
+<p class="src">Prices from <a href="https://composio.dev/pricing/platform?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=pricing" rel="nofollow noopener">composio.dev/pricing/platform</a> and <a href="https://nango.dev/pricing?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=pricing" rel="nofollow noopener">nango.dev/pricing</a>. These are Composio's Platform plans for building agents with its SDK; its pricing page also lists separate Free and Standard ($18 per seat a month) plans for its end-user product.</p>
 
 <h2 id="experience">What it's like to use Composio and Nango</h2>
 <p>The two ask different things of you on day one. Composio hands you a catalog of tools. Nango hands you code to own. Most of what follows comes back to that.</p>
@@ -51,14 +51,14 @@
 <li>A short path from install to an agent calling real apps.</li>
 <li>Managed auth by default, with each connection scoped to the user's ID.</li>
 <li>One hosted MCP URL for clients such as Cursor (per Composio).</li>
-<li>Room to build on the free plan: 10,000 tool calls a month and up to 3 custom MCP servers.</li>
+<li>Room to build on the free plan: 100K tool calls a month and 3 team members.</li>
 </ul>
 <p><strong>What I didn't</strong></p>
 <ul>
 <li>The quickstart mixes the human walkthrough with prompts for AI coding agents.</li>
 <li>Rough edges sit mostly in auth: connections and scopes, more than tool calls.</li>
 <li>Usage pauses at the free cap, so a busy test week can stop work.</li>
-<li>The pricing page lists two different overage figures for Composio-managed apps.</li>
+<li>Composio-managed apps have a smaller allowance (20K of the 100K calls) and per-app rates beyond it.</li>
 </ul>
 <p><strong>Best for:</strong> teams that want an agent working across many apps, with auth run for them.</p>
 
@@ -76,7 +76,7 @@
 <li>More setup than a catalog, and you maintain the integration code.</li>
 <li>Free self-hosting covers API auth and proxy only; syncs, webhooks and MCP need Enterprise.</li>
 <li>Self-hosted setups have rough edges, such as connect links routed to Nango's cloud.</li>
-<li>Called open source, but the Elastic License is source-available, not OSI-approved.</li>
+<li>Its README says open source, but the Elastic License is source-available, not OSI-approved.</li>
 </ul>
 <p><strong>Best for:</strong> teams that want to own integration code, sync data on a schedule or host it themselves.</p>
 
@@ -84,21 +84,21 @@
 <p class="fit">Pick Composio if you want an agent working across many apps with managed auth and little code to maintain. Pick Nango if you need scheduled data syncs, want to read and change every integration, or have to host it yourself. Both have free plans, so try each on one real workflow before you commit.</p>
 
 <h2 id="viasocket">Where viaSocket fits</h2>
-<p>viaSocket also sells an integration layer; it is not part of this comparison. It is an integration layer for SaaS products and AI agents with 2,300+ integrations. Your user connects through one OAuth popup, viaSocket stores and refreshes the tokens, keeps each user's connections separate, and handles monitoring, webhooks, polling and retries. Its free plan lists 100K tasks a month and unlimited connected accounts.</p>
+<p>viaSocket also sells an integration layer; it is not part of this comparison. It is an integration layer for SaaS products and AI agents with 2,300+ integrations. Your user connects through one OAuth popup, viaSocket stores and refreshes the tokens, keeps each user's connections separate, and handles monitoring, webhooks, polling and retries. Its free plan lists 100K free tool calls a month and unlimited connected accounts.</p>
 <p>It suits teams that want ready-made connections and managed auth in one place. If you want a hosted tool catalog built around agent sessions, Composio is the closer match; if you need to self-host or write every sync in code, Nango is.</p>
 <a class="btnp" href="https://viasocket.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=fits">Check out viaSocket &rarr;</a>
 
 <h2 id="faq">FAQ</h2>
 <details><summary>What is the main difference between Composio and Nango?</summary><p>Composio is a hosted catalog of ready-made app tools with managed auth. Nango is a code-first platform that covers auth, tools, data syncs and webhooks, and expects you to own the integration code.</p></details>
-<details><summary>Do Composio and Nango both have a free plan?</summary><p>Yes. Composio's Free plan includes 10,000 tool calls a month. Nango's free plan includes 10 connections, 10 compute hours and 10 GB of data transfer a month.</p></details>
-<details><summary>How much do Composio and Nango cost?</summary><p>Composio Standard is $18 per seat a month, listed as coming soon, with $18 in credits per seat, then $0.005 per extra tool call. Nango's pay-as-you-go plan is $50 a month with $50 of credits, then $0.29 per connection, $0.72 per compute hour and $0.50 per GB. Both have custom Enterprise plans.</p></details>
+<details><summary>Do Composio and Nango both have a free plan?</summary><p>Yes. Composio's Hobby plan includes 100K tool calls a month. Nango's free plan includes 10 connections, 10,000 tool calls, 10 compute hours and 10 GB of data transfer a month.</p></details>
+<details><summary>How much do Composio and Nango cost?</summary><p>Composio Pro is $29 a month with $29 of usage credit, then $0.0003 per extra tool call. Nango's pay-as-you-go plan is $50 a month with $50 of credits, then $0.29 per connection, $0.001 per tool call, $0.72 per compute hour and $0.50 per GB. Both have custom Enterprise plans.</p></details>
 <details><summary>Do both support MCP?</summary><p>Yes. Composio exposes sessions through a hosted MCP endpoint, and Nango offers an MCP server whose agent sessions return an MCP URL.</p></details>
-<details><summary>Is Nango open source?</summary><p>Nango calls itself open source, and its repository uses the Elastic License, which is source-available. Composio's SDK repository is MIT licensed.</p></details>
-<details><summary>Can I self-host Composio or Nango?</summary><p>Nango's free self-hosting covers API auth and proxy only; full self-hosting and bring-your-own-cloud are on Enterprise. Composio does not list a self-hosted option.</p></details>
+<details><summary>Is Nango open source?</summary><p>Nango's README calls it open source, its homepage says source-available, and its repository uses the Elastic License, which is source-available. Composio's SDK repository is MIT licensed.</p></details>
+<details><summary>Can I self-host Composio or Nango?</summary><p>Nango's free self-hosting covers API auth and proxy only; full self-hosting and bring-your-own-cloud are on Enterprise. Composio is hosted by default and lists private VPC or self-hosted deployment as an Enterprise arrangement.</p></details>
 
 <h2>Sources</h2>
 <ul class="srcs">
-<li><a href="https://composio.dev/pricing?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=sources" rel="nofollow noopener">Composio pricing</a>, <a href="https://composio.dev?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=sources" rel="nofollow noopener">homepage</a>, <a href="https://docs.composio.dev/docs/quickstart?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=sources" rel="nofollow noopener">quickstart</a>, <a href="https://github.com/ComposioHQ/composio?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=sources" rel="nofollow noopener">GitHub</a>, <a href="https://github.com/ComposioHQ/composio/issues?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=sources" rel="nofollow noopener">GitHub issues</a></li>
+<li><a href="https://composio.dev/pricing/platform?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=sources" rel="nofollow noopener">Composio pricing</a>, <a href="https://composio.dev?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=sources" rel="nofollow noopener">homepage</a>, <a href="https://docs.composio.dev/docs/quickstart?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=sources" rel="nofollow noopener">quickstart</a>, <a href="https://github.com/ComposioHQ/composio?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=sources" rel="nofollow noopener">GitHub</a>, <a href="https://github.com/ComposioHQ/composio/issues?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=sources" rel="nofollow noopener">GitHub issues</a></li>
 <li><a href="https://nango.dev/pricing?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=sources" rel="nofollow noopener">Nango pricing</a>, <a href="https://nango.dev?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=sources" rel="nofollow noopener">homepage</a>, <a href="https://nango.dev/docs/getting-started/quickstart?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=sources" rel="nofollow noopener">quickstart</a>, <a href="https://nango.dev/docs/guides/platform/self-hosting?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=sources" rel="nofollow noopener">self-hosting docs</a>, <a href="https://github.com/NangoHQ/nango?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=sources" rel="nofollow noopener">GitHub</a>, <a href="https://github.com/NangoHQ/nango/issues?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=sources" rel="nofollow noopener">GitHub issues</a>, <a href="https://news.ycombinator.com/item?id=40158481&utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=sources" rel="nofollow noopener">Hacker News launch thread</a></li>
 </ul>
 

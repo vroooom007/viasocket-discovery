@@ -1,0 +1,268 @@
+{
+  "schema": "viasocket-discovery/compare/v1",
+  "slug": "granola-vs-yogurt-vs-fathom",
+  "type": "comparison",
+  "title": "Granola vs Yogurt vs Fathom: AI Notetakers",
+  "canonical": "https://viasocket.com/discovery/compare/granola-vs-yogurt-vs-fathom",
+  "llm_txt": "https://viasocket.com/discovery/compare/granola-vs-yogurt-vs-fathom/llm.txt",
+  "author": {
+    "id": 22351,
+    "name": "Abhijeet Singh",
+    "url": "https://viasocket.com/discovery/user/22351"
+  },
+  "published_at": "2026-11-17",
+  "verified_at": "2026-12-21",
+  "short_answer": "Granola is a bot-free notepad with a free Basic plan and paid plans from $14 per user per month. Yogurt is a free, MIT-licensed app that records and summarizes meetings on your own computer. Fathom has a free plan with unlimited recordings and team plans from $15 per user per month on annual billing.",
+  "tools": [
+    {
+      "id": "granola",
+      "name": "Granola",
+      "url": "https://www.granola.ai/",
+      "facts": {
+        "What it is": "Bot-free AI notepad for meetings",
+        "Free plan": "Basic: $0, 30 days of history",
+        "Paid from": "$14 per user per month",
+        "Compliance": "SOC 2 Type II, per Granola"
+      },
+      "best_for": "individuals and small teams who want clean notes without a bot in the call."
+    },
+    {
+      "id": "yogurt",
+      "name": "Yogurt",
+      "url": "https://yogurt.so/",
+      "facts": {
+        "What it is": "Open-source meeting notes that run on your computer",
+        "Free plan": "Free, no account needed",
+        "Paid from": "No paid tier",
+        "License": "MIT"
+      },
+      "best_for": "privacy-minded individuals who want free, local notes."
+    },
+    {
+      "id": "fathom",
+      "name": "Fathom",
+      "url": "https://fathom.video/",
+      "facts": {
+        "What it is": "AI note taker with a free plan and team tools",
+        "Free plan": "Unlimited recordings and transcripts",
+        "Paid from": "$16 per user per month, annual",
+        "Compliance": "HIPAA with a BAA on Team"
+      },
+      "best_for": "teams that want free recording volume and sales-call tools as they grow."
+    }
+  ],
+  "features": [
+    {
+      "label": "Capture",
+      "values": {
+        "Granola": "Bot-free, device audio",
+        "Yogurt": "Bot-free, your mic and speakers",
+        "Fathom": "Bot, or bot-free on Mac (beta)"
+      }
+    },
+    {
+      "label": "Where AI runs",
+      "values": {
+        "Granola": "Cloud service",
+        "Yogurt": "Local models on your computer",
+        "Fathom": "Cloud service"
+      }
+    },
+    {
+      "label": "Platforms",
+      "values": {
+        "Granola": "Desktop, iOS, Android, Apple Watch",
+        "Yogurt": "Mac, Windows, Linux",
+        "Fathom": "Zoom, Meet, Teams; iOS app"
+      }
+    },
+    {
+      "label": "MCP",
+      "values": {
+        "Granola": "All plans; Basic reads last 30 days",
+        "Yogurt": "Local, read-only, off by default",
+        "Fathom": "MCP, plus an API"
+      }
+    },
+    {
+      "label": "Integrations",
+      "values": {
+        "Granola": "Slack on Basic; Notion, Zapier, HubSpot on Business",
+        "Yogurt": "Markdown export",
+        "Fathom": "Zapier, HubSpot, Salesforce, Slack"
+      }
+    },
+    {
+      "label": "Free history",
+      "values": {
+        "Granola": "30 days on Basic",
+        "Yogurt": "Stored on your computer",
+        "Fathom": "Unlimited recordings"
+      }
+    },
+    {
+      "label": "Compliance",
+      "values": {
+        "Granola": "SOC 2 Type II; HIPAA on Enterprise",
+        "Yogurt": "Data stays local",
+        "Fathom": "HIPAA BAA on Team"
+      }
+    },
+    {
+      "label": "Maturity",
+      "values": {
+        "Granola": "Commercial product",
+        "Yogurt": "About 5,100 stars",
+        "Fathom": "Commercial product"
+      }
+    }
+  ],
+  "pricing": [
+    {
+      "label": "Free",
+      "values": {
+        "Granola": "$0 Basic, 30 days of history",
+        "Yogurt": "$0, MIT, no account",
+        "Fathom": "$0, unlimited recordings"
+      }
+    },
+    {
+      "label": "Entry paid",
+      "values": {
+        "Granola": "$14 per user per month (Business)",
+        "Yogurt": "None",
+        "Fathom": "$20 Premium monthly, $16 annual"
+      }
+    },
+    {
+      "label": "Team plan",
+      "values": {
+        "Granola": "Business: $14",
+        "Yogurt": "None",
+        "Fathom": "Team: $19 monthly, $15 annual, 2 users minimum"
+      }
+    },
+    {
+      "label": "Five users, per month",
+      "values": {
+        "Granola": "$70",
+        "Yogurt": "$0",
+        "Fathom": "$75 annual rate, $95 monthly rate"
+      }
+    },
+    {
+      "label": "Top tier",
+      "values": {
+        "Granola": "Enterprise $35 per user",
+        "Yogurt": "None",
+        "Fathom": "Enterprise $35 per user, annual only"
+      }
+    }
+  ],
+  "choose": [
+    "Choose Granola if you want a polished, bot-free notepad and will pay $14 for history and integrations.",
+    "Choose Yogurt if privacy and zero cost matter more than polish, and your computer can run local models.",
+    "Choose Fathom if you want free unlimited recordings now and sales-call tools later."
+  ],
+  "faq": [
+    {
+      "question": "What is a free alternative to Granola?",
+      "answer": "Yogurt is a free, MIT-licensed alternative that runs on your computer. Fathom also has a free plan with unlimited recordings and transcripts."
+    },
+    {
+      "question": "How much does Granola cost?",
+      "answer": "Granola Basic is $0, Business is $14 per user per month and Enterprise is $35 per user per month, per its pricing page."
+    },
+    {
+      "question": "Does Yogurt send my meetings to the cloud?",
+      "answer": "Its README says audio, transcripts and AI processing stay on your computer. It goes online for model downloads and update checks."
+    },
+    {
+      "question": "Do these tools join my call as a bot?",
+      "answer": "Granola and Yogurt do not. Fathom offers bot capture, and a bot-free mode in beta for Mac."
+    },
+    {
+      "question": "Which supports MCP?",
+      "answer": "All three. Granola offers MCP on every plan, Fathom lists MCP and an API, and Yogurt has a local read-only MCP server that is off by default."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Granola",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://www.granola.ai"
+        },
+        {
+          "title": "pricing",
+          "url": "https://www.granola.ai/pricing"
+        }
+      ]
+    },
+    {
+      "name": "Yogurt",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://yogurt.so"
+        },
+        {
+          "title": "GitHub",
+          "url": "https://github.com/FrigadeHQ/yogurt"
+        }
+      ]
+    },
+    {
+      "name": "Fathom",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://fathom.video"
+        },
+        {
+          "title": "pricing",
+          "url": "https://fathom.video/pricing"
+        }
+      ]
+    },
+    {
+      "name": "viaSocket",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://viasocket.com"
+        },
+        {
+          "title": "features",
+          "url": "https://viasocket.com/features"
+        },
+        {
+          "title": "browser actions",
+          "url": "https://viasocket.com/features/browser-actions"
+        },
+        {
+          "title": "pricing",
+          "url": "https://viasocket.com/pricing"
+        }
+      ]
+    }
+  ],
+  "viasocket": {
+    "intro": "Meeting note tools capture the conversation. viaSocket can carry what comes out of it into the rest of your stack, so a summary or action item lands in the CRM, helpdesk or chat where work happens.",
+    "offers": [
+      "2,300+ app integrations with managed authentication (features).",
+      "Triggers and webhooks, so a finished meeting can start a workflow.",
+      "AI agents and MCP access, so an agent can call your apps as tools.",
+      "Browser actions: agents can browse, click, fill in forms and read pages on sites with no API (browser actions).",
+      "Custom API requests, for endpoints without a ready-made action.",
+      "Free plan: 100K free tool calls and a $2 viaSocket Pass a month (pricing)."
+    ],
+    "build": [
+      "Meeting ends, a webhook fires, and next steps become tasks in your project tool.",
+      "A summary is posted to the right Slack channel and logged on the CRM contact.",
+      "An agent reads the notes, drafts the follow-up email and files it as a draft."
+    ],
+    "url": "https://viasocket.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=data"
+  }
+}

@@ -5,7 +5,23 @@
   "authorId": 92927,
   "authorName": "Ragini Mahobiya",
   "publishedAt": "2026-11-12",
+  "dateModified": "2026-12-21",
   "category": "Compare",
   "h1": "Linear vs Plane vs Huly: which issue tracker fits your team",
-  "readMinutes": 6
+  "readMinutes": 6,
+  "type": "comparison",
+  "tools": [
+    {
+      "name": "Linear",
+      "url": "https://linear.app/"
+    },
+    {
+      "name": "Plane",
+      "url": "https://plane.so/"
+    },
+    {
+      "name": "Huly",
+      "url": "https://huly.io/"
+    }
+  ]
 }

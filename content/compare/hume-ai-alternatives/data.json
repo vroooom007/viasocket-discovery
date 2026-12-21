@@ -1,0 +1,309 @@
+{
+  "schema": "viasocket-discovery/compare/v1",
+  "slug": "hume-ai-alternatives",
+  "type": "alternatives",
+  "title": "Hume AI Alternatives: ElevenLabs vs Cartesia vs Deepgram",
+  "canonical": "https://viasocket.com/discovery/compare/hume-ai-alternatives",
+  "llm_txt": "https://viasocket.com/discovery/compare/hume-ai-alternatives/llm.txt",
+  "author": {
+    "id": 92927,
+    "name": "Ragini Mahobiya",
+    "url": "https://viasocket.com/discovery/user/92927"
+  },
+  "published_at": "2026-11-04",
+  "verified_at": "2026-12-21",
+  "short_answer": "Hume announced that its TTS and EVI APIs close 13 November, with account data deleted after. ElevenLabs, Cartesia and Deepgram are three common Hume AI alternatives. ElevenLabs covers 90+ languages at $0.08 an agent minute. Cartesia targets low-latency agents at $0.03 a minute. Deepgram pairs speech-to-text with TTS at $0.030 per 1,000 characters.",
+  "tools": [
+    {
+      "id": "elevenlabs",
+      "name": "ElevenLabs",
+      "url": "https://elevenlabs.io/",
+      "facts": {
+        "What it is": "Voice platform: TTS, agents and speech-to-text",
+        "Free plan": "10k credits a month, 15 agent minutes",
+        "Paid from": "$6 a month (Starter)",
+        "Self-host": "No; data residency on Enterprise"
+      },
+      "best_for": "products where voice quality, cloning and language coverage matter more than unit price."
+    },
+    {
+      "id": "cartesia",
+      "name": "Cartesia",
+      "url": "https://cartesia.ai/",
+      "facts": {
+        "What it is": "Low-latency TTS, speech-to-text and voice agents",
+        "Free plan": "20K credits a month",
+        "Paid from": "$5 a month (Pro)",
+        "Self-host": "On-prem or VPC through sales"
+      },
+      "best_for": "teams building phone agents where cost per minute and response speed matter most."
+    },
+    {
+      "id": "deepgram",
+      "name": "Deepgram",
+      "url": "https://deepgram.com/",
+      "facts": {
+        "What it is": "Speech-to-text, TTS and voice agent API",
+        "Free plan": "$200 credit, no expiry",
+        "Paid from": "Pay as you go, no minimum",
+        "Self-host": "Enterprise, in your VPC or on-prem"
+      },
+      "best_for": "teams that need accurate transcription and TTS together, or must self-host."
+    }
+  ],
+  "features": [
+    {
+      "label": "TTS languages",
+      "values": {
+        "ElevenLabs": "90+ (v4, v4 Turbo)",
+        "Cartesia": "44 (Sonic 3.6)",
+        "Deepgram": "Flux TTS 42 (many Early Access); Aura-2 7"
+      }
+    },
+    {
+      "label": "Voice cloning",
+      "values": {
+        "ElevenLabs": "Instant from Starter, Professional from Creator",
+        "Cartesia": "Instant from Pro, from a 10-second clip",
+        "Deepgram": "Not offered"
+      }
+    },
+    {
+      "label": "Emotion control",
+      "values": {
+        "ElevenLabs": "Audio tags such as [whispers]",
+        "Cartesia": "Emotion, speed, volume (emotion beta, English)",
+        "Deepgram": "Flux TTS: speed, pause and a beta calm-to-animated dial"
+      }
+    },
+    {
+      "label": "Latency claim",
+      "values": {
+        "ElevenLabs": "About 75 to 100ms (per ElevenLabs)",
+        "Cartesia": "About 90ms (per Cartesia)",
+        "Deepgram": "From 80ms, Flux TTS (per Deepgram)"
+      }
+    },
+    {
+      "label": "Speech-to-text",
+      "values": {
+        "ElevenLabs": "Scribe v3, $0.20 an hour",
+        "Cartesia": "Ink, included on Free",
+        "Deepgram": "Core product, Nova-3"
+      }
+    },
+    {
+      "label": "Voice agents",
+      "values": {
+        "ElevenLabs": "ElevenAgents: phone, chat, WhatsApp; 31 languages",
+        "Cartesia": "Managed Agents for phone calls",
+        "Deepgram": "Voice Agent API over WebSocket"
+      }
+    },
+    {
+      "label": "Compliance",
+      "values": {
+        "ElevenLabs": "SOC 2, GDPR; BAA on Enterprise",
+        "Cartesia": "SOC 2 Type II; BAA on Enterprise",
+        "Deepgram": "SOC 2, HIPAA BAA, GDPR EU endpoint"
+      }
+    }
+  ],
+  "pricing": [
+    {
+      "label": "Free",
+      "values": {
+        "ElevenLabs": "10k credits, 15 agent minutes",
+        "Cartesia": "20K credits, $1 agent credit",
+        "Deepgram": "$200 credit, no expiry"
+      }
+    },
+    {
+      "label": "Entry paid",
+      "values": {
+        "ElevenLabs": "Starter, $6 a month, 30k credits",
+        "Cartesia": "Pro, $5 a month, 100K credits",
+        "Deepgram": "Pay as you go; Growth from $4,000 a year"
+      }
+    },
+    {
+      "label": "TTS rate",
+      "values": {
+        "ElevenLabs": "$0.04 per 1K characters (Flash, v4 Turbo)",
+        "Cartesia": "1 credit a character; $38 to $65 per 1M over plan",
+        "Deepgram": "$0.030 per 1K characters (Aura-2)"
+      }
+    },
+    {
+      "label": "1M characters",
+      "values": {
+        "ElevenLabs": "$40",
+        "Cartesia": "$49 (Startup, 1.25M credits)",
+        "Deepgram": "$30"
+      }
+    },
+    {
+      "label": "10,000 agent minutes",
+      "values": {
+        "ElevenLabs": "$800 ($0.08 a minute) plus LLM",
+        "Cartesia": "$300 ($0.03 a minute) plus LLM and telephony",
+        "Deepgram": "$750 ($0.075 a minute, Standard)"
+      }
+    },
+    {
+      "label": "Enterprise",
+      "values": {
+        "ElevenLabs": "Custom: SSO, BAA, data residency",
+        "Cartesia": "Custom: DPA, BAA, SSO, shared Slack",
+        "Deepgram": "Custom: self-hosting, model training"
+      }
+    }
+  ],
+  "choose": [
+    "Choose ElevenLabs if voice quality, cloning and language coverage are the priority.",
+    "Choose Cartesia if you run high-volume phone agents and want the lowest per-minute rate.",
+    "Choose Deepgram if transcription accuracy, one vendor for both directions or self-hosting matter most."
+  ],
+  "faq": [
+    {
+      "question": "When do Hume's TTS and EVI APIs shut down?",
+      "answer": "Hume's notice says access ends 13 November at 12:01 a.m. EST, and data in your account is permanently deleted after that."
+    },
+    {
+      "question": "Which Hume alternative costs least for voice agents?",
+      "answer": "On list rates, Cartesia's Managed Agents cost $0.03 a minute, against $0.075 for Deepgram's Standard Voice Agent and $0.08 for ElevenLabs. Each bundles LLM and telephony differently, so compare the full bill."
+    },
+    {
+      "question": "Which Hume EVI alternative has emotion control?",
+      "answer": "ElevenLabs uses audio tags such as [whispers]. Cartesia has emotion, speed and volume controls, with emotion in beta for English only. Deepgram's Flux TTS has a beta expressivity setting from calm to animated, but no named emotions."
+    },
+    {
+      "question": "Does Deepgram support voice cloning?",
+      "answer": "Not today. Trade press on the Flux TTS launch says Deepgram plans voice cloning and finer emotional controls, with no date."
+    },
+    {
+      "question": "Can I self-host a Hume alternative?",
+      "answer": "Deepgram offers self-hosted containers on Enterprise, and Cartesia offers on-prem or VPC deployment through sales. ElevenLabs lists no self-hosted option."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Hume",
+      "links": [
+        {
+          "title": "TTS and EVI sunset notice (archived)",
+          "url": "https://web.archive.org/web/20261007074105/https://dev.hume.ai/voice/changelog"
+        },
+        {
+          "title": "Real World VoiceEQ",
+          "url": "https://www.hume.ai/rw-voice-eq"
+        }
+      ]
+    },
+    {
+      "name": "ElevenLabs",
+      "links": [
+        {
+          "title": "pricing",
+          "url": "https://elevenlabs.io/pricing"
+        },
+        {
+          "title": "API pricing",
+          "url": "https://elevenlabs.io/pricing/api"
+        },
+        {
+          "title": "agents pricing",
+          "url": "https://elevenlabs.io/pricing/agents"
+        },
+        {
+          "title": "TTS docs",
+          "url": "https://elevenlabs.io/docs/overview/capabilities/text-to-speech"
+        }
+      ]
+    },
+    {
+      "name": "Cartesia",
+      "links": [
+        {
+          "title": "pricing",
+          "url": "https://cartesia.ai/pricing"
+        },
+        {
+          "title": "docs",
+          "url": "https://docs.cartesia.ai"
+        },
+        {
+          "title": "emotion controls",
+          "url": "https://docs.cartesia.ai/build-with-cartesia/sonic-3/volume-speed-emotion"
+        },
+        {
+          "title": "trust center",
+          "url": "https://trust.cartesia.ai"
+        }
+      ]
+    },
+    {
+      "name": "Independent",
+      "links": [
+        {
+          "title": "Cekura voice agent TTS benchmark",
+          "url": "https://www.cekura.ai/blogs/best-tts-for-ai-voice-agents"
+        }
+      ]
+    },
+    {
+      "name": "Deepgram",
+      "links": [
+        {
+          "title": "pricing",
+          "url": "https://deepgram.com/pricing"
+        },
+        {
+          "title": "TTS models",
+          "url": "https://developers.deepgram.com/docs/tts-models"
+        },
+        {
+          "title": "Flux TTS launch",
+          "url": "https://deepgram.com/learn/text-to-speech-comes-of-age-deepgram-launches-conversation-native-speech"
+        }
+      ]
+    },
+    {
+      "name": "viaSocket",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://viasocket.com"
+        },
+        {
+          "title": "features",
+          "url": "https://viasocket.com/features"
+        },
+        {
+          "title": "browser actions",
+          "url": "https://viasocket.com/features/browser-actions"
+        },
+        {
+          "title": "pricing",
+          "url": "https://viasocket.com/pricing"
+        }
+      ]
+    }
+  ],
+  "viasocket": {
+    "intro": "A speech API gives an agent a voice. viaSocket connects what the agent hears to 2,300+ apps, so a call can end with a booked meeting, an updated CRM record or a new ticket.",
+    "offers": [
+      "2,300+ app integrations as agent tools, with managed authentication (features).",
+      "AI agents and MCP access for compatible AI clients.",
+      "Triggers and webhooks, so a call summary can start a workflow.",
+      "Browser actions: agents can browse, click and fill in forms on sites with no API (browser actions).",
+      "Free plan: 100K free tool calls and a $2 viaSocket Pass a month (pricing)."
+    ],
+    "build": [
+      "A post-call flow that receives each call summary by webhook, logs it in HubSpot and alerts the team in Slack.",
+      "An AI agent that uses your calendar and CRM as tools to book meetings and update records.",
+      "A flow that files every new support call as a ticket with the caller's details attached."
+    ],
+    "url": "https://viasocket.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=data"
+  }
+}

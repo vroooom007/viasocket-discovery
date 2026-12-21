@@ -7,5 +7,21 @@
   "publishedAt": "2026-12-02",
   "category": "Compare",
   "h1": "Docker MCP Gateway vs MCPJungle vs ContextForge: self-hosted MCP gateways for teams",
-  "readMinutes": 6
+  "readMinutes": 6,
+  "dateModified": "2026-12-21",
+  "type": "comparison",
+  "tools": [
+    {
+      "name": "Docker MCP Gateway",
+      "url": "https://github.com/docker/mcp-gateway"
+    },
+    {
+      "name": "MCPJungle",
+      "url": "https://github.com/mcpjungle/MCPJungle"
+    },
+    {
+      "name": "ContextForge",
+      "url": "https://github.com/IBM/mcp-context-forge"
+    }
+  ]
 }

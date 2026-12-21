@@ -68,7 +68,7 @@ Both start free. Nylas plans bundle other Nylas products, so compare the agent l
 - Entry paid | Nylas Agent Accounts: Essentials, $15 a month. 10 agent accounts, 10,000 emails a month
 - Mid plan | AgentMail: Startup, $200 a month. 150 inboxes, 15,000 emails a day
 - Mid plan | Nylas Agent Accounts: Pro, $49 a month ($43 annual). 50 agent accounts, 50,000 emails a month
-- Extra units | AgentMail: $2 a month per inbox; $2 per 1,000 emails
+- Extra units | AgentMail: $1 a month per inbox; $2 per 1,000 emails
 - Extra units | Nylas Agent Accounts: $0.40 a month per agent account on Pro; $0.80 per 1,000 emails
 - Cost for 50 inboxes, 50,000 emails a month | AgentMail: $200 a month (Startup)
 - Cost for 50 inboxes, 50,000 emails a month | Nylas Agent Accounts: $49 a month (Pro monthly)
@@ -110,7 +110,7 @@ What viaSocket offers:
 - Browser actions: your agent can browse, click and fill in forms on sites with no API (browser actions).
 - Managed auth: users connect through each app's own consent screen.
 - Triggers and webhooks: start a run when an event arrives, with retries handled.
-- Free plan: 100K tasks and 1,000 AI credits a month (pricing).
+- Free plan: 100K free tool calls a month plus a $2 viaSocket Pass (pricing).
 What you can build with it:
 - A support agent that reads replies in its inbox, then updates the ticket in your help desk.
 - A sales agent whose positive replies create HubSpot deals.

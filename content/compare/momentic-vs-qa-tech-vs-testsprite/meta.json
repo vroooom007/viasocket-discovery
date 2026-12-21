@@ -5,7 +5,23 @@
   "authorId": 6485,
   "authorName": "Vaishali Raghuvanshi",
   "publishedAt": "2026-11-27",
+  "dateModified": "2026-12-21",
   "category": "Compare",
   "h1": "Momentic vs QA.tech vs TestSprite: AI QA testing agents compared",
-  "readMinutes": 6
+  "readMinutes": 6,
+  "type": "comparison",
+  "tools": [
+    {
+      "name": "Momentic",
+      "url": "https://momentic.ai/"
+    },
+    {
+      "name": "QA.tech",
+      "url": "https://qa.tech/"
+    },
+    {
+      "name": "TestSprite",
+      "url": "https://www.testsprite.com/"
+    }
+  ]
 }

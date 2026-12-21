@@ -139,7 +139,7 @@ What viaSocket offers:
 - Triggers and webhooks, so a database event can start a workflow.
 - AI agents and MCP access, so an agent can call your apps as tools.
 - Browser actions: agents can browse, click, fill in forms and read pages on sites with no API (browser actions).
-- Free plan: 100K tasks and 1,000 AI credits a month (pricing).
+- Free plan: 100K free tool calls and a $2 viaSocket Pass a month (pricing).
 What you can build with it:
 - A new backend row fires a webhook that posts to Slack and creates a CRM contact.
 - A scheduled workflow copies backend data to a Google Sheet.

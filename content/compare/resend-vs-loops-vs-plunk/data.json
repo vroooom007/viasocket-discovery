@@ -1,0 +1,301 @@
+{
+  "schema": "viasocket-discovery/compare/v1",
+  "slug": "resend-vs-loops-vs-plunk",
+  "type": "comparison",
+  "title": "Resend vs Loops vs Plunk: Email API Pricing",
+  "canonical": "https://viasocket.com/discovery/compare/resend-vs-loops-vs-plunk",
+  "llm_txt": "https://viasocket.com/discovery/compare/resend-vs-loops-vs-plunk/llm.txt",
+  "author": {
+    "id": 99440,
+    "name": "Yashraj Sharma",
+    "url": "https://viasocket.com/discovery/user/99440"
+  },
+  "published_at": "2026-11-11",
+  "verified_at": "2026-12-21",
+  "short_answer": "Resend is a developer email API for transactional and marketing sends, Loops is lifecycle email for SaaS teams priced by contacts, and Plunk is an open-source platform at €0.001 an email. For 50,000 emails a month the list price is $20 on Resend, $49 on Loops (up to 5,000 contacts) and €50 on Plunk.",
+  "tools": [
+    {
+      "id": "resend",
+      "name": "Resend",
+      "url": "https://resend.com/",
+      "facts": {
+        "What it is": "Email API for developers, with React Email",
+        "Free plan": "3,000 emails a month, 100 a day",
+        "Paid from": "$20 a month for 50,000 emails",
+        "Self-host": "No self-host option listed"
+      },
+      "best_for": "developers who want a clean transactional API and are happy to build the product emails themselves."
+    },
+    {
+      "id": "loops",
+      "name": "Loops",
+      "url": "https://loops.so/",
+      "facts": {
+        "What it is": "Email platform for SaaS lifecycle, campaigns and transactional",
+        "Free plan": "1,000 contacts, 4,000 sends in 30 days",
+        "Paid from": "$49 a month for 5,000 contacts",
+        "Self-host": "No self-host option listed"
+      },
+      "best_for": "SaaS teams that want marketing and product email on one contact record without per-send fees."
+    },
+    {
+      "id": "plunk",
+      "name": "Plunk",
+      "url": "https://www.useplunk.com/",
+      "facts": {
+        "What it is": "Open-source email platform for transactional, campaigns and workflows",
+        "Free plan": "1,000 emails a month; self-host free",
+        "Paid from": "€0.001 an email, no base fee",
+        "License": "AGPL-3.0, 5.7k GitHub stars"
+      },
+      "best_for": "cost-conscious teams, or those who need to own the stack, and can run email infrastructure."
+    }
+  ],
+  "features": [
+    {
+      "label": "Focus",
+      "values": {
+        "Resend": "Developer email API",
+        "Loops": "SaaS lifecycle email",
+        "Plunk": "Open-source email platform"
+      }
+    },
+    {
+      "label": "Transactional",
+      "values": {
+        "Resend": "API and SDKs",
+        "Loops": "API with data payload",
+        "Plunk": "API with templates"
+      }
+    },
+    {
+      "label": "Campaigns",
+      "values": {
+        "Resend": "Broadcasts and segments",
+        "Loops": "Campaigns to segments",
+        "Plunk": "Campaigns and segments"
+      }
+    },
+    {
+      "label": "Automation",
+      "values": {
+        "Resend": "Automations",
+        "Loops": "Workflows with branching",
+        "Plunk": "Visual workflows"
+      }
+    },
+    {
+      "label": "SDKs",
+      "values": {
+        "Resend": "Node, Python, PHP, Go, Rust, more",
+        "Loops": "JS, Go, PHP, Ruby, Nuxt",
+        "Plunk": "REST API and SMTP"
+      }
+    },
+    {
+      "label": "MCP and agents",
+      "values": {
+        "Resend": "Hosted MCP, CLI, plugin",
+        "Loops": "MCP server, CLI, skills",
+        "Plunk": "MCP server"
+      }
+    },
+    {
+      "label": "Inbound email",
+      "values": {
+        "Resend": "Yes, via webhooks",
+        "Loops": "Not listed",
+        "Plunk": "Yes, with webhooks"
+      }
+    },
+    {
+      "label": "Rate limit",
+      "values": {
+        "Resend": "10 requests a second by default",
+        "Loops": "10 emails a second free; 1,000 paid",
+        "Plunk": "Not stated"
+      }
+    },
+    {
+      "label": "Self-host",
+      "values": {
+        "Resend": "No",
+        "Loops": "No",
+        "Plunk": "Yes, Docker and AWS SES"
+      }
+    }
+  ],
+  "pricing": [
+    {
+      "label": "Free",
+      "values": {
+        "Resend": "3,000 emails a month, 100 a day",
+        "Loops": "1,000 contacts, 4,000 sends",
+        "Plunk": "1,000 emails a month"
+      }
+    },
+    {
+      "label": "Entry paid",
+      "values": {
+        "Resend": "Pro $20, 50,000 emails",
+        "Loops": "Growth $49, 5,000 contacts",
+        "Plunk": "Pay as you grow, no base fee"
+      }
+    },
+    {
+      "label": "Unit rate",
+      "values": {
+        "Resend": "$0.90 per 1,000 over, Pro",
+        "Loops": "Unlimited sends, no per-send charge",
+        "Plunk": "€0.001 an email"
+      }
+    },
+    {
+      "label": "50,000 emails a month",
+      "values": {
+        "Resend": "$20",
+        "Loops": "$49 up to 5,000 contacts",
+        "Plunk": "€50"
+      }
+    },
+    {
+      "label": "200,000 emails a month",
+      "values": {
+        "Resend": "$160 (Scale)",
+        "Loops": "$49 up to 5,000 contacts",
+        "Plunk": "€200"
+      }
+    },
+    {
+      "label": "Enterprise",
+      "values": {
+        "Resend": "Custom; 99.99% uptime SLA",
+        "Loops": "Custom; 1.5 million contacts and up",
+        "Plunk": "Not listed; self-host free"
+      }
+    }
+  ],
+  "choose": [
+    "Choose Resend if your engineers own email and you want a clean API, many SDKs and React templates.",
+    "Choose Loops if product and marketing run onboarding emails and you want one contact record without per-send fees.",
+    "Choose Plunk if you want pay-per-email pricing or need to self-host, and can manage AWS SES."
+  ],
+  "faq": [
+    {
+      "question": "Is Loops transactional email free?",
+      "answer": "On Loops paid plans, transactional email is included at no extra charge. On the free plan it shares a 4,000-send cap with marketing email per rolling 30 days."
+    },
+    {
+      "question": "What is Resend's free plan limit?",
+      "answer": "Resend Free allows 3,000 emails a month, capped at 100 a day. Paid plans have no daily limit."
+    },
+    {
+      "question": "Can I self-host Plunk?",
+      "answer": "Yes. Plunk is AGPL-3.0 and runs from a Docker image. Its docs also require a domain and an AWS SES account."
+    },
+    {
+      "question": "Which of these has an MCP server?",
+      "answer": "Resend lists a hosted MCP server and a CLI. Loops lists an MCP server, a CLI and agent skills. Plunk's site lists an MCP server for agents."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Resend",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://resend.com"
+        },
+        {
+          "title": "pricing",
+          "url": "https://resend.com/pricing"
+        },
+        {
+          "title": "rate limits",
+          "url": "https://resend.com/docs/api-reference/rate-limit"
+        }
+      ]
+    },
+    {
+      "name": "Loops",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://loops.so"
+        },
+        {
+          "title": "pricing",
+          "url": "https://loops.so/pricing"
+        },
+        {
+          "title": "docs",
+          "url": "https://loops.so/docs"
+        }
+      ]
+    },
+    {
+      "name": "Plunk",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://www.useplunk.com"
+        },
+        {
+          "title": "pricing",
+          "url": "https://www.useplunk.com/pricing"
+        },
+        {
+          "title": "docs",
+          "url": "https://docs.useplunk.com"
+        },
+        {
+          "title": "email setup",
+          "url": "https://docs.useplunk.com/self-hosting/email-setup"
+        },
+        {
+          "title": "GitHub",
+          "url": "https://github.com/useplunk/plunk"
+        }
+      ]
+    },
+    {
+      "name": "viaSocket",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://viasocket.com"
+        },
+        {
+          "title": "features",
+          "url": "https://viasocket.com/features"
+        },
+        {
+          "title": "browser actions",
+          "url": "https://viasocket.com/features/browser-actions"
+        },
+        {
+          "title": "pricing",
+          "url": "https://viasocket.com/pricing"
+        }
+      ]
+    }
+  ],
+  "viasocket": {
+    "intro": "An email tool sends the message; something else decides when. viaSocket connects 2,300+ apps and fires on events, so a payment or signup can call the send API of whichever tool you pick.",
+    "offers": [
+      "2,300+ app integrations with managed authentication (features).",
+      "Triggers, webhooks and schedules, with execution monitoring.",
+      "Custom API requests, for send and contact endpoints without a ready-made action.",
+      "AI agents and MCP access, so agents can use your apps as tools.",
+      "Browser actions: agents can browse, click, fill in forms and read pages on sites with no API (browser actions).",
+      "Free plan: 100K free tool calls and a $2 viaSocket Pass a month (pricing)."
+    ],
+    "build": [
+      "A flow that sends a receipt or welcome email when Stripe records a payment or your app gets a signup.",
+      "A new form or CRM lead that becomes a contact, with an event that starts onboarding.",
+      "A webhook flow that turns bounce or complaint events into a Slack alert and a sheet row.",
+      "An agent that reads a supplier portal with no API and emails the summary to your team."
+    ],
+    "url": "https://viasocket.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=data"
+  }
+}

@@ -1,0 +1,293 @@
+{
+  "schema": "viasocket-discovery/compare/v1",
+  "slug": "devin-vs-openhands-vs-opencomputer",
+  "type": "comparison",
+  "title": "Devin Alternatives: Devin vs OpenHands vs OpenComputer",
+  "canonical": "https://viasocket.com/discovery/compare/devin-vs-openhands-vs-opencomputer",
+  "llm_txt": "https://viasocket.com/discovery/compare/devin-vs-openhands-vs-opencomputer/llm.txt",
+  "author": {
+    "id": 95758,
+    "name": "Dhwanil Bhavsar",
+    "url": "https://viasocket.com/discovery/user/95758"
+  },
+  "published_at": "2026-11-26",
+  "verified_at": "2026-12-21",
+  "short_answer": "Devin is a managed coding agent with plans from $20 per month. OpenHands is an MIT-licensed agent you run yourself, with a $500 per month Teams plan. OpenComputer is an Apache-2.0 agent that lives in Slack, with one plan at $20 for the first month and $200 per month after. The main difference is who hosts it and where you talk to it.",
+  "tools": [
+    {
+      "id": "devin",
+      "name": "Devin",
+      "url": "https://devin.ai/",
+      "facts": {
+        "What it is": "Managed autonomous software engineer",
+        "Free plan": "$0, light quota",
+        "Paid from": "$20 per month (Pro)",
+        "Self-host": "VPC deployment, Enterprise"
+      },
+      "best_for": "teams that want a hosted agent with SSO and vendor support, and no servers to run."
+    },
+    {
+      "id": "openhands",
+      "name": "OpenHands",
+      "url": "https://openhands.dev/",
+      "facts": {
+        "What it is": "Open-source coding agent and control center",
+        "Free plan": "$0, MIT, bring your own LLM key",
+        "Paid from": "$500 per month (Teams)",
+        "License": "MIT"
+      },
+      "best_for": "engineering teams that want control over models, data and where agents run."
+    },
+    {
+      "id": "opencomputer",
+      "name": "OpenComputer",
+      "url": "https://opencomputer.dev/",
+      "facts": {
+        "What it is": "Open-source coding agent that lives in Slack",
+        "Free plan": "No trial listed; self-host free",
+        "Paid from": "$20 first month, then $200 per month",
+        "License": "Apache-2.0"
+      },
+      "best_for": "Slack-first teams that want fast pull requests and a self-hostable start."
+    }
+  ],
+  "features": [
+    {
+      "label": "Where it runs",
+      "values": {
+        "Devin": "Cloud, or your machine",
+        "OpenHands": "Local, Docker, VMs or OpenHands Cloud",
+        "OpenComputer": "Your cloud VM, or OpenComputer cloud"
+      }
+    },
+    {
+      "label": "Where you talk to it",
+      "values": {
+        "Devin": "Web app, Slack, Teams, API",
+        "OpenHands": "Agent Canvas, Cloud app, Slack",
+        "OpenComputer": "Slack threads, web, API, CLI"
+      }
+    },
+    {
+      "label": "Model choice",
+      "values": {
+        "Devin": "Plan models, ChatGPT plan supported",
+        "OpenHands": "Bring your own LLM key",
+        "OpenComputer": "Your Claude or ChatGPT plan, or API key"
+      }
+    },
+    {
+      "label": "Other agents",
+      "values": {
+        "Devin": "Not listed",
+        "OpenHands": "Claude Code, Codex, Gemini CLI, Pi, OpenCode",
+        "OpenComputer": "Claude Code, Codex"
+      }
+    },
+    {
+      "label": "Git hosts",
+      "values": {
+        "Devin": "GitHub, GitLab, Bitbucket",
+        "OpenHands": "GitHub, GitLab, Bitbucket",
+        "OpenComputer": "GitHub"
+      }
+    },
+    {
+      "label": "Issue trackers",
+      "values": {
+        "Devin": "Linear, Jira",
+        "OpenHands": "Jira Cloud",
+        "OpenComputer": "Linear"
+      }
+    },
+    {
+      "label": "SSO",
+      "values": {
+        "Devin": "SAML/OIDC on Teams",
+        "OpenHands": "SAML/SSO on Teams",
+        "OpenComputer": "Not listed"
+      }
+    },
+    {
+      "label": "License",
+      "values": {
+        "Devin": "Commercial product",
+        "OpenHands": "MIT, 95,971 stars",
+        "OpenComputer": "Apache-2.0, 2,122 stars"
+      }
+    }
+  ],
+  "pricing": [
+    {
+      "label": "Free",
+      "values": {
+        "Devin": "$0, light quota",
+        "OpenHands": "$0, open source, MIT",
+        "OpenComputer": "No trial listed on the pricing page"
+      }
+    },
+    {
+      "label": "Entry paid",
+      "values": {
+        "Devin": "$20 per month (Pro)",
+        "OpenHands": "$500 per month (Teams, 10 users)",
+        "OpenComputer": "$20 for the first month, then $200 per month"
+      }
+    },
+    {
+      "label": "Unit rates",
+      "values": {
+        "Devin": "Extra usage at API pricing",
+        "OpenHands": "$50 per extra seat per month",
+        "OpenComputer": "$0.0012 per overflow minute, per 2 vCPU, after 100 included"
+      }
+    },
+    {
+      "label": "Heavier tier",
+      "values": {
+        "Devin": "$200 per month (Max); $80 Teams",
+        "OpenHands": "Teams capped at 5,000 sessions a month",
+        "OpenComputer": "One plan; 4 CI jobs in parallel, up to 8"
+      }
+    },
+    {
+      "label": "Self-host",
+      "values": {
+        "Devin": "VPC option on Enterprise",
+        "OpenHands": "Free, on your own infrastructure",
+        "OpenComputer": "Free, you pay your cloud and model"
+      }
+    },
+    {
+      "label": "Enterprise",
+      "values": {
+        "Devin": "Custom",
+        "OpenHands": "Custom, unlimited seats",
+        "OpenComputer": "Custom, more computers and your own cloud"
+      }
+    }
+  ],
+  "choose": [
+    "Choose Devin if you want a managed agent with SSO, vendor support and no infrastructure.",
+    "Choose OpenHands if you want MIT-licensed software, your own models and the choice of which agent runs.",
+    "Choose OpenComputer if your team lives in Slack and wants pull requests from a thread on one flat plan.",
+    "Want a fixed monthly price? Devin Pro is $20 per month, OpenHands Teams is $500, and OpenComputer is $20 for the first month and then $200."
+  ],
+  "faq": [
+    {
+      "question": "Is OpenComputer really an open-source alternative to Devin?",
+      "answer": "OpenComputer describes itself that way, under Apache-2.0, and you can self-host it. It is a newer, Slack-first project, so check that its workflow fits your team."
+    },
+    {
+      "question": "Is OpenHands free?",
+      "answer": "The open-source edition is free under the MIT license and runs with your own LLM key. The Teams plan is $500 per month for 10 users, and Enterprise is custom."
+    },
+    {
+      "question": "How much does Devin cost?",
+      "answer": "Devin lists Free at $0, Pro at $20 per month, Max at $200 per month and Teams at $80 per month. Enterprise is custom."
+    },
+    {
+      "question": "How does OpenComputer pricing work?",
+      "answer": "Its homepage lists one plan: $20 for the first month, then $200 per month, with no trial. It covers an always-on computer for your agents and CI, 4 parallel CI jobs (up to 8) and 100 overflow minutes. Past that, overflow costs $0.0012 per minute per 2 vCPU, paid from prepaid credits. Model usage is separate: bring your Claude or ChatGPT plan or an API key, or use its tokens at API prices."
+    },
+    {
+      "question": "Can I use my own model with these?",
+      "answer": "OpenHands uses your own LLM key. OpenComputer can use your Claude or ChatGPT plan or an API key. Devin includes models in its plans and lets you buy extra usage at API pricing."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Devin",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://devin.ai"
+        },
+        {
+          "title": "pricing",
+          "url": "https://devin.ai/pricing"
+        }
+      ]
+    },
+    {
+      "name": "OpenHands",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://openhands.dev"
+        },
+        {
+          "title": "pricing",
+          "url": "https://openhands.dev/pricing"
+        },
+        {
+          "title": "GitHub",
+          "url": "https://github.com/OpenHands/OpenHands"
+        },
+        {
+          "title": "Cloud docs",
+          "url": "https://docs.openhands.dev/openhands/usage/cloud/openhands-cloud"
+        }
+      ]
+    },
+    {
+      "name": "OpenComputer",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://opencomputer.dev"
+        },
+        {
+          "title": "llms.txt",
+          "url": "https://opencomputer.dev/llms.txt"
+        },
+        {
+          "title": "docs",
+          "url": "https://docs.opencomputer.dev/llms.txt"
+        },
+        {
+          "title": "GitHub",
+          "url": "https://github.com/diggerhq/opencomputer"
+        }
+      ]
+    },
+    {
+      "name": "viaSocket",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://viasocket.com"
+        },
+        {
+          "title": "features",
+          "url": "https://viasocket.com/features"
+        },
+        {
+          "title": "browser actions",
+          "url": "https://viasocket.com/features/browser-actions"
+        },
+        {
+          "title": "pricing",
+          "url": "https://viasocket.com/pricing"
+        }
+      ]
+    }
+  ],
+  "viasocket": {
+    "intro": "Devin, OpenHands and OpenComputer are coding agents that take a task and return a pull request. viaSocket sits beside them and connects the agent to the rest of your stack, so a merged pull request or a failed run can trigger work in your other apps. For wider agent setups, see best integration layers for AI agents.",
+    "offers": [
+      "2,300+ app integrations with managed authentication (features).",
+      "AI agents and MCP access, so an agent can call your apps as tools.",
+      "Browser actions: agents can browse, click, fill in forms and read pages on sites with no API (browser actions).",
+      "Triggers and webhooks, so an event in one tool can start a workflow.",
+      "Background execution and retries, with execution monitoring and replay.",
+      "Free plan: 100K free tool calls and a $2 viaSocket Pass a month (pricing)."
+    ],
+    "build": [
+      "A merged pull request posts release notes to Slack and updates the ticket in your tracker.",
+      "A coding agent finishes a task and an agent step fills in a form on a vendor portal that has no API.",
+      "A failed CI run opens a ticket and pings the owner."
+    ],
+    "url": "https://viasocket.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=data"
+  }
+}

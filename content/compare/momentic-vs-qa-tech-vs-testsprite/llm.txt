@@ -47,7 +47,7 @@ Run one real user flow through your top pick first.
 - Test authoring | Momentic: YAML files in your repo, plus plain-language AI steps
 - Test authoring | QA.tech: Plain-language goals and chat, no scripts
 - Test authoring | TestSprite: Plain language or PRDs; Playwright and Python output
-- Platforms | Momentic: Web, iOS, Android
+- Platforms | Momentic: Web, iOS, Android, desktop on hosted Macs
 - Platforms | QA.tech: Web, mobile web, iOS, Android, API
 - Platforms | TestSprite: Web UI and API; mobile not listed
 - Browser engines | Momentic: Chromium, Chrome, Chrome for Testing
@@ -132,7 +132,7 @@ What viaSocket offers:
 - Triggers and webhooks, so a finished test run can start a workflow.
 - AI agents: every action has an input schema, so an agent can call it as a tool.
 - Browser actions: agents can browse, click, fill in forms and read pages on sites with no API (browser actions).
-- Free plan: 100K tasks and 1,000 AI credits a month (pricing).
+- Free plan: 100K free tool calls a month plus a $2 viaSocket Pass for AI and built-in tools (pricing).
 What you can build with it:
 - A failed test run posts the summary to Slack and opens a ticket in your tracker.
 - An agent reads a supplier portal with browser actions, then updates your CRM.

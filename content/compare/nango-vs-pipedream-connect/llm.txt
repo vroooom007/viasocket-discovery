@@ -13,21 +13,21 @@ Nango is an integration platform built around TypeScript functions you own, with
 
 ## Features
 - Approach: Nango integration logic is written as TypeScript functions you generate with AI, then edit and version like application code. Pipedream Connect is a toolkit for embedding integrations with code-level control; connected accounts are used through components, an API proxy or workflows.
-- APIs covered: Nango 1,500+ APIs (per Nango, https://nango.dev/docs?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm). Pipedream 3,000+ APIs in its Connect docs (https://pipedream.com/docs/connect?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm), 2,500+ APIs on its managed auth page (https://pipedream.com/docs/connect/managed-auth?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm), and 10,000+ tools in its MCP server (per Pipedream).
+- APIs covered: Nango 1,800+ APIs (per Nango, https://nango.dev/docs?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm). Pipedream 3,000+ APIs in its Connect docs (https://pipedream.com/docs/connect?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm), 2,500+ APIs on its managed auth page (https://pipedream.com/docs/connect/managed-auth?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm), and 10,000+ tools in its MCP server (per Pipedream).
 - Authentication: Nango handles OAuth, API keys, token refresh, scopes and credential storage. Pipedream offers managed auth or API key collection; your server creates a short-lived token per end user; users connect through an SDK iframe or a hosted Connect Link.
 - MCP: Nango MCP server; an agent session returns an MCP URL and a session token. Pipedream MCP server for agents.
 - Data sync: Nango scheduled, resumable syncs with checkpoints. Not listed for Pipedream Connect.
 - Developer interface: Nango TypeScript functions, setup calls shown with curl, agent example with the Vercel AI SDK. Pipedream @pipedream/sdk with TypeScript and JavaScript examples, plus a REST API.
-- Open source: Nango is under the Elastic License, which is source-available (13.3k GitHub stars). Pipedream's components registry is described as source-available.
+- Open source: Nango is under the Elastic License, which is source-available (13.5k GitHub stars). Pipedream's components registry is described as source-available.
 - Self-hosting: Nango free self-hosting is limited to API auth and proxy; full self-hosting and bring-your-own-cloud on Enterprise. Not listed for Pipedream Connect.
 - Security: Nango SOC 2 Type II and HIPAA with a BAA (per Nango); SAML SSO, SCIM, RBAC and audit trail. Pipedream SOC 2 Type 2 and GDPR on all plans; SSO, SCIM and HIPAA on Business.
 - Support: Nango in-app chat; private Slack on the Growth add-on and Enterprise. Pipedream community on Free, email on Startup, dedicated Slack on Business.
 
 ## Pricing
-Nango bills on connections, compute hours and data transfer. Pipedream bills on external users (distinct users of your app who connect at least one account) and on usage credits.
-- Nango Free: $0. 10 connections, 10 compute hours and 10 GB data transfer a month. Hard-capped, resets monthly.
-- Nango Pay-as-you-go: $50 a month with $50 of credits, then $0.29 per connection, $0.72 per compute hour, $0.50 per GB.
-- Nango Growth add-on: $450 a month. Private Slack and 5 days requested integration delivery time.
+Nango bills on connections, tool calls, webhooks, proxy requests, and sync compute hours and data transfer. Pipedream bills on external users (distinct users of your app who connect at least one account) and on usage credits.
+- Nango Free: $0. 10 connections, 10,000 tool calls, 20,000 webhooks, 20,000 proxy requests, 10 compute hours and 10 GB data transfer a month. Hard-capped, resets monthly.
+- Nango Pay-as-you-go: $50 a month with $50 of credits, then $0.29 per connection, $0.001 per tool call, $0.0005 per webhook, $0.0005 per proxy request, $0.72 per compute hour, $0.50 per GB.
+- Nango Growth add-on: $450 a month. Shared Slack channel, custom branding, RBAC, SAML SSO and HIPAA.
 - Nango Enterprise: custom. Self-hosting, bring your own cloud, MSA, SLA, commitment discounts.
 - Pipedream Free: $0. Full API, SDK and MCP access for building and testing. No production environment; external users and credits are development only.
 - Pipedream Startup: $99 a month billed annually or $150 billed monthly. 100 external users included, then $2 each; 10,000 credits a month included, then $0.012 each. Email support.
@@ -70,13 +70,13 @@ Nango if you want integration code you can read, change and version, or you need
 
 ## FAQ
 - What is the main difference? Nango is built around integration functions written in TypeScript that you own, with syncs, actions and MCP. Pipedream Connect is a toolkit for managed auth and prebuilt tools across 3,000+ APIs (per Pipedream), used through components, an API proxy or workflows.
-- Do both have a free plan? Yes. Nango Free includes 10 connections, 10 compute hours and 10 GB of data transfer a month. Pipedream Free gives full API, SDK and MCP access for building and testing, with no production environment.
+- Do both have a free plan? Yes. Nango Free includes 10 connections, 10,000 tool calls, 20,000 webhooks, 20,000 proxy requests, 10 compute hours and 10 GB of data transfer a month. Pipedream Free gives full API, SDK and MCP access for building and testing, with no production environment.
 - Is Pipedream owned by Workday? Workday announced an agreement to acquire Pipedream, and its later release says it closed the acquisition.
 - Is Nango open source? Its repository is under the Elastic License, which is source-available, while its homepage and README call it open source. Free self-hosting is limited to API auth and proxy.
 - Can I self-host? Nango's free self-hosting covers API auth and proxy only, with full self-hosting and bring-your-own-cloud on Enterprise. Pipedream does not list a self-hosted option for Connect.
 
 ## Another option: viaSocket
-viaSocket also sells an integration layer; it is not part of this comparison. In short, an integration layer for SaaS products and AI agents with 2,300+ integrations. One OAuth popup; viaSocket stores and refreshes tokens, keeps each user's connections separate, and handles monitoring, webhooks, polling and retries. Free plan lists 100K tasks a month and unlimited connected accounts. If you want to own every sync as TypeScript code or run the platform yourself, Nango is the closer fit; if you already build on Pipedream components and workflows, Connect plugs straight into them.
+viaSocket also sells an integration layer; it is not part of this comparison. In short, an integration layer for SaaS products and AI agents with 2,300+ integrations. One OAuth popup; viaSocket stores and refreshes tokens, keeps each user's connections separate, and handles monitoring, webhooks, polling and retries. Free plan lists 100K free tool calls a month plus a $2 viaSocket Pass, and unlimited connected accounts. If you want to own every sync as TypeScript code or run the platform yourself, Nango is the closer fit; if you already build on Pipedream components and workflows, Connect plugs straight into them.
 https://viasocket.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
 
 ## Sources

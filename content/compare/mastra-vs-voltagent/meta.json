@@ -4,8 +4,20 @@
   "canonical": "https://viasocket.com/discovery/compare/mastra-vs-voltagent",
   "authorId": 22351,
   "authorName": "Abhijeet Singh",
+  "dateModified": "2026-12-21",
   "publishedAt": "2026-10-30",
   "category": "Compare",
   "h1": "Mastra vs VoltAgent: features, pricing and which to use",
-  "readMinutes": 4
+  "readMinutes": 4,
+  "type": "comparison",
+  "tools": [
+    {
+      "name": "Mastra",
+      "url": "https://mastra.ai/"
+    },
+    {
+      "name": "VoltAgent",
+      "url": "https://voltagent.dev/"
+    }
+  ]
 }

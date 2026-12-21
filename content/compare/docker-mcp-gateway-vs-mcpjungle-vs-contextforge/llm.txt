@@ -1,6 +1,6 @@
 # Docker MCP Gateway vs MCPJungle vs ContextForge: self-hosted MCP gateways for teams
 
-> Docker MCP Gateway, MCPJungle and ContextForge each put several MCP servers behind one endpoint, and all three are free open source. Docker MCP Gateway (MIT, 1.7k GitHub stars) runs each server in its own container. MCPJungle (MPL-2.0, 1.6k stars) is a lean shared endpoint. ContextForge (Apache-2.0, 4.9k stars) adds SSO, RBAC and federation.
+> Docker MCP Gateway, MCPJungle and ContextForge each put several MCP servers behind one endpoint, and all three are free open source. Docker MCP Gateway (MIT, 1.7k GitHub stars) runs each server in its own container. MCPJungle (MPL-2.0, 1.7k stars) is a lean shared endpoint. ContextForge (Apache-2.0, 5.0k stars) adds SSO, RBAC and federation.
 
 - Type: comparison of 3 tools
 - Tools: Docker MCP Gateway (https://github.com/docker/mcp-gateway); MCPJungle (https://github.com/mcpjungle/MCPJungle); ContextForge (https://github.com/IBM/mcp-context-forge)
@@ -37,7 +37,7 @@ All three are free, so register the same two or three servers in each and compar
 - What it is: Self-hosted gateway: all MCP servers behind one endpoint
 - Free plan: Free; open source
 - Paid from: None listed
-- License: MPL-2.0; GitHub stars 1.6k
+- License: MPL-2.0; GitHub stars 1.7k
 - Best for: teams that want one shared endpoint with light access control.
 
 ### ContextForge
@@ -45,7 +45,7 @@ All three are free, so register the same two or three servers in each and compar
 - What it is: Registry and proxy federating MCP, A2A, REST and gRPC
 - Free plan: Free; open source
 - Paid from: None listed
-- License: Apache-2.0; GitHub stars 4.9k
+- License: Apache-2.0; GitHub stars 5.0k
 - Best for: platform teams that need SSO, RBAC and federation in one free gateway.
 
 ## Features
@@ -127,7 +127,7 @@ ContextForge, what I liked:
 ContextForge, what I didn't:
 - 300+ environment variables to learn.
 - 847 MB idle memory in one published benchmark.
-- arm64 not supported in production; 759 open issues.
+- arm64 not supported in production; 801 open issues.
 ContextForge, best for: platform teams that need SSO, RBAC and federation in one free gateway.
 
 ## Where viaSocket fits
@@ -138,7 +138,7 @@ What viaSocket offers:
 - Managed auth: one OAuth popup per app, with tokens encrypted and refreshed.
 - Browser actions: browse, click, fill in forms and read pages on sites with no API (details).
 - Triggers and webhooks with retries handled.
-- Free plan: 100K tasks and 1,000 AI credits a month (pricing).
+- Free plan: 100K free tool calls and a $2 viaSocket Pass a month (pricing).
 What you can build with it:
 - A team agent that calls internal MCP servers through a gateway and updates HubSpot or Slack through app actions.
 - A support flow that reads a vendor portal with no API in the browser and logs the result in a sheet.

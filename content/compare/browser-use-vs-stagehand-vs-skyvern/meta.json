@@ -5,7 +5,23 @@
   "authorId": 95758,
   "authorName": "Dhwanil Bhavsar",
   "publishedAt": "2026-11-04",
+  "dateModified": "2026-12-21",
   "category": "Compare",
   "h1": "Browser Use vs Stagehand vs Skyvern: which AI browser agent framework",
-  "readMinutes": 6
+  "readMinutes": 6,
+  "type": "comparison",
+  "tools": [
+    {
+      "name": "Browser Use",
+      "url": "https://browser-use.com/"
+    },
+    {
+      "name": "Stagehand",
+      "url": "https://www.stagehand.dev/"
+    },
+    {
+      "name": "Skyvern",
+      "url": "https://www.skyvern.com/"
+    }
+  ]
 }

@@ -11,7 +11,7 @@
     "url": "https://viasocket.com/discovery/user/22351"
   },
   "published_at": "2026-11-30",
-  "verified_at": "2026-11-30",
+  "verified_at": "2026-12-21",
   "short_answer": "AgentMail and Nylas Agent Accounts both give an AI agent its own inbox through an API. AgentMail is built only for agent email and starts at $20 a month. Nylas Agent Accounts is one product inside the Nylas platform, starts at $15 a month, and shares one API with Nylas email and calendar.",
   "tools": [
     {
@@ -129,7 +129,7 @@
     {
       "label": "Extra units",
       "values": {
-        "AgentMail": "$2 a month per inbox; $2 per 1,000 emails",
+        "AgentMail": "$1 a month per inbox; $2 per 1,000 emails",
         "Nylas Agent Accounts": "$0.40 a month per agent account on Pro; $0.80 per 1,000 emails"
       }
     },
@@ -254,7 +254,7 @@
       "Browser actions: your agent can browse, click and fill in forms on sites with no API (browser actions).",
       "Managed auth: users connect through each app's own consent screen.",
       "Triggers and webhooks: start a run when an event arrives, with retries handled.",
-      "Free plan: 100K tasks and 1,000 AI credits a month (pricing)."
+      "Free plan: 100K free tool calls a month plus a $2 viaSocket Pass (pricing)."
     ],
     "build": [
       "A support agent that reads replies in its inbox, then updates the ticket in your help desk.",

@@ -17,15 +17,16 @@ Composio is a hosted catalog of app tools with managed auth, for teams that want
 - Authorization: Composio-managed auth by default, connected accounts per user ID, Connect Link when a task needs an account. Arcade uses delegated authorization through your identity provider, so the agent acts as the signed-in user, with each action scoped (per Arcade).
 - MCP: Composio hosted MCP endpoint per session, for clients such as Claude Desktop and Cursor. Arcade tools delivered as MCP servers; you can register your own.
 - Developer interface: Composio Python and TypeScript SDKs and REST API. Arcade Python, TypeScript and Java client libraries and an open-source Python framework for MCP servers.
-- Open source: Composio SDK repository MIT (30.8k GitHub stars). Arcade arcade-mcp framework MIT (1.1k GitHub stars); the prebuilt catalog is hosted.
-- Deployment: Composio is hosted; self-hosting not listed. Arcade lists Arcade Cloud, your VPC or air-gapped on Enterprise, and self-hosting with Helm and an Arcade Worker.
+- Open source: Composio SDK repository MIT (31.7k GitHub stars). Arcade arcade-mcp framework MIT (1.1k GitHub stars); the prebuilt catalog is hosted.
+- Deployment: Composio is hosted by default; private VPC or self-hosted as an Enterprise arrangement (per Composio). Arcade lists Arcade Cloud, your VPC or air-gapped on Enterprise, and self-hosting with Helm and an Arcade Worker.
 - Security: Composio SOC 2 Type II (per Composio); SSO/SCIM and customer-managed keys on Enterprise. Arcade SOC 2 compliant (per Arcade); SSO, RBAC and audit logs on Enterprise.
 - Support: Composio portal on Hobby, portal and email on Pro, dedicated support and custom SLAs on Enterprise. Arcade community on Free, next-business-day email on Team, 24/7 SLA-backed on Enterprise.
 
 ## Pricing
 Composio bills on tool calls. Arcade charges a platform fee plus a per-call rate. Each defines a call on its own terms.
-- Composio Free: $0. 10,000 tool calls a month, up to 5 shared connections, 3 team members. Usage pauses at the cap.
-- Composio Standard: $18 per seat a month, listed as coming soon. Whole team, $18 in credits per seat, 10,000 tool calls per seat, then $0.005 per extra tool call.
+- Composio Hobby: $0. 100K tool calls and 50K trigger events a month, 3 team members, unlimited connected accounts on your own apps. Usage pauses at the cap.
+- Composio Pro: $29 a month. $29 of usage credit, unlimited team members, then $0.0003 per extra tool call and $0.003 per extra trigger event.
+- The Composio plans are its Platform plans for building agents with its SDK; its pricing page also lists separate Free and Standard ($18 per seat a month) plans for its end-user product.
 - Composio Enterprise: custom. SSO/SCIM, customer-managed keys, dedicated support, custom SLAs.
 - Arcade Free: $0. 2,000 tool calls a month on Arcade Cloud, community support, no credit card.
 - Arcade Team: $25 a month plus usage at $0.01 per tool call. Next-business-day email support.
@@ -45,7 +46,7 @@ What I didn't:
 - The quickstart mixes prompts for coding agents into the human walkthrough.
 - Auth is the weak spot: expect to debug connected accounts and missing scopes.
 - Your users' tokens sit with a hosted third party by default.
-- No self-hosted option is listed.
+- Self-hosting is an Enterprise arrangement, not a self-serve option.
 Best for: teams that want an agent working across many apps on a hosted catalog, fast.
 
 ### Arcade
@@ -67,17 +68,17 @@ Composio if you want an agent working across many apps on a hosted catalog with 
 
 ## FAQ
 - What is the main difference between Composio and Arcade? Composio is a hosted catalog of app tools with managed auth. Arcade describes itself as an actions runtime that handles user authorization, policy and tool execution, with delegated per-user permissions.
-- Do both have a free plan? Yes. Composio Free includes 10,000 tool calls a month. Arcade Free includes 2,000 tool calls a month.
+- Do both have a free plan? Yes. Composio Hobby includes 100K tool calls a month. Arcade Free includes 2,000 tool calls a month.
 - Do both support MCP? Yes. Composio through a hosted MCP endpoint per session; Arcade delivers its tools as MCP servers and lets you register your own.
-- Can I self-host? Arcade lists Arcade Cloud, your VPC or air-gapped on Enterprise, and its docs describe self-hosting with Helm. Composio does not list a self-hosted option.
+- Can I self-host? Arcade lists Arcade Cloud, your VPC or air-gapped on Enterprise, and its docs describe self-hosting with Helm. Composio is hosted by default and lists private VPC or self-hosted deployment as an Enterprise arrangement.
 - Are they open source? Composio's SDK repository and Arcade's arcade-mcp framework are both MIT licensed. Arcade's prebuilt catalog is hosted.
 
 ## Another option: viaSocket
-viaSocket also sells an integration layer; it is not part of this comparison. In short, an integration layer for SaaS products and AI agents with 2,300+ integrations. One OAuth popup; viaSocket stores and refreshes tokens, keeps each user's connections separate, and handles monitoring, webhooks, polling and retries. Free plan lists 100K tasks a month and unlimited connected accounts. If you need identity-provider authorization on every action or an air-gapped runtime, Arcade is the closer fit; for a hosted tool catalog wired into agent frameworks and MCP clients, Composio is.
+viaSocket also sells an integration layer; it is not part of this comparison. In short, an integration layer for SaaS products and AI agents with 2,300+ integrations. One OAuth popup; viaSocket stores and refreshes tokens, keeps each user's connections separate, and handles monitoring, webhooks, polling and retries. Free plan lists 100K free tool calls a month and unlimited connected accounts. If you need identity-provider authorization on every action or an air-gapped runtime, Arcade is the closer fit; for a hosted tool catalog wired into agent frameworks and MCP clients, Composio is.
 https://viasocket.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
 
 ## Sources
-- https://composio.dev/pricing?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- https://composio.dev/pricing/platform?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
 - https://composio.dev?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
 - https://docs.composio.dev?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
 - https://docs.composio.dev/docs/quickstart?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm

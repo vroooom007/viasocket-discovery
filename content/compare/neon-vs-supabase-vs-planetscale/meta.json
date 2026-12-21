@@ -5,7 +5,23 @@
   "authorId": 99440,
   "authorName": "Yashraj Sharma",
   "publishedAt": "2026-11-25",
+  "dateModified": "2026-12-21",
   "category": "Compare",
   "h1": "Neon vs Supabase vs PlanetScale: managed databases compared",
-  "readMinutes": 6
+  "readMinutes": 6,
+  "type": "comparison",
+  "tools": [
+    {
+      "name": "Neon",
+      "url": "https://neon.com/"
+    },
+    {
+      "name": "Supabase",
+      "url": "https://supabase.com/"
+    },
+    {
+      "name": "PlanetScale",
+      "url": "https://planetscale.com/"
+    }
+  ]
 }

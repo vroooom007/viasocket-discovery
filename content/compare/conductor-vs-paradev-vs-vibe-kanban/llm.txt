@@ -12,7 +12,7 @@
 
 ## What is the difference between Conductor, Paradev and Vibe Kanban?
 All three run several coding agents in parallel, each in its own workspace:
-- Conductor: a Mac app for Claude Code, Codex, Cursor and OpenCode, joining Meta.
+- Conductor: a Mac app for Claude Code, Codex, Cursor, OpenCode, Muse Code and Antigravity, joining Meta.
 - Paradev: an MIT desktop app for any CLI agent with mobile and cloud options.
 - Vibe Kanban: an Apache-2.0 board for planning agent work, now community maintained.
 
@@ -27,7 +27,7 @@ All three are free to try locally, so run the same small task in each before pay
 ### Conductor
 - Official site: https://www.conductor.build/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
 - What it is: Mac app running agents in isolated workspaces
-- Agents: Claude Code, Codex, Cursor, OpenCode
+- Agents: Claude Code, Codex, Cursor, OpenCode, Muse Code, Antigravity
 - Cloud: Conductor Cloud is shutting down
 - Status: Joining Meta; app keeps working
 - Best for: Mac users who want a polished local workspace for Claude Code and Codex.
@@ -52,7 +52,7 @@ All three are free to try locally, so run the same small task in each before pay
 - Platforms | Conductor: macOS; iOS companion
 - Platforms | Paradev: macOS; Linux (experimental); iOS, Android, web
 - Platforms | Vibe Kanban: Local web app, started with npx
-- Agents | Conductor: Claude Code, Codex, Cursor, OpenCode
+- Agents | Conductor: Claude Code, Codex, Cursor, OpenCode, Muse Code, Antigravity
 - Agents | Paradev: Claude Code, Codex, Gemini, Cursor, OpenCode, any CLI
 - Agents | Vibe Kanban: 10+ incl. Claude Code, Codex, Gemini CLI, Amp
 - Isolation | Conductor: Workspace per task, git worktrees
@@ -71,7 +71,7 @@ All three are free to try locally, so run the same small task in each before pay
 - License | Paradev: MIT
 - License | Vibe Kanban: Apache-2.0
 - Maintenance | Conductor: Joining Meta; still developed
-- Maintenance | Paradev: Release 2.0.12 in late Nov
+- Maintenance | Paradev: Release 2.0.21 in mid Dec
 - Maintenance | Vibe Kanban: Community maintained
 From Conductor docs, the Conductor announcement, the Paradev README, the Vibe Kanban docs and its GitHub repo.
 
@@ -102,7 +102,7 @@ Each task gets a workspace with its own branch, files, terminal and diff, and th
 Conductor, what I liked:
 - Per-task workspace, diff review and pull request in one app.
 - Reuses your existing Claude, Codex and Cursor logins.
-- Multi-repo workspaces (experimental) and an iOS app.
+- Multi-repo projects and an iOS app.
 Conductor, what I didn't:
 - Mac only; there is no Windows or Linux build.
 - Agents run with your user permissions, without a sandbox.
@@ -140,7 +140,7 @@ What viaSocket offers:
 - Browser actions: agents can browse, click, fill in forms and read pages on sites with no API (browser actions).
 - Managed authentication: users connect through each app's own consent screen.
 - Triggers and webhooks: react to events, with retries and background execution handled.
-- Free plan: 100K tasks and 1,000 AI credits a month (pricing).
+- Free plan: 100K free tool calls and a $2 viaSocket Pass a month (pricing).
 What you can build with it:
 - A Claude Code agent run from any of these workspaces that posts its PR summary to Slack.
 - An agent that files a Linear or Notion ticket when a task finishes.
@@ -149,7 +149,7 @@ Connect your agents to 2,300+ apps with viaSocket: https://viasocket.com/?utm_so
 
 ## FAQ
 Q: What is the difference between Conductor and Paradev?
-A: Conductor is a Mac app for Claude Code, Codex, Cursor and OpenCode. Paradev is an MIT-licensed desktop app for any CLI agent, with mobile apps and paid cloud plans.
+A: Conductor is a Mac app for Claude Code, Codex, Cursor, OpenCode, Muse Code and Antigravity. Paradev is an MIT-licensed desktop app for any CLI agent, with mobile apps and paid cloud plans.
 Q: Is Paradev the same as Superset?
 A: Yes. Paradev was previously named Superset, and its command is still superset.
 Q: Is Conductor shutting down?

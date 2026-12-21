@@ -1,0 +1,301 @@
+{
+  "schema": "viasocket-discovery/compare/v1",
+  "slug": "roo-code-alternatives",
+  "type": "alternatives",
+  "title": "Roo Code Alternatives: Zoo Code vs Cline vs Kilo Code",
+  "canonical": "https://viasocket.com/discovery/compare/roo-code-alternatives",
+  "llm_txt": "https://viasocket.com/discovery/compare/roo-code-alternatives/llm.txt",
+  "author": {
+    "id": 22351,
+    "name": "Abhijeet Singh",
+    "url": "https://viasocket.com/discovery/user/22351"
+  },
+  "published_at": "2026-11-10",
+  "verified_at": "2026-12-21",
+  "short_answer": "Roo Code shut down on 15 May and its repo is archived. Zoo Code is a community fork that imports Roo settings and keeps its modes. Kilo Code has a step-by-step Roo migration guide and a $15 Teams plan. Cline, Roo's upstream and the largest project at 72.3k stars, is joining Replit; its Apache-2.0 code stays on GitHub.",
+  "tools": [
+    {
+      "id": "zoo-code",
+      "name": "Zoo Code",
+      "url": "https://www.zoocode.dev/",
+      "facts": {
+        "What it is": "Community fork of Roo Code, same modes and settings",
+        "Free plan": "Free extension, bring your own keys",
+        "Paid from": "Team $25 a seat a month; optional credits",
+        "License": "Apache-2.0"
+      },
+      "best_for": "Roo users who want their modes and workflow back with the least change."
+    },
+    {
+      "id": "cline",
+      "name": "Cline",
+      "url": "https://cline.bot/",
+      "facts": {
+        "What it is": "Open-source coding agent: IDE extension, CLI and SDK",
+        "Free plan": "Free open-source extension; your own keys",
+        "Paid from": "Hosted credits closed to new sign-ups",
+        "License": "Apache-2.0"
+      },
+      "best_for": "developers who bring their own keys and want the most established open-source agent with broad editor support."
+    },
+    {
+      "id": "kilo-code",
+      "name": "Kilo Code",
+      "url": "https://kilo.ai/",
+      "facts": {
+        "What it is": "Open-source agent for VS Code, JetBrains and CLI",
+        "Free plan": "Free extension, BYOK or local models",
+        "Paid from": "Teams $15 a user a month",
+        "License": "MIT"
+      },
+      "best_for": "teams that want an open-source agent plus managed billing, cloud agents and team plans."
+    }
+  ],
+  "features": [
+    {
+      "label": "Link to Roo",
+      "values": {
+        "Zoo Code": "Direct fork, same settings",
+        "Cline": "Roo's upstream project",
+        "Kilo Code": "Separate project, migration guide"
+      }
+    },
+    {
+      "label": "Modes",
+      "values": {
+        "Zoo Code": "Architect, Code, Ask, Debug, Orchestrator, custom",
+        "Cline": "Plan and Act",
+        "Kilo Code": "Ask, Plan, Code, Debug, custom"
+      }
+    },
+    {
+      "label": "Roo import",
+      "values": {
+        "Zoo Code": "Export and import settings",
+        "Cline": "Manual: rules renamed, modes recreated",
+        "Kilo Code": "Copy files; wizard converts .roomodes"
+      }
+    },
+    {
+      "label": "Editors",
+      "values": {
+        "Zoo Code": "VS Code, Open VSX; JetBrains beta",
+        "Cline": "VS Code, JetBrains, Cursor, Windsurf, CLI",
+        "Kilo Code": "VS Code, Open VSX, JetBrains, CLI"
+      }
+    },
+    {
+      "label": "MCP",
+      "values": {
+        "Zoo Code": "Yes, restrictable per mode",
+        "Cline": "Yes",
+        "Kilo Code": "Yes; Roo MCP config migrates"
+      }
+    },
+    {
+      "label": "Models",
+      "values": {
+        "Zoo Code": "Any provider, your keys",
+        "Cline": "Major providers, Ollama, LM Studio",
+        "Kilo Code": "500+ models, local models"
+      }
+    },
+    {
+      "label": "Enterprise",
+      "values": {
+        "Zoo Code": "SSO, SCIM, audit log",
+        "Cline": "Being moved off Cline's platform",
+        "Kilo Code": "SSO, audit logs, SLA"
+      }
+    },
+    {
+      "label": "GitHub stars",
+      "values": {
+        "Zoo Code": "2.2k",
+        "Cline": "72.3k",
+        "Kilo Code": "28.4k"
+      }
+    }
+  ],
+  "pricing": [
+    {
+      "label": "Extension",
+      "values": {
+        "Zoo Code": "Free",
+        "Cline": "Free",
+        "Kilo Code": "Free"
+      }
+    },
+    {
+      "label": "Model usage",
+      "values": {
+        "Zoo Code": "Your keys, or prepaid Gateway credits",
+        "Cline": "Your own keys; hosted credits closed to new sign-ups",
+        "Kilo Code": "Your keys, or provider rates with no markup"
+      }
+    },
+    {
+      "label": "Subscription",
+      "values": {
+        "Zoo Code": "Team $25 a seat a month",
+        "Cline": "None",
+        "Kilo Code": "Kilo Pass $19, $49 or $199 a month"
+      }
+    },
+    {
+      "label": "Team of 5, seats a month",
+      "values": {
+        "Zoo Code": "$125 (Team, $25 a seat)",
+        "Cline": "$0, no seat fees",
+        "Kilo Code": "$75 (Teams, $15 a user)"
+      }
+    },
+    {
+      "label": "Enterprise",
+      "values": {
+        "Zoo Code": "Custom: SSO, SCIM, audit log",
+        "Cline": "Enterprise users being moved off Cline's platform",
+        "Kilo Code": "Custom: SSO, audit logs, SLA"
+      }
+    }
+  ],
+  "choose": [
+    "Choose Zoo Code if you want Roo's modes and settings back with almost no change.",
+    "Choose Cline if you want the largest open-source project, can rebuild your modes and bring your own keys.",
+    "Choose Kilo Code if you want a guided migration plus team plans and cloud agents."
+  ],
+  "faq": [
+    {
+      "question": "Is Roo Code still available?",
+      "answer": "No. The extension was shut down on 15 May, and its GitHub repo is archived and read-only. The README points users to Zoo Code and Cline, and roocode.com now redirects to the team's new product, Roomote."
+    },
+    {
+      "question": "What is the closest alternative to Roo Code?",
+      "answer": "Zoo Code, a community fork that keeps Roo's settings structure and modes. You export settings from Roo and import them into Zoo."
+    },
+    {
+      "question": "Can I move my Roo modes to Kilo Code?",
+      "answer": "Yes. Kilo's guide has you copy .roomodes to .kilocodemodes, and a first-launch wizard converts them. Rules and MCP config move too, but API keys do not."
+    },
+    {
+      "question": "Is Cline free?",
+      "answer": "The open-source extension is Apache-2.0 and free with your own keys. Cline is joining Replit: new sign-ups for its hosted account, credits and ClinePass are closed, and enterprise users are being moved off its platform."
+    },
+    {
+      "question": "Do these alternatives support MCP?",
+      "answer": "All three do. Zoo Code can restrict MCP servers per mode, and Kilo's migration carries over Roo's MCP config."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Roo Code",
+      "links": [
+        {
+          "title": "archived repo",
+          "url": "https://github.com/RooCodeInc/Roo-Code"
+        },
+        {
+          "title": "Roomote",
+          "url": "https://roomote.dev/"
+        }
+      ]
+    },
+    {
+      "name": "Zoo Code",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://www.zoocode.dev"
+        },
+        {
+          "title": "pricing",
+          "url": "https://www.zoocode.dev/pricing"
+        },
+        {
+          "title": "GitHub",
+          "url": "https://github.com/Zoo-Code-Org/Zoo-Code"
+        }
+      ]
+    },
+    {
+      "name": "Cline",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://cline.bot"
+        },
+        {
+          "title": "pricing",
+          "url": "https://cline.bot/pricing"
+        },
+        {
+          "title": "enterprise",
+          "url": "https://cline.bot/enterprise"
+        },
+        {
+          "title": "GitHub",
+          "url": "https://github.com/cline/cline"
+        }
+      ]
+    },
+    {
+      "name": "Kilo Code",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://kilo.ai"
+        },
+        {
+          "title": "pricing",
+          "url": "https://kilo.ai/pricing"
+        },
+        {
+          "title": "Roo migration guide",
+          "url": "https://kilo.ai/articles/roo-to-kilo-migration-guide"
+        },
+        {
+          "title": "GitHub",
+          "url": "https://github.com/Kilo-Org/kilocode"
+        }
+      ]
+    },
+    {
+      "name": "viaSocket",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://viasocket.com"
+        },
+        {
+          "title": "features",
+          "url": "https://viasocket.com/features"
+        },
+        {
+          "title": "browser actions",
+          "url": "https://viasocket.com/features/browser-actions"
+        },
+        {
+          "title": "pricing",
+          "url": "https://viasocket.com/pricing"
+        }
+      ]
+    }
+  ],
+  "viasocket": {
+    "intro": "These agents write and change code. viaSocket gives them, and the apps you build, a tested way to reach other tools: 2,300+ apps over MCP or an SDK, with authentication handled for each one.",
+    "offers": [
+      "2,300+ app integrations with managed authentication (features).",
+      "AI agents and MCP access, so your coding agent can use your apps as tools.",
+      "A setup prompt you paste into Cursor, Claude Code or Codex to add integrations.",
+      "Browser actions: agents can browse, click, fill in forms and read pages on sites with no API (browser actions).",
+      "Execution monitoring and replay, with retries for every run.",
+      "Free plan: 100K free tool calls a month, plus a $2 monthly viaSocket Pass (pricing)."
+    ],
+    "build": [
+      "A coding agent that can open Linear issues, post to Slack and read Google Sheets while it works.",
+      "An app built with your agent that sends Gmail, updates HubSpot and takes Stripe events without writing each integration.",
+      "A browser step that pulls data from a vendor portal with no API into your app's database."
+    ],
+    "url": "https://viasocket.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=data"
+  }
+}

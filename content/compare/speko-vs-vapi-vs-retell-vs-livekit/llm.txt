@@ -1,6 +1,6 @@
 # Speko vs Vapi vs Retell vs LiveKit: pricing, features and which to use
 
-> Speko, Vapi and Retell AI are hosted voice agent platforms billed per minute: Speko $0.09 for speech, model and voice together, Vapi $0.05 plus model costs, Retell $0.07 to $0.31. LiveKit is an Apache-2.0 framework with an optional cloud from $0 a month. Speko adds benchmark-based model routing; LiveKit asks you to write the agent.
+> Speko, Vapi and Retell AI are hosted voice agent platforms billed per minute: Speko $0.09 for speech, model and voice together, Vapi $0.05 plus model costs, Retell $0.07 to $0.44. LiveKit is an Apache-2.0 framework with an optional cloud from $0 a month. Speko adds benchmark-based model routing; LiveKit asks you to write the agent.
 
 - Type: comparison of 4 tools
 - Tools: Speko (https://speko.com/); Vapi (https://vapi.ai/); Retell AI (https://www.retellai.com/); LiveKit (https://livekit.com/)
@@ -46,7 +46,7 @@ Each has free credits or a free tier, so place one test call on each before you 
 - Official site: https://www.retellai.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
 - What it is: Hosted phone and chat agents
 - Free plan: $10 credits; 20 concurrent calls
-- Paid from: $0.07 to $0.31 a minute
+- Paid from: $0.07 to $0.44 a minute
 - Compliance: SOC 2, GDPR, HIPAA, per Retell
 - Best for: teams that want a dashboard-built phone agent with CRM links.
 
@@ -75,7 +75,7 @@ Each has free credits or a free tier, so place one test call on each before you 
 - Compliance (vendor-stated) | Vapi: SOC 2, HIPAA, PCI
 - Compliance (vendor-stated) | Retell AI: SOC 2, GDPR, HIPAA with BAA
 - Compliance (vendor-stated) | LiveKit: SOC 2 Type 2, GDPR, HIPAA
-- Concurrent calls | Speko: Not published
+- Concurrent calls | Speko: 3 pay as you go, 15 Pro, 30 Scale
 - Concurrent calls | Vapi: 4 free, 10 Core, 30 Pro
 - Concurrent calls | Retell AI: 20 free
 - Concurrent calls | LiveKit: 5 Build, 20 Ship, 600 Scale
@@ -87,7 +87,7 @@ Each vendor bills differently. The 1,000-minute row uses each vendor's own calcu
 - Platform rate | Vapi: $0.05 a minute, models extra
 - Platform rate | Retell AI: $0.055 a minute, LLM and voice extra
 - Platform rate | LiveKit: $0.01 a minute session after 1,000
-- Entry paid plan | Speko: None; pay as you go
+- Entry paid plan | Speko: Optional: $5 a month Starter; pay as you go has no fee
 - Entry paid plan | Vapi: $29 a month Core
 - Entry paid plan | Retell AI: None; pay as you go
 - Entry paid plan | LiveKit: $50 a month Ship
@@ -97,9 +97,9 @@ Each vendor bills differently. The 1,000-minute row uses each vendor's own calcu
 - Telephony | LiveKit: $0.01 a minute US inbound
 - 1,000 minutes a month | Speko: $90, carrier extra
 - 1,000 minutes a month | Vapi: $82 to $129
-- 1,000 minutes a month | Retell AI: $110
+- 1,000 minutes a month | Retell AI: $105
 - 1,000 minutes a month | LiveKit: $47.90, incl. observability
-Prices from speko.com/pricing, vapi.ai/pricing, retellai.com/pricing and livekit.com/pricing. Speko 1,000 x $0.09; Retell 1,000 x $0.11 estimator default; LiveKit 1,000 x $0.0479 calculator example.
+Prices from speko.com/pricing, vapi.ai/pricing, retellai.com/pricing and livekit.com/pricing. Speko 1,000 x $0.09; Retell 1,000 x $0.105 estimator default; LiveKit 1,000 x $0.0479 calculator example.
 
 ## Speko vs Vapi vs Retell vs LiveKit: what they're like to use
 By Jatin Kashiv. All four can put an AI agent on a phone line. The choice is how much of the stack you own: LiveKit gives the most control, Vapi and Retell host it, and Speko picks the models for you.
@@ -109,10 +109,10 @@ The newest of the four: a flat per-minute price and a router that picks models f
 Speko, what I liked:
 - One $0.09 minute covers speech, LLM and voice.
 - MIT gateway with bring-your-own-key and LiveKit support.
-- Public benchmarks of 156 models, per Speko.
+- Public benchmarks of 172 models, per Speko.
 Speko, what I didn't:
 - Public preview with no SLA.
-- Concurrency limits are not published.
+- Pay as you go allows 3 calls at once; plans raise it to 15 or 30.
 - Vapi and Retell adapter repos are placeholders.
 Speko, best for: teams that want one flat minute rate or benchmark-picked models.
 
@@ -143,7 +143,7 @@ Retell AI, best for: teams that want a dashboard-built phone agent with CRM link
 ### LiveKit: experience
 The code-first route: Python or Node.js agents, deployed to LiveKit Cloud or your own servers. Most control, most to build.
 LiveKit, what I liked:
-- Apache-2.0, with 15,416 stars on livekit/agents.
+- Apache-2.0, with 15,912 stars on livekit/agents.
 - Self-host or use LiveKit Cloud.
 - Scale plan reaches 600 concurrent sessions.
 LiveKit, what I didn't:
@@ -158,7 +158,7 @@ What viaSocket offers:
 - 2,300+ app integrations as agent tools: HubSpot, Google Sheets, Gmail, Slack and more (per viaSocket).
 - Triggers and webhooks: start a flow when an event arrives, with retries handled (features).
 - Browser actions: browse, click and fill in forms on sites with no API (browser actions).
-- Free plan: 100K tasks and 1,000 AI credits a month (pricing).
+- Free plan: 100K free tool calls a month, plus a $2 monthly viaSocket Pass (pricing).
 What you can build with it:
 - A post-call flow: a call-ended webhook, which Retell and Speko both offer, logs the summary to HubSpot.
 - An appointment agent whose booked slots are confirmed by Gmail or Slack.
@@ -167,7 +167,7 @@ Give your voice agent 2,300+ apps with viaSocket: https://viasocket.com/?utm_sou
 
 ## FAQ
 Q: How much does a minute cost on Speko, Vapi, Retell and LiveKit?
-A: Speko is $0.09 for speech, model and voice. Vapi is $0.05 for hosting, with models extra. Retell AI is $0.07 to $0.31. LiveKit Cloud is $0.01 a minute for the agent session, plus model rates.
+A: Speko is $0.09 for speech, model and voice. Vapi is $0.05 for hosting, with models extra. Retell AI is $0.07 to $0.44. LiveKit Cloud is $0.01 a minute for the agent session, plus model rates.
 Q: Which are open source?
 A: LiveKit's framework and server are Apache-2.0. Speko's gateway is MIT, but its platform is hosted. Retell's docs list no open-source repo.
 Q: Can I use Speko with LiveKit or Vapi?

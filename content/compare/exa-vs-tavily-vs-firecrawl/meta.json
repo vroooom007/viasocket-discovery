@@ -7,5 +7,21 @@
   "publishedAt": "2026-11-03",
   "category": "Compare",
   "h1": "Exa vs Tavily vs Firecrawl: which web search API for AI agents",
-  "readMinutes": 6
+  "readMinutes": 6,
+  "dateModified": "2026-12-21",
+  "type": "comparison",
+  "tools": [
+    {
+      "name": "Exa",
+      "url": "https://exa.ai/"
+    },
+    {
+      "name": "Tavily",
+      "url": "https://www.tavily.com/"
+    },
+    {
+      "name": "Firecrawl",
+      "url": "https://www.firecrawl.dev/"
+    }
+  ]
 }
