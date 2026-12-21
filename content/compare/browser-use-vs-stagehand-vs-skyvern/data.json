@@ -1,0 +1,298 @@
+{
+  "schema": "viasocket-discovery/compare/v1",
+  "slug": "browser-use-vs-stagehand-vs-skyvern",
+  "type": "comparison",
+  "title": "Browser Use vs Stagehand vs Skyvern: AI Browser Agents",
+  "canonical": "https://viasocket.com/discovery/compare/browser-use-vs-stagehand-vs-skyvern",
+  "llm_txt": "https://viasocket.com/discovery/compare/browser-use-vs-stagehand-vs-skyvern/llm.txt",
+  "author": {
+    "id": 95758,
+    "name": "Dhwanil Bhavsar",
+    "url": "https://viasocket.com/discovery/user/95758"
+  },
+  "published_at": "2026-11-04",
+  "verified_at": "2026-12-21",
+  "short_answer": "Browser Use, Stagehand and Skyvern let AI agents drive a real browser. Browser Use is an MIT Python agent with a cloud at $0.06 a browser hour. Stagehand is Browserbase's MIT SDK that adds AI steps to Playwright-style code. Skyvern is an AGPL agent that reads the screen, and its cloud bills $0.03 an action.",
+  "tools": [
+    {
+      "id": "browser-use",
+      "name": "Browser Use",
+      "url": "https://browser-use.com/",
+      "facts": {
+        "What it is": "Open-source Python agent that drives a browser",
+        "Free plan": "$1 credit once on social sign-up",
+        "Paid from": "Pay as you go, $5 minimum top-up",
+        "License": "MIT, self-hostable"
+      },
+      "best_for": "Python teams that want an open agent that reaches goals with little scripting."
+    },
+    {
+      "id": "stagehand",
+      "name": "Stagehand",
+      "url": "https://www.stagehand.dev/",
+      "facts": {
+        "What it is": "AI steps for Playwright-style browser code",
+        "Free plan": "Library free; Browserbase gives 1 browser hour",
+        "Paid from": "$20 a month (Browserbase Developer)",
+        "License": "MIT, runs on any Chromium"
+      },
+      "best_for": "developers who want repeatable scripts with AI only where pages change."
+    },
+    {
+      "id": "skyvern",
+      "name": "Skyvern",
+      "url": "https://www.skyvern.com/",
+      "facts": {
+        "What it is": "Vision-based agent for website workflows",
+        "Free plan": "14-day trial, 30,000 credits",
+        "Paid from": "$29 a month (Hobby)",
+        "License": "AGPL-3.0, self-hostable"
+      },
+      "best_for": "operations teams automating forms and portals that change often, with less code."
+    }
+  ],
+  "features": [
+    {
+      "label": "Approach",
+      "values": {
+        "Browser Use": "Agent loop decides each step",
+        "Stagehand": "You script steps, AI fills gaps",
+        "Skyvern": "Vision plus LLM reads the screen"
+      }
+    },
+    {
+      "label": "Languages",
+      "values": {
+        "Browser Use": "Python library; Python and TS cloud SDKs",
+        "Stagehand": "TypeScript, Python, Go",
+        "Skyvern": "Python and TypeScript SDKs"
+      }
+    },
+    {
+      "label": "Models",
+      "values": {
+        "Browser Use": "OpenAI, Anthropic, Google, Ollama, own BU model",
+        "Stagehand": "Supported providers, or your own client",
+        "Skyvern": "OpenAI, Anthropic, Gemini, Bedrock, Ollama, more"
+      }
+    },
+    {
+      "label": "Cheaper repeat runs",
+      "values": {
+        "Browser Use": "Not listed",
+        "Stagehand": "Cache on Browserbase skips tokens",
+        "Skyvern": "Cached actions at half price"
+      }
+    },
+    {
+      "label": "CAPTCHA and proxies",
+      "values": {
+        "Browser Use": "Home-IP proxy at $5/GB, or off",
+        "Stagehand": "CAPTCHA solving on paid Browserbase plans",
+        "Skyvern": "Basic on Hobby; residential proxy from Pro"
+      }
+    },
+    {
+      "label": "MCP server",
+      "values": {
+        "Browser Use": "Listed on site",
+        "Stagehand": "Hosted Browserbase MCP",
+        "Skyvern": "Yes"
+      }
+    },
+    {
+      "label": "GitHub stars",
+      "values": {
+        "Browser Use": "124k",
+        "Stagehand": "26.4k",
+        "Skyvern": "23.7k"
+      }
+    },
+    {
+      "label": "Compliance",
+      "values": {
+        "Browser Use": "SOC 2 Type II, HIPAA (per Browser Use)",
+        "Stagehand": "SOC 2 per Browserbase; HIPAA on Scale",
+        "Skyvern": "SOC 2 Type II, HIPAA (per Skyvern)"
+      }
+    }
+  ],
+  "pricing": [
+    {
+      "label": "Free",
+      "values": {
+        "Browser Use": "$1 credit once, on Google, GitHub, Microsoft or Apple sign-up",
+        "Stagehand": "Library free; 1 browser hour on Browserbase Free",
+        "Skyvern": "14-day trial, 30,000 credits"
+      }
+    },
+    {
+      "label": "Entry paid",
+      "values": {
+        "Browser Use": "Pay as you go, $5 minimum top-up",
+        "Stagehand": "Developer, $20 a month, 100 browser hours",
+        "Skyvern": "Hobby, $29 a month, 30,000 credits"
+      }
+    },
+    {
+      "label": "Browser hour",
+      "values": {
+        "Browser Use": "$0.06, plus proxy at $5/GB",
+        "Stagehand": "$0.20 effective on Developer; $0.12 overage",
+        "Skyvern": "$0.20 (200 credits)"
+      }
+    },
+    {
+      "label": "Agent steps",
+      "values": {
+        "Browser Use": "Model tokens; plus 20% on your own key",
+        "Stagehand": "Your model tokens at market price",
+        "Skyvern": "$0.03 an action, $0.015 cached"
+      }
+    },
+    {
+      "label": "100 browser hours",
+      "values": {
+        "Browser Use": "$6, plus proxy and model",
+        "Stagehand": "$20 on Developer, plus tokens",
+        "Skyvern": "$20 in credits, inside Hobby ($29)"
+      }
+    },
+    {
+      "label": "Enterprise",
+      "values": {
+        "Browser Use": "Custom, on-prem available",
+        "Stagehand": "Scale: custom, HIPAA BAA, SSO",
+        "Skyvern": "Custom: SOC 2 report, HIPAA"
+      }
+    }
+  ],
+  "choose": [
+    "Choose Browser Use if you want an open-source Python agent and the lowest browser-hour rate.",
+    "Choose Stagehand if you already write Playwright and want AI only where selectors break.",
+    "Choose Skyvern if you automate changing forms and portals and want CAPTCHA, proxies and 2FA built in."
+  ],
+  "faq": [
+    {
+      "question": "What is the difference between Browser Use and Stagehand?",
+      "answer": "Browser Use is an agent: you give it a goal and it decides each step. Stagehand is an SDK: you write the steps and use act, extract and observe where selectors would be fragile."
+    },
+    {
+      "question": "Is Skyvern open source?",
+      "answer": "Yes, under AGPL-3.0, and it self-hosts with pip or Docker Compose. Skyvern notes that its managed cloud's anti-bot measures are not in the open-source repo."
+    },
+    {
+      "question": "How much does an AI browser agent cost to run?",
+      "answer": "Browser time is cheap: $0.06 an hour on Browser Use Cloud, $0.20 effective on Browserbase Developer and $0.20 on Skyvern. Model tokens, or Skyvern's $0.03 per action, usually drive the bill."
+    },
+    {
+      "question": "Do they work with Claude Code or Cursor through MCP?",
+      "answer": "Stagehand does through Browserbase's hosted MCP server, and Skyvern supports MCP clients such as Claude Code and Cursor. Browser Use lists an MCP server on its site."
+    },
+    {
+      "question": "Can I run them without a cloud account?",
+      "answer": "Yes. All three run locally with your own browser and model key. The clouds add hosted browsers, proxies and CAPTCHA handling."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Browser Use",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://browser-use.com"
+        },
+        {
+          "title": "pricing",
+          "url": "https://browser-use.com/pricing"
+        },
+        {
+          "title": "docs",
+          "url": "https://docs.browser-use.com"
+        },
+        {
+          "title": "GitHub",
+          "url": "https://github.com/browser-use/browser-use"
+        }
+      ]
+    },
+    {
+      "name": "Stagehand",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://www.stagehand.dev"
+        },
+        {
+          "title": "docs",
+          "url": "https://docs.stagehand.dev"
+        },
+        {
+          "title": "GitHub",
+          "url": "https://github.com/browserbase/stagehand"
+        },
+        {
+          "title": "Browserbase pricing",
+          "url": "https://www.browserbase.com/pricing"
+        }
+      ]
+    },
+    {
+      "name": "Skyvern",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://www.skyvern.com"
+        },
+        {
+          "title": "pricing",
+          "url": "https://www.skyvern.com/pricing"
+        },
+        {
+          "title": "billing docs",
+          "url": "https://www.skyvern.com/docs/cloud/account-settings/billing-usage.md"
+        },
+        {
+          "title": "GitHub",
+          "url": "https://github.com/Skyvern-AI/skyvern"
+        }
+      ]
+    },
+    {
+      "name": "viaSocket",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://viasocket.com"
+        },
+        {
+          "title": "features",
+          "url": "https://viasocket.com/features"
+        },
+        {
+          "title": "browser actions",
+          "url": "https://viasocket.com/features/browser-actions"
+        },
+        {
+          "title": "pricing",
+          "url": "https://viasocket.com/pricing"
+        }
+      ]
+    }
+  ],
+  "viasocket": {
+    "intro": "A browser agent framework is the engine; you still have to connect what it finds to the rest of your stack. viaSocket offers browser actions as agent tools next to 2,300+ app actions, so one task can read a portal and update your CRM.",
+    "offers": [
+      "Browser actions: an agent can browse, click, fill in forms and read pages on sites with no API, and each step is shown for review (browser actions).",
+      "2,300+ app integrations as agent tools, with managed authentication (features).",
+      "Triggers, webhooks and schedules, with retries, execution monitoring and replay.",
+      "Free plan: 100K free tool calls a month plus a $2 viaSocket Pass (pricing)."
+    ],
+    "build": [
+      "An agent that signs in to a supplier portal with no API, reads the latest report figures and adds them to Google Sheets.",
+      "A form filler that takes new rows from a sheet and submits each one on a vendor or government site.",
+      "A weekly check that reads a competitor's pricing page and posts any change to Slack."
+    ],
+    "url": "https://viasocket.com/features/browser-actions?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=data"
+  }
+}

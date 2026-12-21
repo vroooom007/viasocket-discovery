@@ -13,25 +13,26 @@ Composio and Nango both connect AI agents to third-party apps, with auth and MCP
 
 ## Features
 - Approach: Composio is a hosted tool catalog with managed auth, used through sessions per user. Nango is a code-first platform for auth, tools, syncs and webhooks; integration logic is TypeScript functions you generate with AI, then edit and version (per Nango).
-- Catalog size: Composio 2,000+ apps (per Composio). Nango 1,500+ APIs and 27,000+ tools (per Nango).
+- Catalog size: Composio 2,000+ apps (per Composio). Nango 1,800+ APIs and 27,000+ tools (per Nango).
 - Authentication: Composio-managed auth by default, connected accounts per user ID, a Connect Link when a task needs an account. Nango OAuth, API keys, token refresh, scopes and credential storage.
 - MCP: Composio hosted MCP endpoint; a client such as Cursor connects by pasting one MCP URL (per Composio). Nango MCP server; an agent session returns an MCP URL and a session token.
 - Triggers and webhooks: Composio trigger events, billed separately from tool calls. Nango webhooks and triggers that react to external events.
 - Data sync: Composio not listed. Nango scheduled, resumable syncs with checkpoints.
 - Developer interface: Composio Python and TypeScript SDKs, a REST API and a CLI. Nango TypeScript functions; setup calls shown with curl; agent example uses the Vercel AI SDK.
-- Licence: Composio SDK repository MIT (30.8k GitHub stars). Nango Elastic License, which is source-available; Nango calls it open source (13.0k GitHub stars).
-- Self-hosting: Composio not listed. Nango free self-hosting covers API auth and proxy only (https://nango.dev/docs/guides/platform/self-hosting?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm); full self-hosting and bring-your-own-cloud need Enterprise.
+- Licence: Composio SDK repository MIT (31.7k GitHub stars). Nango Elastic License, which is source-available; Nango's README calls it open source, its homepage says source-available (13.5k GitHub stars).
+- Self-hosting: Composio hosted by default; private VPC or self-hosted as an Enterprise arrangement (per Composio). Nango free self-hosting covers API auth and proxy only (https://nango.dev/docs/guides/platform/self-hosting?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm); full self-hosting and bring-your-own-cloud need Enterprise.
 - Security: Composio SOC 2 Type II (per Composio); SSO/SCIM and customer-managed keys on Enterprise. Nango SOC 2 Type II and HIPAA with a BAA (per Nango); RBAC, audit trail and encryption at rest and in transit.
 - Support: Composio portal on Hobby, portal and email on Pro, dedicated support and custom SLAs on Enterprise. Nango in-app chat; private Slack on the Growth add-on and Enterprise.
 
 ## Pricing
-Composio bills on tool calls. Nango bills on connections, compute hours and data transfer, so the plans do not line up one to one.
-- Composio Free: $0. 10,000 tool calls a month, 3 team members, up to 5 shared connections. Usage pauses at the cap.
-- Composio Standard: $18 per seat a month, listed as coming soon. Includes $18 in credits per seat, then $0.005 per extra tool call. Email support.
+Composio bills on tool calls. Nango bills on connections, tool calls, webhooks, proxy requests, compute hours and data transfer, so the plans do not line up one to one.
+- Composio Hobby: $0. 100K tool calls and 50K trigger events a month, 3 team members, unlimited connected accounts on your own apps. Usage pauses at the cap.
+- Composio Pro: $29 a month. Includes $29 of usage credit and unlimited team members, then $0.0003 per extra tool call and $0.003 per extra trigger event. Email support.
+- Composio's pricing page also lists separate Free and Standard ($18 per seat a month) plans for its end-user product; the plans above are its Platform plans for building agents with the SDK.
 - Composio Enterprise: custom. SSO/SCIM, customer-managed keys, dedicated support and custom SLAs.
-- Nango Free: $0. 10 connections, 10 compute hours and 10 GB data transfer a month. Hard-capped, resets monthly.
-- Nango Pay-as-you-go: $50 a month. Includes $50 of credits, then $0.29 per connection, $0.72 per compute hour, $0.50 per GB.
-- Nango Growth add-on: $450 a month. Private Slack and 5 days requested integration delivery time.
+- Nango Free: $0. 10 connections, 10,000 tool calls, 20,000 webhooks, 20,000 proxy requests, 10 compute hours and 10 GB data transfer a month. Hard-capped, resets monthly.
+- Nango Pay-as-you-go: $50 a month. Includes $50 of credits, then $0.29 per connection, $0.001 per tool call, $0.0005 per webhook or proxy request, $0.72 per compute hour, $0.50 per GB.
+- Nango Growth add-on: $450 a month. Shared Slack channel, custom branding, unlimited environments, RBAC, log export, SAML SSO and HIPAA.
 - Nango Enterprise: custom. Self-hosting, bring your own cloud, MSA, SLA and commitment discounts.
 
 ## What it's like to use Composio and Nango
@@ -44,13 +45,13 @@ What I liked:
 - A short path from install to an agent calling real apps.
 - Managed auth by default, with each connection scoped to the user's ID.
 - One hosted MCP URL for clients such as Cursor (per Composio).
-- Room to build on the free plan: 10,000 tool calls a month and up to 3 custom MCP servers.
+- Room to build on the free plan: 100K tool calls a month and 3 team members.
 
 What I didn't:
 - The quickstart mixes the human walkthrough with prompts for AI coding agents.
 - Rough edges sit mostly in auth: connections and scopes, more than tool calls.
 - Usage pauses at the free cap, so a busy test week can stop work.
-- The pricing page lists two different overage figures for Composio-managed apps.
+- Composio-managed apps have a smaller allowance (20K of the 100K calls) and per-app rates beyond it.
 
 Best for: teams that want an agent working across many apps, with auth run for them.
 
@@ -67,7 +68,7 @@ What I didn't:
 - More setup than a catalog, and you maintain the integration code.
 - Free self-hosting covers API auth and proxy only; syncs, webhooks and MCP need Enterprise.
 - Self-hosted setups have rough edges, such as connect links routed to Nango's cloud.
-- Called open source, but the Elastic License is source-available, not OSI-approved.
+- Its README says open source, but the Elastic License is source-available, not OSI-approved.
 
 Best for: teams that want to own integration code, sync data on a schedule or host it themselves.
 
@@ -75,19 +76,19 @@ Best for: teams that want to own integration code, sync data on a schedule or ho
 Pick Composio if you want an agent working across many apps with managed auth and little code to maintain. Pick Nango if you need scheduled data syncs, want to read and change every integration, or have to host it yourself. Both have free plans, so try each on one real workflow before you commit.
 
 ## Where viaSocket fits
-viaSocket also sells an integration layer; it is not part of this comparison. It is an integration layer for SaaS products and AI agents with 2,300+ integrations. Your user connects through one OAuth popup, viaSocket stores and refreshes the tokens, keeps each user's connections separate, and handles monitoring, webhooks, polling and retries. Its free plan lists 100K tasks a month and unlimited connected accounts. It suits teams that want ready-made connections and managed auth in one place. If you want a hosted tool catalog built around agent sessions, Composio is the closer match; if you need to self-host or write every sync in code, Nango is.
+viaSocket also sells an integration layer; it is not part of this comparison. It is an integration layer for SaaS products and AI agents with 2,300+ integrations. Your user connects through one OAuth popup, viaSocket stores and refreshes the tokens, keeps each user's connections separate, and handles monitoring, webhooks, polling and retries. Its free plan lists 100K free tool calls a month and unlimited connected accounts. It suits teams that want ready-made connections and managed auth in one place. If you want a hosted tool catalog built around agent sessions, Composio is the closer match; if you need to self-host or write every sync in code, Nango is.
 https://viasocket.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
 
 ## FAQ
 - What is the main difference between Composio and Nango? Composio is a hosted catalog of ready-made app tools with managed auth. Nango is a code-first platform that covers auth, tools, data syncs and webhooks, and expects you to own the integration code.
-- Do both have a free plan? Yes. Composio Free includes 10,000 tool calls a month. Nango Free includes 10 connections, 10 compute hours and 10 GB of data transfer a month.
-- How much do they cost? Composio Standard is $18 per seat a month, listed as coming soon, with $18 in credits per seat, then $0.005 per extra tool call. Nango pay-as-you-go is $50 a month with $50 of credits, then $0.29 per connection, $0.72 per compute hour and $0.50 per GB. Both have custom Enterprise plans.
+- Do both have a free plan? Yes. Composio Hobby includes 100K tool calls a month. Nango Free includes 10 connections, 10,000 tool calls, 10 compute hours and 10 GB of data transfer a month.
+- How much do they cost? Composio Pro is $29 a month with $29 of usage credit, then $0.0003 per extra tool call. Nango pay-as-you-go is $50 a month with $50 of credits, then $0.29 per connection, $0.001 per tool call, $0.72 per compute hour and $0.50 per GB. Both have custom Enterprise plans.
 - Do both support MCP? Yes. Composio exposes sessions through a hosted MCP endpoint, and Nango offers an MCP server whose agent sessions return an MCP URL.
-- Is Nango open source? Nango calls itself open source, and its repository uses the Elastic License, which is source-available. Composio's SDK repository is MIT licensed.
-- Can I self-host Composio or Nango? Nango's free self-hosting covers API auth and proxy only; full self-hosting and bring-your-own-cloud are on Enterprise. Composio does not list a self-hosted option.
+- Is Nango open source? Nango's README calls it open source, its homepage says source-available, and its repository uses the Elastic License, which is source-available. Composio's SDK repository is MIT licensed.
+- Can I self-host Composio or Nango? Nango's free self-hosting covers API auth and proxy only; full self-hosting and bring-your-own-cloud are on Enterprise. Composio is hosted by default and lists private VPC or self-hosted deployment as an Enterprise arrangement.
 
 ## Sources
-- https://composio.dev/pricing?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- https://composio.dev/pricing/platform?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
 - https://composio.dev?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
 - https://docs.composio.dev/docs/quickstart?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
 - https://github.com/ComposioHQ/composio?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm

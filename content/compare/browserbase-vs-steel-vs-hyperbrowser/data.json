@@ -1,0 +1,309 @@
+{
+  "schema": "viasocket-discovery/compare/v1",
+  "slug": "browserbase-vs-steel-vs-hyperbrowser",
+  "type": "comparison",
+  "title": "Browserbase vs Steel vs Hyperbrowser",
+  "canonical": "https://viasocket.com/discovery/compare/browserbase-vs-steel-vs-hyperbrowser",
+  "llm_txt": "https://viasocket.com/discovery/compare/browserbase-vs-steel-vs-hyperbrowser/llm.txt",
+  "author": {
+    "id": 6485,
+    "name": "Vaishali Raghuvanshi",
+    "url": "https://viasocket.com/discovery/user/6485"
+  },
+  "published_at": "2026-10-30",
+  "verified_at": "2026-12-21",
+  "short_answer": "Browserbase, Steel and Hyperbrowser all run cloud browsers for AI agents. Browserbase is managed only and ships the Stagehand framework. Steel's browser server is open source and self-hostable. Hyperbrowser bundles browsers, a web data API and agent tooling on one credit balance. All three have a free plan.",
+  "tools": [
+    {
+      "id": "browserbase",
+      "name": "Browserbase",
+      "url": "https://www.browserbase.com/",
+      "facts": {
+        "What it is": "Managed cloud browsers plus the Stagehand agent framework",
+        "Free plan": "1 browser hour, 3 concurrent browsers",
+        "Paid from": "$20 a month",
+        "Self-host": "No"
+      },
+      "best_for": "teams that want managed browsers and an agent framework from one vendor."
+    },
+    {
+      "id": "steel",
+      "name": "Steel",
+      "url": "https://steel.dev/",
+      "facts": {
+        "What it is": "Browser API with an open-source server and a managed cloud",
+        "Free plan": "$30 of credits once, 10 concurrent sessions",
+        "Paid from": "$250 a month plus usage",
+        "Self-host": "Yes, Apache-2.0"
+      },
+      "best_for": "teams that want the option to self-host the browser layer."
+    },
+    {
+      "id": "hyperbrowser",
+      "name": "Hyperbrowser",
+      "url": "https://www.hyperbrowser.ai/",
+      "facts": {
+        "What it is": "Cloud browsers, web data APIs and agents on one credit balance",
+        "Free plan": "5,000 credits (50 browser hours), 1 concurrent session",
+        "Paid from": "$30 a month",
+        "Self-host": "Not listed"
+      },
+      "best_for": "teams that want browsers, a web data API and agent tooling on one meter."
+    }
+  ],
+  "features": [
+    {
+      "label": "Open source",
+      "values": {
+        "Browserbase": "Stagehand framework (MIT); browsers are managed",
+        "Steel": "Steel Browser server (Apache-2.0, 8.1k stars)",
+        "Hyperbrowser": "HyperAgent library (AGPL v3)"
+      }
+    },
+    {
+      "label": "Self-hosting",
+      "values": {
+        "Browserbase": "No; private cloud for large enterprise",
+        "Steel": "Yes, one Docker command",
+        "Hyperbrowser": "Not listed"
+      }
+    },
+    {
+      "label": "Frameworks",
+      "values": {
+        "Browserbase": "Stagehand, Playwright, Puppeteer, Selenium",
+        "Steel": "Playwright, Puppeteer, Selenium",
+        "Hyperbrowser": "Playwright, Puppeteer"
+      }
+    },
+    {
+      "label": "CAPTCHA solving",
+      "values": {
+        "Browserbase": "From the Developer plan",
+        "Steel": "Per 1,000 solves",
+        "Hyperbrowser": "Paid plans"
+      }
+    },
+    {
+      "label": "Stealth",
+      "values": {
+        "Browserbase": "Basic; advanced on Scale",
+        "Steel": "Fingerprinting; stealth browser on Enterprise",
+        "Hyperbrowser": "Basic; ultra on Enterprise"
+      }
+    },
+    {
+      "label": "MCP server",
+      "values": {
+        "Browserbase": "Hosted",
+        "Steel": "Open source on GitHub, now archived",
+        "Hyperbrowser": "Hosted, with OAuth"
+      }
+    },
+    {
+      "label": "Compliance (per vendor)",
+      "values": {
+        "Browserbase": "SOC 2 Type II; HIPAA BAA on Enterprise",
+        "Steel": "HIPAA BAA on Scale and Enterprise",
+        "Hyperbrowser": "SOC 2 Type 1 and Type 2"
+      }
+    }
+  ],
+  "pricing": [
+    {
+      "label": "Free",
+      "values": {
+        "Browserbase": "$0. 1 browser hour, 3 concurrent",
+        "Steel": "$0. $30 credits once, 10 concurrent",
+        "Hyperbrowser": "$0. 50 browser hours, 1 concurrent"
+      }
+    },
+    {
+      "label": "Entry plan",
+      "values": {
+        "Browserbase": "$20 a month. 100 hours, 25 concurrent",
+        "Steel": "$250 a month. $100 credits, 100 concurrent",
+        "Hyperbrowser": "$30 a month. $30 credits, 25 concurrent"
+      }
+    },
+    {
+      "label": "Browser hour",
+      "values": {
+        "Browserbase": "$0.12 ($0.10 on Startup)",
+        "Steel": "$0.10 ($0.08 on Scale)",
+        "Hyperbrowser": "$0.10"
+      }
+    },
+    {
+      "label": "Proxy per GB",
+      "values": {
+        "Browserbase": "$12 ($10 on Startup)",
+        "Steel": "$10 ($6 on Scale)",
+        "Hyperbrowser": "$10"
+      }
+    },
+    {
+      "label": "1,000 browser hours a month",
+      "values": {
+        "Browserbase": "About $128 on Developer ($20 + 900 hours at $0.12)",
+        "Steel": "About $100 on Launch (1,000 hours at $0.10)",
+        "Hyperbrowser": "About $100 on Startup ($30 + 70,000 credits)"
+      }
+    },
+    {
+      "label": "Enterprise",
+      "values": {
+        "Browserbase": "Custom, 250+ concurrent",
+        "Steel": "Custom, 1,000+ concurrent",
+        "Hyperbrowser": "Custom, 1,000+ concurrent"
+      }
+    }
+  ],
+  "choose": [
+    "Choose Browserbase for managed browsers, replay tooling and a first-party agent framework.",
+    "Choose Steel if you may need to self-host the browser layer, or want an open-source server.",
+    "Choose Hyperbrowser for browsers, scraping and agent steps billed from one credit balance."
+  ],
+  "faq": [
+    {
+      "question": "What is the difference between Browserbase, Steel and Hyperbrowser?",
+      "answer": "All three run cloud browsers for AI agents. Browserbase is managed only and ships Stagehand. Steel offers an Apache-2.0 server you can self-host. Hyperbrowser bundles browsers, a web data API and agent tooling on one credit balance."
+    },
+    {
+      "question": "Which has the biggest free plan?",
+      "answer": "Hyperbrowser's free plan lists 50 browser hours with 1 concurrent session. Steel gives $30 of credits once with 10 concurrent sessions. Browserbase gives 1 browser hour with 3 concurrent browsers."
+    },
+    {
+      "question": "Can I self-host any of them?",
+      "answer": "Steel, yes: its browser server is Apache-2.0 and runs from Docker. Browserbase is managed only. Hyperbrowser does not list self-hosting."
+    },
+    {
+      "question": "Do they support MCP?",
+      "answer": "Yes. Browserbase and Hyperbrowser run hosted MCP servers. Steel's open-source MCP server on GitHub has been archived by its owner."
+    },
+    {
+      "question": "How much does a browser hour cost?",
+      "answer": "About $0.10 to $0.12 at entry level: Browserbase charges $0.12 past the Developer plan's hours, Steel $0.10 on Launch and Hyperbrowser 100 credits ($0.10). At 1,000 hours a month that is about $128, $100 and $100."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Browserbase",
+      "links": [
+        {
+          "title": "pricing",
+          "url": "https://www.browserbase.com/pricing"
+        },
+        {
+          "title": "homepage",
+          "url": "https://www.browserbase.com"
+        },
+        {
+          "title": "docs",
+          "url": "https://docs.browserbase.com/introduction/getting-started"
+        },
+        {
+          "title": "Stagehand on GitHub",
+          "url": "https://github.com/browserbase/stagehand"
+        },
+        {
+          "title": "MCP repository",
+          "url": "https://github.com/browserbase/mcp-server-browserbase"
+        }
+      ]
+    },
+    {
+      "name": "Steel",
+      "links": [
+        {
+          "title": "pricing",
+          "url": "https://steel.dev/pricing"
+        },
+        {
+          "title": "homepage",
+          "url": "https://steel.dev"
+        },
+        {
+          "title": "docs",
+          "url": "https://docs.steel.dev"
+        },
+        {
+          "title": "GitHub",
+          "url": "https://github.com/steel-dev/steel-browser"
+        },
+        {
+          "title": "GitHub issues",
+          "url": "https://github.com/steel-dev/steel-browser/issues"
+        },
+        {
+          "title": "MCP server",
+          "url": "https://github.com/steel-dev/steel-mcp-server"
+        }
+      ]
+    },
+    {
+      "name": "Hyperbrowser",
+      "links": [
+        {
+          "title": "pricing",
+          "url": "https://www.hyperbrowser.ai/pricing"
+        },
+        {
+          "title": "homepage",
+          "url": "https://www.hyperbrowser.ai"
+        },
+        {
+          "title": "docs",
+          "url": "https://hyperbrowser.ai/docs"
+        },
+        {
+          "title": "credit rates",
+          "url": "https://hyperbrowser.ai/docs/pricing.md"
+        },
+        {
+          "title": "HyperAgent on GitHub",
+          "url": "https://github.com/hyperbrowserai/HyperAgent"
+        },
+        {
+          "title": "trust center",
+          "url": "https://trust.hyperbrowser.ai"
+        }
+      ]
+    },
+    {
+      "name": "viaSocket",
+      "links": [
+        {
+          "title": "browser actions",
+          "url": "https://viasocket.com/features/browser-actions"
+        },
+        {
+          "title": "pricing",
+          "url": "https://viasocket.com/pricing"
+        },
+        {
+          "title": "homepage",
+          "url": "https://viasocket.com"
+        }
+      ]
+    }
+  ],
+  "viasocket": {
+    "intro": "viaSocket is not part of this comparison, but it also gives AI agents a browser. Where the three tools above are browser infrastructure you drive with your own code, viaSocket is an integration layer: browser actions sit next to 2,300+ app integrations, so an agent can use a website with no API and the apps that have one in the same task.",
+    "offers": [
+      "Browser actions for AI agents: browse, click, fill in forms and read pages on sites with no API (per viaSocket).",
+      "Browser and API steps in one task: mix browser steps with actions from 2,300+ apps.",
+      "Managed auth: users connect apps through the app's own consent screen; tokens are stored and refreshed.",
+      "Agent tools and MCP: every action has an input schema, so an agent can call it as a tool.",
+      "Step-by-step monitoring: review each step the agent took in the browser.",
+      "Free plan: 100K free tool calls a month plus a $2 viaSocket Pass, unlimited connected accounts (pricing)."
+    ],
+    "build": [
+      "Pull reports or submit forms on supplier and government portals that have no API.",
+      "Research websites and save the results into a sheet or CRM.",
+      "Work with legacy web tools that never shipped an API.",
+      "An agent that reads a portal in the browser, then updates HubSpot or posts to Slack through the API."
+    ],
+    "url": "https://viasocket.com/features/browser-actions?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=data"
+  }
+}

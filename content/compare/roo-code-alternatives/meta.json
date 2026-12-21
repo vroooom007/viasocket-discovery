@@ -7,5 +7,21 @@
   "publishedAt": "2026-11-10",
   "category": "Compare",
   "h1": "Roo Code alternatives: Zoo Code vs Cline vs Kilo Code",
-  "readMinutes": 6
+  "readMinutes": 6,
+  "dateModified": "2026-12-21",
+  "type": "alternatives",
+  "tools": [
+    {
+      "name": "Zoo Code",
+      "url": "https://www.zoocode.dev/"
+    },
+    {
+      "name": "Cline",
+      "url": "https://cline.bot/"
+    },
+    {
+      "name": "Kilo Code",
+      "url": "https://kilo.ai/"
+    }
+  ]
 }

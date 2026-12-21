@@ -5,7 +5,23 @@
   "authorId": 79503,
   "authorName": "Jatin Kashiv",
   "publishedAt": "2026-11-02",
+  "dateModified": "2026-12-21",
   "category": "Compare",
   "h1": "Mem0 vs Zep vs Letta: which agent memory layer fits",
-  "readMinutes": 6
+  "readMinutes": 6,
+  "type": "comparison",
+  "tools": [
+    {
+      "name": "Mem0",
+      "url": "https://mem0.ai/"
+    },
+    {
+      "name": "Zep",
+      "url": "https://www.getzep.com/"
+    },
+    {
+      "name": "Letta",
+      "url": "https://www.letta.com/"
+    }
+  ]
 }

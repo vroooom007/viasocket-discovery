@@ -1,0 +1,280 @@
+{
+  "schema": "viasocket-discovery/compare/v1",
+  "slug": "neon-vs-supabase-vs-planetscale",
+  "type": "comparison",
+  "title": "Neon vs Supabase vs PlanetScale: Pricing and Features",
+  "canonical": "https://viasocket.com/discovery/compare/neon-vs-supabase-vs-planetscale",
+  "llm_txt": "https://viasocket.com/discovery/compare/neon-vs-supabase-vs-planetscale/llm.txt",
+  "author": {
+    "id": 99440,
+    "name": "Yashraj Sharma",
+    "url": "https://viasocket.com/discovery/user/99440"
+  },
+  "published_at": "2026-11-25",
+  "verified_at": "2026-12-21",
+  "short_answer": "Neon vs Supabase vs PlanetScale comes down to scope and billing: Neon is usage-billed serverless Postgres with a free plan and scale to zero, Supabase bundles auth, storage and realtime from $25 per month, and PlanetScale starts at $15 per month with no free plan listed.",
+  "tools": [
+    {
+      "id": "neon",
+      "name": "Neon",
+      "url": "https://neon.com/",
+      "facts": {
+        "What it is": "Serverless Postgres with branching",
+        "Free plan": "$0, 100 CU-hours per project",
+        "Paid from": "Usage only, no minimum",
+        "License": "Apache-2.0"
+      },
+      "best_for": "teams that want plain Postgres with branches and pay-for-what-you-use billing."
+    },
+    {
+      "id": "supabase",
+      "name": "Supabase",
+      "url": "https://supabase.com/",
+      "facts": {
+        "What it is": "Postgres plus auth, storage and realtime",
+        "Free plan": "$0, 500 MB, 2 projects",
+        "Paid from": "$25 per month (Pro)",
+        "License": "Apache-2.0"
+      },
+      "best_for": "builders who want auth, storage and a database from one vendor."
+    },
+    {
+      "id": "planetscale",
+      "name": "PlanetScale",
+      "url": "https://planetscale.com/",
+      "facts": {
+        "What it is": "Managed Postgres and Vitess MySQL",
+        "Free plan": "None listed",
+        "Paid from": "$15 per month (Postgres HA)",
+        "License": "Vitess: Apache-2.0"
+      },
+      "best_for": "teams moving a production database that value uptime and query visibility."
+    }
+  ],
+  "features": [
+    {
+      "label": "Engine",
+      "values": {
+        "Neon": "Postgres",
+        "Supabase": "Postgres",
+        "PlanetScale": "Postgres, or MySQL on Vitess"
+      }
+    },
+    {
+      "label": "Branching",
+      "values": {
+        "Neon": "Yes, 10 per project on Free",
+        "Supabase": "Beta, paid plans",
+        "PlanetScale": "Yes, on both engines"
+      }
+    },
+    {
+      "label": "Scale to zero",
+      "values": {
+        "Neon": "Yes, after 5 min on Free",
+        "Supabase": "No; Free pauses after 1 week idle",
+        "PlanetScale": "None listed"
+      }
+    },
+    {
+      "label": "Built-in extras",
+      "values": {
+        "Neon": "Auth, 60k MAU on Free",
+        "Supabase": "Auth, storage, realtime, functions",
+        "PlanetScale": "Query Insights"
+      }
+    },
+    {
+      "label": "MCP server",
+      "values": {
+        "Neon": "Hosted, OAuth or API key",
+        "Supabase": "Hosted, read-only mode",
+        "PlanetScale": "Hosted, OAuth or tokens"
+      }
+    },
+    {
+      "label": "Open source",
+      "values": {
+        "Neon": "Apache-2.0, 23,537 stars",
+        "Supabase": "Apache-2.0, 116,248 stars",
+        "PlanetScale": "Vitess Apache-2.0, 21,456 stars"
+      }
+    },
+    {
+      "label": "Self-host",
+      "values": {
+        "Neon": "Source on GitHub",
+        "Supabase": "Docker Compose, one project",
+        "PlanetScale": "Vitess is open source"
+      }
+    }
+  ],
+  "pricing": [
+    {
+      "label": "Free",
+      "values": {
+        "Neon": "$0, 100 CU-hours, 1 GB per project",
+        "Supabase": "$0, 500 MB, 2 projects",
+        "PlanetScale": "None listed"
+      }
+    },
+    {
+      "label": "Entry paid",
+      "values": {
+        "Neon": "Pay as you go, no minimum",
+        "Supabase": "$25 per month (Pro)",
+        "PlanetScale": "$15 per month (Postgres PS-5, HA)"
+      }
+    },
+    {
+      "label": "Unit rates",
+      "values": {
+        "Neon": "$0.106 per CU-hour, $0.35 per GB",
+        "Supabase": "$0.125 per extra GB disk, $0.09 per GB egress",
+        "PlanetScale": "Per cluster size"
+      }
+    },
+    {
+      "label": "Small app, per month",
+      "values": {
+        "Neon": "About $22.85 (Launch, 0.25 CU, 10 GB)",
+        "Supabase": "About $25.25 (Pro, Micro, 10 GB)",
+        "PlanetScale": "From $15 compute"
+      }
+    },
+    {
+      "label": "Higher tier",
+      "values": {
+        "Neon": "Scale: $0.222 per CU-hour",
+        "Supabase": "Team from $599 per month",
+        "PlanetScale": "Larger clusters, priced per size"
+      }
+    }
+  ],
+  "choose": [
+    "Choose Neon if you want plain Postgres, branching and a bill that falls when the app is idle.",
+    "Choose Supabase if you want auth, storage and realtime without wiring other services.",
+    "Choose PlanetScale if you are running production and want HA from $15 plus query insights.",
+    "Need MySQL? Only PlanetScale runs it, on Vitess. Neon and Supabase are Postgres only."
+  ],
+  "faq": [
+    {
+      "question": "Is Neon cheaper than Supabase?",
+      "answer": "For a small, idle app it can be, since Neon has no monthly minimum and scales to zero. For an always-on app with auth and storage, Supabase Pro at $25 includes more in one bill."
+    },
+    {
+      "question": "Does PlanetScale have a free plan?",
+      "answer": "Its pricing page lists none. Postgres starts at $15 per month for a three-node cluster, or $5 per month single-node."
+    },
+    {
+      "question": "Which of the three is open source?",
+      "answer": "Neon and Supabase are Apache-2.0 on GitHub, and you can self-host Supabase with Docker. PlanetScale builds on Vitess, which is Apache-2.0."
+    },
+    {
+      "question": "Do they all have MCP servers?",
+      "answer": "Yes. Each offers a hosted MCP server. Neon recommends its server for development and testing, and Supabase documents a read-only mode."
+    },
+    {
+      "question": "Is PlanetScale Postgres or MySQL?",
+      "answer": "Both. PlanetScale runs managed Postgres, and MySQL on Vitess."
+    },
+    {
+      "question": "Which is best for a free prototype?",
+      "answer": "Neon gives 100 CU-hours and 1 GB per project, and Supabase gives 500 MB across 2 projects, with free projects pausing after a week idle. PlanetScale lists no free plan."
+    },
+    {
+      "question": "Which has database branching?",
+      "answer": "All three offer it. Neon includes branches on its free plan, Supabase's branching is in beta on paid plans, and PlanetScale offers branching on both Postgres and MySQL."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Neon",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://neon.com"
+        },
+        {
+          "title": "pricing",
+          "url": "https://neon.com/pricing"
+        },
+        {
+          "title": "MCP",
+          "url": "https://neon.com/docs/ai/neon-mcp-server"
+        }
+      ]
+    },
+    {
+      "name": "Supabase",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://supabase.com"
+        },
+        {
+          "title": "pricing",
+          "url": "https://supabase.com/pricing"
+        },
+        {
+          "title": "branching",
+          "url": "https://supabase.com/docs/guides/platform/branching"
+        }
+      ]
+    },
+    {
+      "name": "PlanetScale",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://planetscale.com"
+        },
+        {
+          "title": "pricing",
+          "url": "https://planetscale.com/pricing"
+        },
+        {
+          "title": "Postgres docs",
+          "url": "https://planetscale.com/docs/postgres"
+        }
+      ]
+    },
+    {
+      "name": "viaSocket",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://viasocket.com"
+        },
+        {
+          "title": "features",
+          "url": "https://viasocket.com/features"
+        },
+        {
+          "title": "browser actions",
+          "url": "https://viasocket.com/features/browser-actions"
+        },
+        {
+          "title": "pricing",
+          "url": "https://viasocket.com/pricing"
+        }
+      ]
+    }
+  ],
+  "viasocket": {
+    "intro": "Neon, Supabase and PlanetScale host your database. viaSocket sits next to it and moves data between that database and the rest of your stack, so a new row can trigger work in your apps and agents can act on the result. For agent setups, see best integration layers for AI agents.",
+    "offers": [
+      "2,300+ app integrations with managed authentication (features).",
+      "Triggers and webhooks, so a database event can start a workflow.",
+      "AI agents and MCP access, so an agent can call your apps as tools.",
+      "Browser actions: agents can browse, click, fill in forms and read pages on sites with no API (browser actions).",
+      "Custom API requests, for endpoints without a ready-made action.",
+      "Free plan: 100K free tool calls and a $2 viaSocket Pass a month (pricing)."
+    ],
+    "build": [
+      "A new signup row fires a webhook that creates the contact in your CRM and posts to Slack.",
+      "A failed payment record opens a ticket and drafts the follow-up email."
+    ],
+    "url": "https://viasocket.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=data"
+  }
+}

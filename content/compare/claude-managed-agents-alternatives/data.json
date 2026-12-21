@@ -1,0 +1,292 @@
+{
+  "schema": "viasocket-discovery/compare/v1",
+  "slug": "claude-managed-agents-alternatives",
+  "type": "alternatives",
+  "title": "Claude Managed Agents Alternatives Compared",
+  "canonical": "https://viasocket.com/discovery/compare/claude-managed-agents-alternatives",
+  "llm_txt": "https://viasocket.com/discovery/compare/claude-managed-agents-alternatives/llm.txt",
+  "author": {
+    "id": 79503,
+    "name": "Jatin Kashiv",
+    "url": "https://viasocket.com/discovery/user/79503"
+  },
+  "published_at": "2026-11-16",
+  "verified_at": "2026-12-21",
+  "short_answer": "Claude Managed Agents is Anthropic's hosted agent harness, billed at $0.08 per session-hour plus tokens. Omnara is an Apache 2.0 platform with an API for running agents on any model. Multica is a workspace that assigns issues to coding agents like Claude Code. Pick by whether you ship agents in a product or manage a coding team.",
+  "tools": [
+    {
+      "id": "claude-managed-agents",
+      "name": "Claude Managed Agents",
+      "url": "https://platform.claude.com/docs/en/managed-agents/overview",
+      "facts": {
+        "What it is": "Anthropic's hosted agent harness with sandboxes",
+        "Free plan": "No free tier listed; metered use",
+        "Paid from": "$0.08 per session-hour plus tokens",
+        "Self-host": "Self-hosted sandboxes and service documented"
+      },
+      "best_for": "teams already on the Claude API who want a managed loop and sandbox."
+    },
+    {
+      "id": "omnara",
+      "name": "Omnara",
+      "url": "https://www.omnara.com/",
+      "facts": {
+        "What it is": "Open-source managed agent platform with REST API",
+        "Free plan": "No platform fee; self-host free",
+        "Paid from": "Pay as you go, 5% fee on managed credits",
+        "License": "Apache 2.0"
+      },
+      "best_for": "developers shipping agents in their own product who want model choice and self-hosting."
+    },
+    {
+      "id": "multica",
+      "name": "Multica",
+      "url": "https://multica.ai/",
+      "facts": {
+        "What it is": "Workspace that assigns issues to coding agents",
+        "Free plan": "Self-host free; cloud sign-up at multica.ai",
+        "Paid from": "Not stated in its README",
+        "License": "Apache 2.0 plus extra conditions"
+      },
+      "best_for": "engineering teams that want to manage several coding agents like a team."
+    }
+  ],
+  "features": [
+    {
+      "label": "Primary use",
+      "values": {
+        "Claude Managed Agents": "Run Claude agents via API",
+        "Omnara": "Run any-model agents via API",
+        "Multica": "Assign work to coding agents"
+      }
+    },
+    {
+      "label": "Models",
+      "values": {
+        "Claude Managed Agents": "Claude models",
+        "Omnara": "OpenAI, Anthropic, OpenRouter, Ollama, more",
+        "Multica": "Whatever your coding CLI uses"
+      }
+    },
+    {
+      "label": "Where agents run",
+      "values": {
+        "Claude Managed Agents": "Anthropic sandbox or your own",
+        "Omnara": "Omnara sandboxes or your machines",
+        "Multica": "Your machines, via daemon"
+      }
+    },
+    {
+      "label": "Hosted on",
+      "values": {
+        "Claude Managed Agents": "Claude API; AWS and Google Cloud versions",
+        "Omnara": "Omnara Cloud",
+        "Multica": "Multica cloud"
+      }
+    },
+    {
+      "label": "Self-hosting",
+      "values": {
+        "Claude Managed Agents": "Sandboxes and whole service",
+        "Omnara": "Docker Compose",
+        "Multica": "Docker Compose or Helm"
+      }
+    },
+    {
+      "label": "MCP",
+      "values": {
+        "Claude Managed Agents": "MCP servers supported",
+        "Omnara": "MCP servers supported",
+        "Multica": "Not stated in its README"
+      }
+    },
+    {
+      "label": "Maturity",
+      "values": {
+        "Claude Managed Agents": "Beta",
+        "Omnara": "About 3,500 stars",
+        "Multica": "About 61,000 stars"
+      }
+    },
+    {
+      "label": "Compliance",
+      "values": {
+        "Claude Managed Agents": "Hosted: not ZDR or HIPAA eligible",
+        "Omnara": "Trust Center on its site",
+        "Multica": "Security model documented"
+      }
+    }
+  ],
+  "pricing": [
+    {
+      "label": "Free",
+      "values": {
+        "Claude Managed Agents": "None listed",
+        "Omnara": "$0 platform fee; self-host free",
+        "Multica": "Self-host free"
+      }
+    },
+    {
+      "label": "Runtime rate",
+      "values": {
+        "Claude Managed Agents": "$0.08 per session-hour, running only",
+        "Omnara": "$0.0414 per GiB of memory per hour online",
+        "Multica": "None; runs on your machine"
+      }
+    },
+    {
+      "label": "Storage",
+      "values": {
+        "Claude Managed Agents": "Not billed separately",
+        "Omnara": "$0.20016 per GiB per 30 days retained",
+        "Multica": "Your own disk"
+      }
+    },
+    {
+      "label": "Tokens",
+      "values": {
+        "Claude Managed Agents": "Model rates; Opus 5.5 is $4 in, $20 out per million",
+        "Omnara": "Provider token rates; 5% fee on managed credits",
+        "Multica": "Your coding agent's own plan"
+      }
+    },
+    {
+      "label": "1 active hour a day, 30 days, runtime",
+      "values": {
+        "Claude Managed Agents": "$2.40",
+        "Omnara": "$4.97 for a 4 GiB machine, plus $0.80 retention",
+        "Multica": "Not applicable"
+      }
+    },
+    {
+      "label": "Enterprise",
+      "values": {
+        "Claude Managed Agents": "Not listed",
+        "Omnara": "Custom: on-prem, SSO, audit logs",
+        "Multica": "Commercial license on request"
+      }
+    }
+  ],
+  "choose": [
+    "Choose Claude Managed Agents if you build on Claude and want Anthropic to run the loop and sandbox.",
+    "Choose Omnara if you need model choice, self-hosting or an Apache 2.0 base for agents inside your product.",
+    "Choose Multica if the goal is a team of coding agents working issues on your own machines."
+  ],
+  "faq": [
+    {
+      "question": "How much does Claude Managed Agents cost?",
+      "answer": "Anthropic charges $0.08 per session-hour while the session is running, plus model tokens. Anthropic's example of a one-hour Opus 5.5 session with 50,000 input and 15,000 output tokens comes to $0.58."
+    },
+    {
+      "question": "Is there an open-source alternative to Claude Managed Agents?",
+      "answer": "Yes. Omnara is Apache 2.0 and calls itself a self-hostable alternative. Multica is source-available under Apache 2.0 with extra conditions and manages coding agents instead."
+    },
+    {
+      "question": "Can I run Claude Managed Agents on my own infrastructure?",
+      "answer": "Anthropic documents self-hosted sandboxes, and a self-hosted Managed Agents service that lets you store session data yourself."
+    },
+    {
+      "question": "Does Omnara only work with Claude?",
+      "answer": "No. Its README lists OpenAI, Anthropic, OpenRouter, Amazon Bedrock, LiteLLM, Ollama and any compatible endpoint."
+    },
+    {
+      "question": "Is Managed Agents ready for regulated data?",
+      "answer": "Not for the hosted service. Anthropic says it is not Zero Data Retention or HIPAA BAA eligible, with an exception for the self-hosted service."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Claude Managed Agents",
+      "links": [
+        {
+          "title": "overview",
+          "url": "https://platform.claude.com/docs/en/managed-agents/overview"
+        },
+        {
+          "title": "pricing",
+          "url": "https://platform.claude.com/docs/en/about-claude/pricing"
+        }
+      ]
+    },
+    {
+      "name": "Omnara",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://www.omnara.com"
+        },
+        {
+          "title": "pricing",
+          "url": "https://www.omnara.com/pricing"
+        },
+        {
+          "title": "GitHub",
+          "url": "https://github.com/omnara-ai/omnara"
+        },
+        {
+          "title": "Show HN",
+          "url": "https://news.ycombinator.com/item?id=50183892"
+        }
+      ]
+    },
+    {
+      "name": "Multica",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://multica.ai"
+        },
+        {
+          "title": "GitHub",
+          "url": "https://github.com/multica-ai/multica"
+        },
+        {
+          "title": "license",
+          "url": "https://github.com/multica-ai/multica/blob/main/LICENSE"
+        },
+        {
+          "title": "docs",
+          "url": "https://multica.ai/docs/cloud-quickstart"
+        }
+      ]
+    },
+    {
+      "name": "viaSocket",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://viasocket.com"
+        },
+        {
+          "title": "features",
+          "url": "https://viasocket.com/features"
+        },
+        {
+          "title": "browser actions",
+          "url": "https://viasocket.com/features/browser-actions"
+        },
+        {
+          "title": "pricing",
+          "url": "https://viasocket.com/pricing"
+        }
+      ]
+    }
+  ],
+  "viasocket": {
+    "intro": "Agent runtimes run the agent loop; viaSocket gives the agent something to act on. It connects Claude Managed Agents, Omnara or a Multica-driven coding agent to 2,300+ apps through managed authentication, so the agent can read and write your business tools.",
+    "offers": [
+      "2,300+ app integrations with managed authentication (features).",
+      "AI agents and MCP access, so an agent can call your apps as tools.",
+      "Browser actions: agents can browse, click, fill in forms and read pages on sites with no API (browser actions).",
+      "Triggers, webhooks and schedules, with background execution, retries and execution replay.",
+      "Custom API requests, for endpoints without a ready-made action.",
+      "Free plan: 100K free tool calls and a $2 viaSocket Pass a month (pricing)."
+    ],
+    "build": [
+      "A support agent that reads a ticket, checks the order in Shopify and replies in the helpdesk.",
+      "An inbox agent that drafts replies in Gmail and logs the deal in a CRM.",
+      "A research agent that browses a portal with no API and saves results to a sheet."
+    ],
+    "url": "https://viasocket.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=data"
+  }
+}

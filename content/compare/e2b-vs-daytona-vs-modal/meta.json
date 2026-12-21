@@ -7,5 +7,21 @@
   "publishedAt": "2026-11-03",
   "category": "Compare",
   "h1": "E2B vs Daytona vs Modal: which sandbox for AI-generated code",
-  "readMinutes": 6
+  "readMinutes": 6,
+  "dateModified": "2026-12-21",
+  "type": "comparison",
+  "tools": [
+    {
+      "name": "E2B",
+      "url": "https://e2b.dev/"
+    },
+    {
+      "name": "Daytona",
+      "url": "https://www.daytona.io/"
+    },
+    {
+      "name": "Modal",
+      "url": "https://modal.com/"
+    }
+  ]
 }

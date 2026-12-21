@@ -1,0 +1,280 @@
+{
+  "schema": "viasocket-discovery/compare/v1",
+  "slug": "mem0-vs-zep-vs-letta",
+  "type": "comparison",
+  "title": "Mem0 vs Zep vs Letta: Agent Memory Compared",
+  "canonical": "https://viasocket.com/discovery/compare/mem0-vs-zep-vs-letta",
+  "llm_txt": "https://viasocket.com/discovery/compare/mem0-vs-zep-vs-letta/llm.txt",
+  "author": {
+    "id": 79503,
+    "name": "Jatin Kashiv",
+    "url": "https://viasocket.com/discovery/user/79503"
+  },
+  "published_at": "2026-11-02",
+  "verified_at": "2026-12-21",
+  "short_answer": "Mem0, Zep and Letta all give an AI agent memory, in different ways. Mem0 is a memory layer you add to an existing agent. Zep builds a graph that tracks how facts change over time. Letta is an agent runtime where the agent edits its own memory. Mem0 and Letta are Apache-2.0; Zep's open-source part is Graphiti.",
+  "tools": [
+    {
+      "id": "mem0",
+      "name": "Mem0",
+      "url": "https://mem0.ai/",
+      "facts": {
+        "What it is": "Memory layer for existing agents and apps",
+        "Free plan": "50,000 adds, 10,000 retrievals a month",
+        "Paid from": "Custom, through sales",
+        "Self-host": "Yes, Apache-2.0"
+      },
+      "best_for": "teams that want persistent per-user memory in an existing agent with minimal code changes."
+    },
+    {
+      "id": "zep",
+      "name": "Zep",
+      "url": "https://www.getzep.com/",
+      "facts": {
+        "What it is": "Managed context layer on a temporal graph",
+        "Free plan": "10,000 credits a month, 2 projects",
+        "Paid from": "$125 a month (Flex)",
+        "Self-host": "Graphiti only, Apache-2.0"
+      },
+      "best_for": "agents that must track how facts change over time and can carry a graph database."
+    },
+    {
+      "id": "letta",
+      "name": "Letta",
+      "url": "https://www.letta.com/",
+      "facts": {
+        "What it is": "Runtime for stateful agents that manage memory",
+        "Free plan": "3 stateful agents, bring your own keys",
+        "Paid from": "$20 a month (Pro, includes $20 in credits)",
+        "Self-host": "Yes, Apache-2.0"
+      },
+      "best_for": "long-running stateful agents built from scratch that should manage their own context."
+    }
+  ],
+  "features": [
+    {
+      "label": "Approach",
+      "values": {
+        "Mem0": "Memory layer added to your agent",
+        "Zep": "Temporal knowledge graph of facts",
+        "Letta": "Agent runtime with self-edited memory"
+      }
+    },
+    {
+      "label": "Storage",
+      "values": {
+        "Mem0": "Vector embeddings",
+        "Zep": "Graph nodes and edges",
+        "Letta": "Agent state in memory blocks"
+      }
+    },
+    {
+      "label": "Open source",
+      "values": {
+        "Mem0": "Apache-2.0 SDK and server",
+        "Zep": "Graphiti, Apache-2.0; Zep is managed",
+        "Letta": "Apache-2.0"
+      }
+    },
+    {
+      "label": "Self-host",
+      "values": {
+        "Mem0": "Yes, Docker server",
+        "Zep": "Graphiti only; Zep is cloud or BYOC",
+        "Letta": "Yes, letta server"
+      }
+    },
+    {
+      "label": "Time-aware facts",
+      "values": {
+        "Mem0": "Not a headline feature",
+        "Zep": "Yes, timestamps and supersession",
+        "Letta": "No temporal graph"
+      }
+    },
+    {
+      "label": "Fits an existing agent",
+      "values": {
+        "Mem0": "Yes, drop-in API",
+        "Zep": "Yes, via API",
+        "Letta": "Agent runs inside Letta"
+      }
+    },
+    {
+      "label": "Enterprise extras",
+      "values": {
+        "Mem0": "SSO, audit logs, on-prem",
+        "Zep": "SOC 2 Type II, HIPAA BAA, BYOC",
+        "Letta": "RBAC, SAML/OIDC SSO"
+      }
+    },
+    {
+      "label": "GitHub stars",
+      "values": {
+        "Mem0": "70.8k",
+        "Zep": "33.7k (Graphiti)",
+        "Letta": "25.8k"
+      }
+    }
+  ],
+  "pricing": [
+    {
+      "label": "Free",
+      "values": {
+        "Mem0": "Free. 50,000 adds, 10,000 retrievals (own LLM key)",
+        "Zep": "Free, $0. 10,000 credits, 2 projects",
+        "Letta": "Free, $0. 3 agents, bring your own keys"
+      }
+    },
+    {
+      "label": "Entry paid plan",
+      "values": {
+        "Mem0": "Custom, through sales",
+        "Zep": "Flex, $125 a month, 50,000 credits",
+        "Letta": "Pro, $20 a month, includes $20 in credits"
+      }
+    },
+    {
+      "label": "Rate that drives the bill",
+      "values": {
+        "Mem0": "Usage beyond limits billed, with a cap you set",
+        "Zep": "$25 per 10,000 extra credits (Flex)",
+        "Letta": "Model usage from credits; $0.00015 per second of server-side tool time"
+      }
+    },
+    {
+      "label": "Typical volume",
+      "values": {
+        "Mem0": "Not listed",
+        "Zep": "25,000 episodes of 640 bytes fit in Flex's 50,000 credits",
+        "Letta": "Up to 20 agents on Pro; usage beyond credits extra"
+      }
+    },
+    {
+      "label": "Enterprise",
+      "values": {
+        "Mem0": "Custom: SSO, audit logs, on-prem",
+        "Zep": "Custom: SOC 2 Type II, HIPAA BAA, BYOC",
+        "Letta": "Custom: RBAC, SAML/OIDC SSO"
+      }
+    }
+  ],
+  "choose": [
+    "Choose Mem0 to add memory to an agent you already have, with the least code and a large community.",
+    "Choose Zep if your agent has to reason about what was true when, and you can run or buy a graph.",
+    "Choose Letta if you are building a long-running agent and want it to manage its own context."
+  ],
+  "faq": [
+    {
+      "question": "What is the difference between Mem0 and Zep?",
+      "answer": "Mem0 stores memories as vector embeddings behind a small API. Zep stores facts in a temporal graph that records when each fact was true, which suits data that changes."
+    },
+    {
+      "question": "Is Letta the same as MemGPT?",
+      "answer": "Letta is the platform that grew out of MemGPT. Its agents edit their own memory blocks, and the open-source runtime is Apache-2.0."
+    },
+    {
+      "question": "Can I self-host Mem0, Zep or Letta?",
+      "answer": "Mem0 and Letta both offer self-hosting under Apache-2.0. For Zep, only Graphiti, its graph framework, is self-hosted; Zep itself is managed or runs in your cloud."
+    },
+    {
+      "question": "How much does agent memory cost?",
+      "answer": "Each has a free tier. Paid entry is $20 a month on Letta and $125 a month on Zep Flex. Mem0 lists no self-serve paid price, only a custom plan."
+    },
+    {
+      "question": "Can I compare them by benchmark score?",
+      "answer": "Not reliably. Mem0 says its managed platform scores 92.5 on LoCoMo and 94.4 on LongMemEval, but those are vendor-published and Mem0 notes the open-source SDK lacks some optimizations. Test finalists on your own conversations."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Mem0",
+      "links": [
+        {
+          "title": "pricing",
+          "url": "https://mem0.ai/pricing"
+        },
+        {
+          "title": "GitHub",
+          "url": "https://github.com/mem0ai/mem0"
+        }
+      ]
+    },
+    {
+      "name": "Zep",
+      "links": [
+        {
+          "title": "pricing",
+          "url": "https://www.getzep.com/pricing"
+        },
+        {
+          "title": "Graphiti on GitHub",
+          "url": "https://github.com/getzep/graphiti"
+        }
+      ]
+    },
+    {
+      "name": "Letta",
+      "links": [
+        {
+          "title": "pricing",
+          "url": "https://docs.letta.com/pricing"
+        },
+        {
+          "title": "GitHub",
+          "url": "https://github.com/letta-ai/letta"
+        },
+        {
+          "title": "forum comparison",
+          "url": "https://forum.letta.com/t/agent-memory-letta-vs-mem0-vs-zep-vs-cognee/88"
+        }
+      ]
+    },
+    {
+      "name": "Independent",
+      "links": [
+        {
+          "title": "Mem0 vs Letta vs Zep on DEV",
+          "url": "https://dev.to/plur9/mem0-vs-letta-vs-zep-which-should-you-use-for-agent-memory-1n8m"
+        }
+      ]
+    },
+    {
+      "name": "viaSocket",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://viasocket.com"
+        },
+        {
+          "title": "features",
+          "url": "https://viasocket.com/features"
+        },
+        {
+          "title": "browser actions",
+          "url": "https://viasocket.com/features/browser-actions"
+        },
+        {
+          "title": "pricing",
+          "url": "https://viasocket.com/pricing"
+        }
+      ]
+    }
+  ],
+  "viasocket": {
+    "intro": "A memory layer stores what an agent knows. viaSocket gives the agent apps to act in, so it can use remembered context to do work. They sit side by side, whichever memory layer you pick.",
+    "offers": [
+      "2,300+ app integrations as agent tools, with managed authentication (features).",
+      "Browser actions: your agent can browse, click, fill in forms and read pages on sites with no API (browser actions).",
+      "AI agents and MCP support for compatible AI clients.",
+      "Triggers, webhooks and schedules, with retries, execution replay and monitoring.",
+      "Free plan: 100K free tool calls a month plus a $2 viaSocket Pass for AI and built-in tools (pricing)."
+    ],
+    "build": [
+      "A support agent that recalls a customer's history, then updates the CRM and posts in Slack.",
+      "A sales assistant that remembers account context and drafts follow-ups in your email app.",
+      "An agent that reads a vendor portal with no API and saves what changed to a sheet."
+    ],
+    "url": "https://viasocket.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=data"
+  }
+}

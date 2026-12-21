@@ -5,7 +5,23 @@
   "authorId": 95758,
   "authorName": "Dhwanil Bhavsar",
   "publishedAt": "2026-11-11",
+  "dateModified": "2026-12-21",
   "category": "Compare",
   "h1": "Langfuse vs Helicone vs Braintrust: LLM observability and evals compared",
-  "readMinutes": 6
+  "readMinutes": 6,
+  "type": "comparison",
+  "tools": [
+    {
+      "name": "Langfuse",
+      "url": "https://langfuse.com/"
+    },
+    {
+      "name": "Helicone",
+      "url": "https://www.helicone.ai/"
+    },
+    {
+      "name": "Braintrust",
+      "url": "https://www.braintrust.dev/"
+    }
+  ]
 }

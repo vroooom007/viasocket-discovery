@@ -11,7 +11,7 @@
     "url": "https://viasocket.com/discovery/user/99440"
   },
   "published_at": "2026-11-30",
-  "verified_at": "2026-11-30",
+  "verified_at": "2026-12-21",
   "short_answer": "Conductor, Paradev (formerly Superset) and Vibe Kanban each give every coding agent its own workspace so several can run at once. Conductor is a Mac app that is joining Meta. Paradev is an MIT-licensed desktop app with mobile and paid cloud plans. Vibe Kanban is an Apache-2.0 kanban board now community maintained.",
   "tools": [
     {
@@ -20,7 +20,7 @@
       "url": "https://www.conductor.build/",
       "facts": {
         "What it is": "Mac app running agents in isolated workspaces",
-        "Agents": "Claude Code, Codex, Cursor, OpenCode",
+        "Agents": "Claude Code, Codex, Cursor, OpenCode, Muse Code, Antigravity",
         "Cloud": "Conductor Cloud is shutting down",
         "Status": "Joining Meta; app keeps working"
       },
@@ -63,7 +63,7 @@
     {
       "label": "Agents",
       "values": {
-        "Conductor": "Claude Code, Codex, Cursor, OpenCode",
+        "Conductor": "Claude Code, Codex, Cursor, OpenCode, Muse Code, Antigravity",
         "Paradev": "Claude Code, Codex, Gemini, Cursor, OpenCode, any CLI",
         "Vibe Kanban": "10+ incl. Claude Code, Codex, Gemini CLI, Amp"
       }
@@ -112,7 +112,7 @@
       "label": "Maintenance",
       "values": {
         "Conductor": "Joining Meta; still developed",
-        "Paradev": "Release 2.0.12 in late Nov",
+        "Paradev": "Release 2.0.21 in mid Dec",
         "Vibe Kanban": "Community maintained"
       }
     }
@@ -167,7 +167,7 @@
   "faq": [
     {
       "question": "What is the difference between Conductor and Paradev?",
-      "answer": "Conductor is a Mac app for Claude Code, Codex, Cursor and OpenCode. Paradev is an MIT-licensed desktop app for any CLI agent, with mobile apps and paid cloud plans."
+      "answer": "Conductor is a Mac app for Claude Code, Codex, Cursor, OpenCode, Muse Code and Antigravity. Paradev is an MIT-licensed desktop app for any CLI agent, with mobile apps and paid cloud plans."
     },
     {
       "question": "Is Paradev the same as Superset?",
@@ -287,7 +287,7 @@
       "Browser actions: agents can browse, click, fill in forms and read pages on sites with no API (browser actions).",
       "Managed authentication: users connect through each app's own consent screen.",
       "Triggers and webhooks: react to events, with retries and background execution handled.",
-      "Free plan: 100K tasks and 1,000 AI credits a month (pricing)."
+      "Free plan: 100K free tool calls and a $2 viaSocket Pass a month (pricing)."
     ],
     "build": [
       "A Claude Code agent run from any of these workspaces that posts its PR summary to Slack.",

@@ -5,11 +5,11 @@
   "authorId": 95758,
   "authorName": "Dhwanil Bhavsar",
   "publishedAt": "2026-12-01",
+  "dateModified": "2026-12-21",
   "category": "Compare",
   "h1": "Pomerado vs ApiTap vs unsurf vs site2cli: turning websites into APIs for agents",
   "readMinutes": 6,
   "type": "comparison",
-  "dateModified": "2026-12-01",
   "tools": [
     {
       "name": "Pomerado",

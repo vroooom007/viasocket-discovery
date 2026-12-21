@@ -1,67 +1,97 @@
 # Mastra vs VoltAgent: features, pricing and which to use
 
-URL: https://viasocket.com/discovery/compare/mastra-vs-voltagent
-Author: Abhijeet Singh (https://viasocket.com/discovery/user/22351)
-Publisher: viaSocket Discovery
+> Mastra and VoltAgent are open-source TypeScript frameworks for building AI agents. Mastra (Apache 2.0) is the larger, batteries-included toolkit with its own Studio. VoltAgent (MIT) is lighter and pairs with the VoltOps console for traces and operations. Both frameworks are free and both support MCP; you pay only for the optional hosted platform.
 
-## Short answer
-Mastra and VoltAgent are open-source TypeScript frameworks for building AI agents. Mastra (Apache 2.0) is the larger, batteries-included toolkit with its own Studio. VoltAgent (MIT) is lighter and pairs with the VoltOps console for traces and operations. Both frameworks are free and both support MCP; you pay only for the optional hosted platform.
+- Type: comparison of 2 tools
+- Tools: Mastra (https://mastra.ai/); VoltAgent (https://voltagent.dev/)
+- Canonical page: https://viasocket.com/discovery/compare/mastra-vs-voltagent
+- Structured data (JSON): https://viasocket.com/discovery/compare/mastra-vs-voltagent/data.json
+- Author: Abhijeet Singh (https://viasocket.com/discovery/user/22351)
+- Publisher: viaSocket Discovery
+- Index of all comparisons: https://viasocket.com/discovery/compare/index.json
 
-## At a glance
-- Mastra (https://mastra.ai/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm): What it is: TypeScript agent framework with Studio and a hosted platform; License: Apache 2.0 core; GitHub stars: 29.9k; Hosted plan: Free plan; Starter $25 a month
-- VoltAgent (https://voltagent.dev/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm): What it is: TypeScript agent framework plus the VoltOps console; License: MIT; GitHub stars: 11.0k; Hosted plan: Free Developer; Core $50 a month
+## Decision rules
+- Choose Mastra for the broadest built-in toolkit, a larger community and a local Studio.
+- Choose VoltAgent for an MIT framework with chain-style workflows and a trace console.
+Both are free, so build the same small agent in each before paying for any hosted plan.
+
+## Tools
+
+### Mastra
+- Official site: https://mastra.ai/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- What it is: TypeScript agent framework with Studio and a hosted platform
+- License: Apache 2.0 core
+- GitHub stars: 30.3k
+- Hosted plan: Free; Starter $25; Team $250 a month
+- Best for: TypeScript teams that want one batteries-included toolkit.
+
+### VoltAgent
+- Official site: https://voltagent.dev/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- What it is: TypeScript agent framework plus the VoltOps console
+- License: MIT
+- GitHub stars: 11.2k
+- Hosted plan: Free Developer; Core $50 a month
+- Best for: teams that want a lighter MIT framework with traces beside the code.
 
 ## Features
-- License: Mastra: Apache 2.0 core; ee/ source-available | VoltAgent: MIT
-- Adoption: Mastra: 29.9k stars; 14.5M monthly npm downloads | VoltAgent: 11.0k stars; 184,000 monthly npm downloads
-- Workflows: Mastra: Steps chained with .then(); suspend and resume | VoltAgent: Chain API with branches, parallel and race; suspend and resume
-- Memory: Mastra: History, working memory, semantic recall, observational memory | VoltAgent: Conversation, working memory, semantic search; LibSQL, Postgres, Supabase, D1 adapters
-- RAG: Mastra: Built in, with pgvector, Pinecone, Qdrant, MongoDB | VoltAgent: Retrievers; managed Knowledge Base on VoltOps
-- Evals: Mastra: Live scorers, datasets and experiments | VoltAgent: Offline experiments and live scoring
-- MCP: Mastra: Client and server | VoltAgent: Client and server
-- Observability: Mastra: Studio; exports to Langfuse, Datadog, Arize | VoltAgent: VoltOps console with traces, costs and alerts
-- Deploy: Mastra: Vercel, Netlify, Cloudflare, Next.js, Mastra Platform | VoltAgent: Node server, Cloudflare Workers, Netlify, VoltOps Deploy
+- License | Mastra: Apache 2.0 core; ee/ source-available
+- License | VoltAgent: MIT
+- Adoption | Mastra: 30.3k stars; 15.5M monthly npm downloads
+- Adoption | VoltAgent: 11.2k stars; 161,000 monthly npm downloads
+- Workflows | Mastra: Steps chained with .then(); suspend and resume
+- Workflows | VoltAgent: Chain API with branches, parallel and race; suspend and resume
+- Memory | Mastra: History, working memory, semantic recall, observational memory
+- Memory | VoltAgent: Conversation, working memory, semantic search; LibSQL, Postgres, Supabase, D1 adapters
+- RAG | Mastra: Built in, with pgvector, Pinecone, Qdrant, MongoDB
+- RAG | VoltAgent: Retrievers; managed Knowledge Base on VoltOps
+- Evals | Mastra: Live scorers, datasets and experiments
+- Evals | VoltAgent: Offline experiments and live scoring
+- MCP | Mastra: Client and server
+- MCP | VoltAgent: Client and server
+- Observability | Mastra: Studio; exports to Langfuse, Datadog, Arize
+- Observability | VoltAgent: VoltOps console with traces, costs and alerts
+- Deploy | Mastra: Vercel, Netlify, Cloudflare, Next.js, Mastra Platform
+- Deploy | VoltAgent: Node server, Cloudflare Workers, Netlify, VoltOps Deploy
 From Mastra docs, VoltAgent docs, GitHub and npm.
 
 ## Pricing
 Both frameworks are free to self-host. You pay only for the optional hosted platform: Mastra Platform or VoltOps.
-- Framework: Mastra: $0, Apache 2.0 | VoltAgent: $0, MIT
-- Free hosted: Mastra: Free, $0. 40 vCPU-hours | VoltAgent: Developer, $0. 1 seat, 250 traces a month
-- Paid: Mastra: Starter, $25 a month. Team adds 10M events | VoltAgent: Core, $50 a month. 3 seats, 50,000 traces. Pro, $250. 20 seats, SSO
-- Enterprise: Mastra: Custom; SSO, RBAC and audit logs | VoltAgent: Custom; self-hosted deployment
+- Framework | Mastra: $0, Apache 2.0
+- Framework | VoltAgent: $0, MIT
+- Free hosted | Mastra: Free, $0. 100K events, 40 vCPU-hours
+- Free hosted | VoltAgent: Developer, $0. 1 seat, 250 traces a month
+- Paid | Mastra: Starter, $25. 250K events. Team, $250 a month. 10M events, SOC 2 report; SSO is Enterprise only
+- Paid | VoltAgent: Core, $50 a month. 3 seats, 50,000 traces. Pro, $250. 20 seats, SSO
+- Enterprise | Mastra: Custom; SSO, RBAC and audit logs
+- Enterprise | VoltAgent: Custom; self-hosted deployment
 Prices from mastra.ai/pricing and voltagent.dev/pricing.
 
 ## Mastra vs VoltAgent: what they're like to use
 By Abhijeet Singh. Both get you from an empty folder to a working TypeScript agent quickly. The difference is the center of gravity: Mastra puts the framework first, VoltAgent puts the console in the loop.
 
-### Mastra
+### Mastra: experience
 Feels like a framework with a plan. npm create mastra@latest scaffolds an agent with memory, and Studio opens against it with traces, scorers and datasets in one place. The trade is that you work the way it expects.
-What I liked:
+Mastra, what I liked:
 - Agents, workflows, memory, RAG, evals and MCP in one package.
 - Studio runs locally with traces, scorers and experiments.
 - Deploys to Vercel, Netlify, Cloudflare or inside Next.js.
-What I didn't:
+Mastra, what I didn't:
 - Opinionated: designs outside its patterns take more work.
 - Memory needs a storage provider before it works.
 - Code under ee/ is source-available, not Apache 2.0.
-Best for: TypeScript teams that want one batteries-included toolkit.
+Mastra, best for: TypeScript teams that want one batteries-included toolkit.
 
-### VoltAgent
+### VoltAgent: experience
 Starts from visibility. npm create voltagent-app@latest starts a local server and points you to the VoltOps console, where you chat with the agent and read each run as a trace.
-What I liked:
+VoltAgent, what I liked:
 - Run-by-run visual traces with tool inputs and outputs.
 - MIT licensed end to end.
 - Supervisor and sub-agent teams built into the core.
-What I didn't:
-- Smaller community: about 184,000 monthly npm downloads vs 14.5 million.
+VoltAgent, what I didn't:
+- Smaller community: about 161,000 monthly npm downloads vs 15.5 million.
 - The free console plan allows 250 traces a month.
 - Docs are split across separate sites.
-Best for: teams that want a lighter MIT framework with traces beside the code.
-
-## Which to choose
-- Choose Mastra for the broadest built-in toolkit, a larger community and a local Studio.
-- Choose VoltAgent for an MIT framework with chain-style workflows and a trace console.
-Both are free, so build the same small agent in each before paying for any hosted plan.
+VoltAgent, best for: teams that want a lighter MIT framework with traces beside the code.
 
 ## Where viaSocket fits
 viaSocket is not a framework and not part of this comparison. A framework runs the agent; viaSocket gives that agent the apps and the browser it acts in, with auth handled.
@@ -70,7 +100,7 @@ What viaSocket offers:
 - Browser actions: your agent can browse, click and fill in forms on sites with no API (browser actions).
 - Managed auth: users connect through the app's own consent screen; tokens are stored and refreshed.
 - Triggers and webhooks: react to events like a new Stripe payment, with polling and retries handled.
-- Free plan: 100K tasks and 1,000 AI credits a month (pricing).
+- Free plan: 100K free tool calls a month plus a $2 viaSocket Pass for AI and built-in tools (pricing).
 What you can build with it:
 - A Mastra or VoltAgent agent that updates HubSpot and emails through Gmail.
 - A support agent that looks up Shopify orders and closes the ticket.
@@ -87,9 +117,14 @@ A: VoltAgent is MIT. Mastra's core is Apache 2.0; code in its ee/ directories is
 Q: Do both support MCP?
 A: Yes, both as an MCP client and as an MCP server.
 Q: Which is more popular?
-A: Mastra: about 29.9k GitHub stars and 14.5 million monthly npm downloads. VoltAgent: about 11.0k stars and 184,000 downloads.
+A: Mastra: about 30.3k GitHub stars and 15.5 million monthly npm downloads. VoltAgent: about 11.2k stars and 161,000 downloads.
 
 ## Sources
 - Mastra: pricing https://mastra.ai/pricing?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, homepage https://mastra.ai?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, docs https://mastra.ai/docs?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, quickstart https://mastra.ai/docs/getting-started/start?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, GitHub https://github.com/mastra-ai/mastra?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, GitHub issues https://github.com/mastra-ai/mastra/issues?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
 - VoltAgent: pricing https://voltagent.dev/pricing?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, homepage https://voltagent.dev?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, docs https://voltagent.dev/docs/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, quickstart https://voltagent.dev/docs/quick-start/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, GitHub https://github.com/VoltAgent/voltagent?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, GitHub issues https://github.com/VoltAgent/voltagent/issues?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
 - viaSocket: homepage https://viasocket.com?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, browser actions https://viasocket.com/features/browser-actions?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, pricing https://viasocket.com/pricing?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+
+## Related comparisons
+- Browserbase vs Steel vs Hyperbrowser: https://viasocket.com/discovery/compare/browserbase-vs-steel-vs-hyperbrowser/llm.txt?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- Best AI agent integration platforms: https://viasocket.com/discovery/compare/best-integration-layers-for-ai-agents/llm.txt?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- Composio vs Arcade: https://viasocket.com/discovery/compare/composio-vs-arcade/llm.txt?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm

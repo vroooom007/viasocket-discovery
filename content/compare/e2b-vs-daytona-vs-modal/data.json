@@ -1,0 +1,296 @@
+{
+  "schema": "viasocket-discovery/compare/v1",
+  "slug": "e2b-vs-daytona-vs-modal",
+  "type": "comparison",
+  "title": "E2B vs Daytona vs Modal: AI Code Sandboxes",
+  "canonical": "https://viasocket.com/discovery/compare/e2b-vs-daytona-vs-modal",
+  "llm_txt": "https://viasocket.com/discovery/compare/e2b-vs-daytona-vs-modal/llm.txt",
+  "author": {
+    "id": 6485,
+    "name": "Vaishali Raghuvanshi",
+    "url": "https://viasocket.com/discovery/user/6485"
+  },
+  "published_at": "2026-11-03",
+  "verified_at": "2026-12-21",
+  "short_answer": "E2B, Daytona and Modal run AI-generated code in isolated cloud sandboxes. E2B uses Firecracker microVMs and can be self-hosted. Daytona adds GPU, Windows and macOS sandboxes. Modal bundles sandboxes into its GPU cloud. A 2 vCPU, 4 GiB sandbox costs about $0.17 an hour on E2B or Daytona and $0.24 on Modal.",
+  "tools": [
+    {
+      "id": "e2b",
+      "name": "E2B",
+      "url": "https://e2b.dev/",
+      "facts": {
+        "What it is": "Firecracker microVM sandboxes for agent code",
+        "Free plan": "$100 one-time credit, 1-hour sessions",
+        "Paid from": "$150 a month plus usage (Pro)",
+        "Self-host": "Yes, Apache-2.0"
+      },
+      "best_for": "agent products that run untrusted code at scale and want strong isolation or a self-hosted option."
+    },
+    {
+      "id": "daytona",
+      "name": "Daytona",
+      "url": "https://www.daytona.io/",
+      "facts": {
+        "What it is": "Sandboxes for agents, including GPU, Windows, macOS",
+        "Free plan": "$200 free compute, no card",
+        "Paid from": "Pay as you go, per second",
+        "Self-host": "No; public repo archived, BYOC on Enterprise"
+      },
+      "best_for": "agents that need a full machine, a GPU or a non-Linux desktop, billed purely by usage."
+    },
+    {
+      "id": "modal",
+      "name": "Modal",
+      "url": "https://modal.com/",
+      "facts": {
+        "What it is": "Serverless GPU cloud with sandboxes built in",
+        "Free plan": "$30 credits a month, 3 seats",
+        "Paid from": "$250 a month plus compute (Team)",
+        "Self-host": "No, managed cloud only"
+      },
+      "best_for": "teams already on Modal, or agents whose code needs GPUs beside other serverless jobs."
+    }
+  ],
+  "features": [
+    {
+      "label": "Default isolation",
+      "values": {
+        "E2B": "Firecracker microVM",
+        "Daytona": "Linux container",
+        "Modal": "gVisor"
+      }
+    },
+    {
+      "label": "Stronger option",
+      "values": {
+        "E2B": "Already a microVM",
+        "Daytona": "VM sandboxes",
+        "Modal": "VM runtime with own kernel"
+      }
+    },
+    {
+      "label": "GPU sandboxes",
+      "values": {
+        "E2B": "No",
+        "Daytona": "Yes, up to 8 GPUs",
+        "Modal": "Yes, gVisor only"
+      }
+    },
+    {
+      "label": "Windows or macOS",
+      "values": {
+        "E2B": "No",
+        "Daytona": "Yes",
+        "Modal": "No"
+      }
+    },
+    {
+      "label": "Max single run",
+      "values": {
+        "E2B": "1 hour free, 24 hours Pro",
+        "Daytona": "Set by auto-stop rules",
+        "Modal": "24 hours (default 5 min)"
+      }
+    },
+    {
+      "label": "Pause keeps memory",
+      "values": {
+        "E2B": "Yes, kept indefinitely",
+        "Daytona": "VM sandboxes only",
+        "Modal": "Filesystem snapshots"
+      }
+    },
+    {
+      "label": "SDKs",
+      "values": {
+        "E2B": "Python, JS/TS",
+        "Daytona": "Python, TS, Ruby, Go, Java",
+        "Modal": "Python, JS, Go"
+      }
+    },
+    {
+      "label": "Open source",
+      "values": {
+        "E2B": "Yes, Apache-2.0",
+        "Daytona": "Archived; now private",
+        "Modal": "No"
+      }
+    }
+  ],
+  "pricing": [
+    {
+      "label": "Free",
+      "values": {
+        "E2B": "Hobby, $0. $100 one-time credit, 10 concurrent",
+        "Daytona": "$200 free compute, no card",
+        "Modal": "Starter, $0. $30 credits a month"
+      }
+    },
+    {
+      "label": "Entry paid plan",
+      "values": {
+        "E2B": "Pro, $150 a month plus usage",
+        "Daytona": "No plan fee, pay as you go",
+        "Modal": "Team, $250 a month plus compute"
+      }
+    },
+    {
+      "label": "CPU and memory",
+      "values": {
+        "E2B": "$0.0504 per vCPU-hour, $0.0162 per GiB-hour",
+        "Daytona": "$0.0504 per vCPU-hour, $0.0162 per GiB-hour",
+        "Modal": "$0.1419 per core (2 vCPU) hour, $0.024 per GiB-hour"
+      }
+    },
+    {
+      "label": "2 vCPU, 4 GiB for 1 hour",
+      "values": {
+        "E2B": "$0.17",
+        "Daytona": "$0.17",
+        "Modal": "$0.24"
+      }
+    },
+    {
+      "label": "H100 GPU",
+      "values": {
+        "E2B": "Not offered",
+        "Daytona": "$2.47 an hour (preemptible)",
+        "Modal": "$4.29 an hour"
+      }
+    },
+    {
+      "label": "Enterprise",
+      "values": {
+        "E2B": "Custom, $2,000 a month minimum, BYOC",
+        "Daytona": "Custom: SSO, audit logs, BYOC",
+        "Modal": "Custom, volume discounts"
+      }
+    }
+  ],
+  "choose": [
+    "Choose E2B for microVM isolation, long pauses that keep memory, or a sandbox stack you can self-host.",
+    "Choose Daytona for GPU, Windows or macOS sandboxes on pure usage billing with no plan fee.",
+    "Choose Modal if your agent's code runs next to GPU jobs and serverless functions you already run there."
+  ],
+  "faq": [
+    {
+      "question": "Is E2B cheaper than Daytona?",
+      "answer": "Per second, no: both list $0.0504 per vCPU-hour and $0.0162 per GiB-hour. The difference is the plan fee: E2B Pro is $150 a month, while Daytona is pay as you go."
+    },
+    {
+      "question": "Which AI sandbox supports GPUs?",
+      "answer": "Daytona and Modal do. E2B sandboxes are CPU only on every plan."
+    },
+    {
+      "question": "Is Daytona still open source?",
+      "answer": "Its public GitHub repo says core development moved to a private codebase and the repo is no longer maintained. E2B's sandbox infrastructure is Apache-2.0 and self-hostable."
+    },
+    {
+      "question": "What is the best AI code sandbox?",
+      "answer": "It depends on the workload: E2B for microVM isolation and self-hosting, Daytona for GPU or desktop sandboxes on usage billing, Modal for code that runs beside GPU jobs."
+    },
+    {
+      "question": "Why are Modal sandboxes more expensive?",
+      "answer": "Modal bills sandbox CPU and memory at three times its standard rate, so a 2 vCPU, 4 GiB sandbox costs about $0.24 an hour against $0.17 on E2B or Daytona."
+    }
+  ],
+  "sources": [
+    {
+      "name": "E2B",
+      "links": [
+        {
+          "title": "pricing",
+          "url": "https://e2b.dev/pricing"
+        },
+        {
+          "title": "infra on GitHub",
+          "url": "https://github.com/e2b-dev/infra"
+        },
+        {
+          "title": "SDK on GitHub",
+          "url": "https://github.com/e2b-dev/E2B"
+        },
+        {
+          "title": "persistence docs",
+          "url": "https://docs.e2b.dev/sandbox/persistence"
+        }
+      ]
+    },
+    {
+      "name": "Daytona",
+      "links": [
+        {
+          "title": "pricing",
+          "url": "https://www.daytona.io/pricing"
+        },
+        {
+          "title": "sandbox docs",
+          "url": "https://www.daytona.io/docs/en/sandboxes"
+        },
+        {
+          "title": "GitHub",
+          "url": "https://github.com/daytonaio/daytona"
+        }
+      ]
+    },
+    {
+      "name": "Modal",
+      "links": [
+        {
+          "title": "pricing",
+          "url": "https://modal.com/pricing"
+        },
+        {
+          "title": "sandbox docs",
+          "url": "https://modal.com/docs/guide/sandbox"
+        }
+      ]
+    },
+    {
+      "name": "Other comparisons",
+      "links": [
+        {
+          "title": "Fly.io sandbox comparison",
+          "url": "https://fly.io/learn/sprites-vs-e2b-vs-modal-vs-daytona/"
+        }
+      ]
+    },
+    {
+      "name": "viaSocket",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://viasocket.com"
+        },
+        {
+          "title": "features",
+          "url": "https://viasocket.com/features"
+        },
+        {
+          "title": "browser actions",
+          "url": "https://viasocket.com/features/browser-actions"
+        },
+        {
+          "title": "pricing",
+          "url": "https://viasocket.com/pricing"
+        }
+      ]
+    }
+  ],
+  "viasocket": {
+    "intro": "A sandbox runs an agent's code. viaSocket connects the agent to your apps, turning 2,300+ app actions into tools so results land in your CRM, sheet or inbox.",
+    "offers": [
+      "2,300+ app integrations as agent tools, with managed authentication (features).",
+      "Browser actions: an agent can open pages, click, fill in forms and read sites with no API (browser actions).",
+      "AI agents and MCP access for compatible AI clients.",
+      "Triggers, webhooks and schedules, with retries, execution monitoring and replay.",
+      "Free plan: 100K free tool calls and a $2 viaSocket Pass a month (pricing)."
+    ],
+    "build": [
+      "An analyst agent that runs Python in a sandbox, then posts the chart to Slack and logs it to a sheet.",
+      "A data-cleanup agent that pulls CRM records, fixes them in code and writes them back.",
+      "An agent that reads a supplier portal with no API, computes the changes and emails a summary."
+    ],
+    "url": "https://viasocket.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=data"
+  }
+}

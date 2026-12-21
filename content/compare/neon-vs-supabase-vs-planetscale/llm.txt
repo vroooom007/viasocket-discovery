@@ -1,81 +1,129 @@
 # Neon vs Supabase vs PlanetScale: managed databases compared
 
-URL: https://viasocket.com/discovery/compare/neon-vs-supabase-vs-planetscale
-Author: Yashraj Sharma (https://viasocket.com/discovery/user/99440)
-Publisher: viaSocket Discovery
+> Neon vs Supabase vs PlanetScale comes down to scope and billing: Neon is usage-billed serverless Postgres with a free plan and scale to zero, Supabase bundles auth, storage and realtime from $25 per month, and PlanetScale starts at $15 per month with no free plan listed.
 
-## Short answer
-Neon vs Supabase vs PlanetScale comes down to scope and billing: Neon is usage-billed serverless Postgres with a free plan and scale to zero, Supabase bundles auth, storage and realtime from $25 per month, and PlanetScale starts at $15 per month with no free plan listed.
+- Type: comparison of 3 tools
+- Tools: Neon (https://neon.com/); Supabase (https://supabase.com/); PlanetScale (https://planetscale.com/)
+- Canonical page: https://viasocket.com/discovery/compare/neon-vs-supabase-vs-planetscale
+- Structured data (JSON): https://viasocket.com/discovery/compare/neon-vs-supabase-vs-planetscale/data.json
+- Author: Yashraj Sharma (https://viasocket.com/discovery/user/99440)
+- Publisher: viaSocket Discovery
+- Index of all comparisons: https://viasocket.com/discovery/compare/index.json
 
-## At a glance
-- Neon (https://neon.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm): What it is: Serverless Postgres with branching; Free plan: $0, 100 CU-hours per project; Paid from: Usage only, no minimum; License: Apache-2.0
-- Supabase (https://supabase.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm): What it is: Postgres plus auth, storage and realtime; Free plan: $0, 500 MB, 2 projects; Paid from: $25 per month (Pro); License: Apache-2.0
-- PlanetScale (https://planetscale.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm): What it is: Managed Postgres and Vitess MySQL; Free plan: None listed; Paid from: $15 per month (Postgres HA); License: Vitess: Apache-2.0
-
-## Features
-- Engine: Neon: Postgres | Supabase: Postgres | PlanetScale: Postgres, or MySQL on Vitess
-- Branching: Neon: Yes, 10 per project on Free | Supabase: Beta, paid plans | PlanetScale: Yes, on both engines
-- Scale to zero: Neon: Yes, after 5 min on Free | Supabase: No; Free pauses after 1 week idle | PlanetScale: None listed
-- Built-in extras: Neon: Auth, 60k MAU on Free | Supabase: Auth, storage, realtime, functions | PlanetScale: Query Insights
-- MCP server: Neon: Hosted, OAuth or API key | Supabase: Hosted, read-only mode | PlanetScale: Hosted, OAuth or tokens
-- Open source: Neon: Apache-2.0, 23,397 stars | Supabase: Apache-2.0, 115,411 stars | PlanetScale: Vitess Apache-2.0, 21,434 stars
-- Self-host: Neon: Source on GitHub | Supabase: Docker Compose, one project | PlanetScale: Vitess is open source
-From Neon pricing and MCP docs, Supabase pricing, branching docs, MCP docs and self-hosting docs, and PlanetScale pricing and MCP docs.
-
-## Pricing
-The three bill differently: Neon by compute hour and storage, Supabase by plan plus add-ons, PlanetScale by cluster size. The monthly row assumes one small always-on app with about 10 GB of data.
-- Free: Neon: $0, 100 CU-hours, 1 GB per project | Supabase: $0, 500 MB, 2 projects | PlanetScale: None listed
-- Entry paid: Neon: Pay as you go, no minimum | Supabase: $25 per month (Pro) | PlanetScale: $15 per month (Postgres PS-5, HA)
-- Unit rates: Neon: $0.106 per CU-hour, $0.35 per GB | Supabase: $0.125 per extra GB disk, $0.09 per GB egress | PlanetScale: Per cluster size
-- Small app, per month: Neon: About $22.85 (Launch, 0.25 CU, 10 GB) | Supabase: About $25.25 (Pro, Micro, 10 GB) | PlanetScale: From $15 compute
-- Higher tier: Neon: Scale: $0.222 per CU-hour | Supabase: Team from $599 per month | PlanetScale: Larger clusters, priced per size
-From the vendor pricing pages. Arithmetic: Neon Launch 0.25 CU x 730 hours x $0.106 = $19.35, plus 10 GB x $0.35 = $3.50, total $22.85, lower with scale to zero. Supabase Pro $25, with the $10 monthly credit covering one Micro instance, plus 2 GB over the 8 GB included x $0.125 = $0.25, total $25.25. PlanetScale PS-5 is $15 for compute, with storage billed separately.
-
-## Neon vs Supabase vs PlanetScale: what they're like to use
-By Yashraj Sharma. These three differ in scope. Neon is a database, Supabase is a backend, and PlanetScale is a production database with a free-tier gap.
-
-### Neon
-Neon is the most database-focused of the three. Branching and scale to zero make it a good fit for previews and bursty apps.
-What I liked:
-- Branching is built in, with 10 branches per project on Free.
-- Scale to zero keeps idle databases close to free.
-- Hosted MCP server with OAuth or API key sign-in.
-What I didn't:
-- Compute is billed in CU-hours, not a flat fee.
-- Free storage is 1 GB per project and 20 GB per account.
-- Free compute is capped at 100 CU-hours per project.
-Best for: teams that want plain Postgres with branches and pay-for-what-you-use billing.
-
-### Supabase
-Supabase is a backend in a box. You get Auth, file storage, Realtime and Edge Functions on top of Postgres, which speeds up a first build. The trade is a flat plan fee.
-What I liked:
-- One project covers database, auth, storage and realtime.
-- Plain Postgres underneath, so leaving is possible.
-- Open source, with Docker Compose self-hosting.
-What I didn't:
-- Free projects pause after a week of inactivity.
-- Branching is in beta and needs a paid plan.
-- Self-hosting drops branching and managed backups.
-Best for: builders who want auth, storage and a database from one vendor.
-
-### PlanetScale
-PlanetScale is the production-first option. It has no free tier, but it adds query insights, branching on both engines and MySQL on Vitess from $39 per month.
-What I liked:
-- Postgres from $15 per month as a three-node HA cluster.
-- Insights tab shows query performance.
-- Branching on both Postgres and MySQL.
-What I didn't:
-- No free plan to prototype on.
-- Horizontal write scaling for Postgres is not available yet.
-- No scale to zero listed.
-Best for: teams moving a production database that value uptime and query visibility.
-
-## Which to choose
+## Decision rules
 - Choose Neon if you want plain Postgres, branching and a bill that falls when the app is idle.
 - Choose Supabase if you want auth, storage and realtime without wiring other services.
 - Choose PlanetScale if you are running production and want HA from $15 plus query insights.
 - Need MySQL? Only PlanetScale runs it, on Vitess. Neon and Supabase are Postgres only.
 Start on a free plan where one exists, and move once your data size is known. Running background jobs next to the database? See Trigger.dev vs Inngest vs Temporal.
+
+## Tools
+
+### Neon
+- Official site: https://neon.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- What it is: Serverless Postgres with branching
+- Free plan: $0, 100 CU-hours per project
+- Paid from: Usage only, no minimum
+- License: Apache-2.0
+- Best for: teams that want plain Postgres with branches and pay-for-what-you-use billing.
+
+### Supabase
+- Official site: https://supabase.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- What it is: Postgres plus auth, storage and realtime
+- Free plan: $0, 500 MB, 2 projects
+- Paid from: $25 per month (Pro)
+- License: Apache-2.0
+- Best for: builders who want auth, storage and a database from one vendor.
+
+### PlanetScale
+- Official site: https://planetscale.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- What it is: Managed Postgres and Vitess MySQL
+- Free plan: None listed
+- Paid from: $15 per month (Postgres HA)
+- License: Vitess: Apache-2.0
+- Best for: teams moving a production database that value uptime and query visibility.
+
+## Features
+- Engine | Neon: Postgres
+- Engine | Supabase: Postgres
+- Engine | PlanetScale: Postgres, or MySQL on Vitess
+- Branching | Neon: Yes, 10 per project on Free
+- Branching | Supabase: Beta, paid plans
+- Branching | PlanetScale: Yes, on both engines
+- Scale to zero | Neon: Yes, after 5 min on Free
+- Scale to zero | Supabase: No; Free pauses after 1 week idle
+- Scale to zero | PlanetScale: None listed
+- Built-in extras | Neon: Auth, 60k MAU on Free
+- Built-in extras | Supabase: Auth, storage, realtime, functions
+- Built-in extras | PlanetScale: Query Insights
+- MCP server | Neon: Hosted, OAuth or API key
+- MCP server | Supabase: Hosted, read-only mode
+- MCP server | PlanetScale: Hosted, OAuth or tokens
+- Open source | Neon: Apache-2.0, 23,537 stars
+- Open source | Supabase: Apache-2.0, 116,248 stars
+- Open source | PlanetScale: Vitess Apache-2.0, 21,456 stars
+- Self-host | Neon: Source on GitHub
+- Self-host | Supabase: Docker Compose, one project
+- Self-host | PlanetScale: Vitess is open source
+From Neon pricing and MCP docs, Supabase pricing, branching docs, MCP docs and self-hosting docs, and PlanetScale pricing and MCP docs.
+
+## Pricing
+The three bill differently: Neon by compute hour and storage, Supabase by plan plus add-ons, PlanetScale by cluster size. The monthly row assumes one small always-on app with about 10 GB of data.
+- Free | Neon: $0, 100 CU-hours, 1 GB per project
+- Free | Supabase: $0, 500 MB, 2 projects
+- Free | PlanetScale: None listed
+- Entry paid | Neon: Pay as you go, no minimum
+- Entry paid | Supabase: $25 per month (Pro)
+- Entry paid | PlanetScale: $15 per month (Postgres PS-5, HA)
+- Unit rates | Neon: $0.106 per CU-hour, $0.35 per GB
+- Unit rates | Supabase: $0.125 per extra GB disk, $0.09 per GB egress
+- Unit rates | PlanetScale: Per cluster size
+- Small app, per month | Neon: About $22.85 (Launch, 0.25 CU, 10 GB)
+- Small app, per month | Supabase: About $25.25 (Pro, Micro, 10 GB)
+- Small app, per month | PlanetScale: From $15 compute
+- Higher tier | Neon: Scale: $0.222 per CU-hour
+- Higher tier | Supabase: Team from $599 per month
+- Higher tier | PlanetScale: Larger clusters, priced per size
+From the vendor pricing pages. Arithmetic: Neon Launch 0.25 CU x 730 hours x $0.106 = $19.35, plus 10 GB x $0.35 = $3.50, total $22.85, lower with scale to zero. Supabase Pro $25, with the $10 monthly credit covering one Micro instance, plus 2 GB over the 8 GB included x $0.125 = $0.25, total $25.25. PlanetScale PS-5 is $15 for compute, with storage billed separately.
+
+## Neon vs Supabase vs PlanetScale: what they're like to use
+By Yashraj Sharma. These three differ in scope. Neon is a database, Supabase is a backend, and PlanetScale is a production database with a free-tier gap.
+
+### Neon: experience
+Neon is the most database-focused of the three. Branching and scale to zero make it a good fit for previews and bursty apps.
+Neon, what I liked:
+- Branching is built in, with 10 branches per project on Free.
+- Scale to zero keeps idle databases close to free.
+- Hosted MCP server with OAuth or API key sign-in.
+Neon, what I didn't:
+- Compute is billed in CU-hours, not a flat fee.
+- Free storage is 1 GB per project, across up to 100 projects.
+- Free compute is capped at 100 CU-hours per project.
+Neon, best for: teams that want plain Postgres with branches and pay-for-what-you-use billing.
+
+### Supabase: experience
+Supabase is a backend in a box. You get Auth, file storage, Realtime and Edge Functions on top of Postgres, which speeds up a first build. The trade is a flat plan fee.
+Supabase, what I liked:
+- One project covers database, auth, storage and realtime.
+- Plain Postgres underneath, so leaving is possible.
+- Open source, with Docker Compose self-hosting.
+Supabase, what I didn't:
+- Free projects pause after a week of inactivity.
+- Branching is in beta and needs a paid plan.
+- Self-hosting drops branching and managed backups.
+Supabase, best for: builders who want auth, storage and a database from one vendor.
+
+### PlanetScale: experience
+PlanetScale is the production-first option. It has no free tier, but it adds query insights, branching on both engines and MySQL on Vitess from $39 per month.
+PlanetScale, what I liked:
+- Postgres from $15 per month as a three-node HA cluster.
+- Insights tab shows query performance.
+- Branching on both Postgres and MySQL.
+PlanetScale, what I didn't:
+- No free plan to prototype on.
+- Horizontal write scaling for Postgres is not available yet.
+- No scale to zero listed.
+PlanetScale, best for: teams moving a production database that value uptime and query visibility.
 
 ## Where viaSocket fits
 Neon, Supabase and PlanetScale host your database. viaSocket sits next to it and moves data between that database and the rest of your stack, so a new row can trigger work in your apps and agents can act on the result. For agent setups, see best integration layers for AI agents.
@@ -85,7 +133,7 @@ What viaSocket offers:
 - AI agents and MCP access, so an agent can call your apps as tools.
 - Browser actions: agents can browse, click, fill in forms and read pages on sites with no API (browser actions).
 - Custom API requests, for endpoints without a ready-made action.
-- Free plan: 100K tasks and 1,000 AI credits a month (pricing).
+- Free plan: 100K free tool calls and a $2 viaSocket Pass a month (pricing).
 What you can build with it:
 - A new signup row fires a webhook that creates the contact in your CRM and posts to Slack.
 - A failed payment record opens a ticket and drafts the follow-up email.
@@ -112,3 +160,8 @@ A: All three offer it. Neon includes branches on its free plan, Supabase's branc
 - Supabase: homepage https://supabase.com?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, pricing https://supabase.com/pricing?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, branching https://supabase.com/docs/guides/platform/branching?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
 - PlanetScale: homepage https://planetscale.com?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, pricing https://planetscale.com/pricing?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, Postgres docs https://planetscale.com/docs/postgres?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
 - viaSocket: homepage https://viasocket.com?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, features https://viasocket.com/features?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, browser actions https://viasocket.com/features/browser-actions?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, pricing https://viasocket.com/pricing?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+
+## Related comparisons
+- Twenty vs Attio vs Folk: https://viasocket.com/discovery/compare/twenty-vs-attio-vs-folk/llm.txt?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- Trigger.dev vs Inngest vs Temporal: https://viasocket.com/discovery/compare/trigger-dev-vs-inngest-vs-temporal/llm.txt?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- Best integration layers for AI agents: https://viasocket.com/discovery/compare/best-integration-layers-for-ai-agents/llm.txt?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm

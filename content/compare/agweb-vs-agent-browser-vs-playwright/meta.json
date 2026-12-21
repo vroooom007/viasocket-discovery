@@ -5,7 +5,23 @@
   "authorId": 6485,
   "authorName": "Vaishali Raghuvanshi",
   "publishedAt": "2026-11-17",
+  "dateModified": "2026-12-21",
   "category": "Compare",
   "h1": "agweb vs agent-browser vs Playwright: which browser should your coding agent drive?",
-  "readMinutes": 6
+  "readMinutes": 6,
+  "type": "comparison",
+  "tools": [
+    {
+      "name": "agweb",
+      "url": "https://github.com/paul-nameless/agweb"
+    },
+    {
+      "name": "agent-browser",
+      "url": "https://github.com/vercel-labs/agent-browser"
+    },
+    {
+      "name": "Playwright CLI and MCP",
+      "url": "https://github.com/microsoft/playwright-cli"
+    }
+  ]
 }

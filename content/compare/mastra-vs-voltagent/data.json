@@ -1,0 +1,256 @@
+{
+  "schema": "viasocket-discovery/compare/v1",
+  "slug": "mastra-vs-voltagent",
+  "type": "comparison",
+  "title": "Mastra vs VoltAgent: Features, Pricing",
+  "canonical": "https://viasocket.com/discovery/compare/mastra-vs-voltagent",
+  "llm_txt": "https://viasocket.com/discovery/compare/mastra-vs-voltagent/llm.txt",
+  "author": {
+    "id": 22351,
+    "name": "Abhijeet Singh",
+    "url": "https://viasocket.com/discovery/user/22351"
+  },
+  "published_at": "2026-10-30",
+  "verified_at": "2026-12-21",
+  "short_answer": "Mastra and VoltAgent are open-source TypeScript frameworks for building AI agents. Mastra (Apache 2.0) is the larger, batteries-included toolkit with its own Studio. VoltAgent (MIT) is lighter and pairs with the VoltOps console for traces and operations. Both frameworks are free and both support MCP; you pay only for the optional hosted platform.",
+  "tools": [
+    {
+      "id": "mastra",
+      "name": "Mastra",
+      "url": "https://mastra.ai/",
+      "facts": {
+        "What it is": "TypeScript agent framework with Studio and a hosted platform",
+        "License": "Apache 2.0 core",
+        "GitHub stars": "30.3k",
+        "Hosted plan": "Free; Starter $25; Team $250 a month"
+      },
+      "best_for": "TypeScript teams that want one batteries-included toolkit."
+    },
+    {
+      "id": "voltagent",
+      "name": "VoltAgent",
+      "url": "https://voltagent.dev/",
+      "facts": {
+        "What it is": "TypeScript agent framework plus the VoltOps console",
+        "License": "MIT",
+        "GitHub stars": "11.2k",
+        "Hosted plan": "Free Developer; Core $50 a month"
+      },
+      "best_for": "teams that want a lighter MIT framework with traces beside the code."
+    }
+  ],
+  "features": [
+    {
+      "label": "License",
+      "values": {
+        "Mastra": "Apache 2.0 core; ee/ source-available",
+        "VoltAgent": "MIT"
+      }
+    },
+    {
+      "label": "Adoption",
+      "values": {
+        "Mastra": "30.3k stars; 15.5M monthly npm downloads",
+        "VoltAgent": "11.2k stars; 161,000 monthly npm downloads"
+      }
+    },
+    {
+      "label": "Workflows",
+      "values": {
+        "Mastra": "Steps chained with .then(); suspend and resume",
+        "VoltAgent": "Chain API with branches, parallel and race; suspend and resume"
+      }
+    },
+    {
+      "label": "Memory",
+      "values": {
+        "Mastra": "History, working memory, semantic recall, observational memory",
+        "VoltAgent": "Conversation, working memory, semantic search; LibSQL, Postgres, Supabase, D1 adapters"
+      }
+    },
+    {
+      "label": "RAG",
+      "values": {
+        "Mastra": "Built in, with pgvector, Pinecone, Qdrant, MongoDB",
+        "VoltAgent": "Retrievers; managed Knowledge Base on VoltOps"
+      }
+    },
+    {
+      "label": "Evals",
+      "values": {
+        "Mastra": "Live scorers, datasets and experiments",
+        "VoltAgent": "Offline experiments and live scoring"
+      }
+    },
+    {
+      "label": "MCP",
+      "values": {
+        "Mastra": "Client and server",
+        "VoltAgent": "Client and server"
+      }
+    },
+    {
+      "label": "Observability",
+      "values": {
+        "Mastra": "Studio; exports to Langfuse, Datadog, Arize",
+        "VoltAgent": "VoltOps console with traces, costs and alerts"
+      }
+    },
+    {
+      "label": "Deploy",
+      "values": {
+        "Mastra": "Vercel, Netlify, Cloudflare, Next.js, Mastra Platform",
+        "VoltAgent": "Node server, Cloudflare Workers, Netlify, VoltOps Deploy"
+      }
+    }
+  ],
+  "pricing": [
+    {
+      "label": "Framework",
+      "values": {
+        "Mastra": "$0, Apache 2.0",
+        "VoltAgent": "$0, MIT"
+      }
+    },
+    {
+      "label": "Free hosted",
+      "values": {
+        "Mastra": "Free, $0. 100K events, 40 vCPU-hours",
+        "VoltAgent": "Developer, $0. 1 seat, 250 traces a month"
+      }
+    },
+    {
+      "label": "Paid",
+      "values": {
+        "Mastra": "Starter, $25. 250K events. Team, $250 a month. 10M events, SOC 2 report; SSO is Enterprise only",
+        "VoltAgent": "Core, $50 a month. 3 seats, 50,000 traces. Pro, $250. 20 seats, SSO"
+      }
+    },
+    {
+      "label": "Enterprise",
+      "values": {
+        "Mastra": "Custom; SSO, RBAC and audit logs",
+        "VoltAgent": "Custom; self-hosted deployment"
+      }
+    }
+  ],
+  "choose": [
+    "Choose Mastra for the broadest built-in toolkit, a larger community and a local Studio.",
+    "Choose VoltAgent for an MIT framework with chain-style workflows and a trace console."
+  ],
+  "faq": [
+    {
+      "question": "What is the difference between Mastra and VoltAgent?",
+      "answer": "Both are open-source TypeScript agent frameworks. Mastra is the larger, batteries-included toolkit with its own Studio. VoltAgent is lighter and pairs with the VoltOps console for traces and operations."
+    },
+    {
+      "question": "Are Mastra and VoltAgent free?",
+      "answer": "Yes. Both frameworks are free to self-host. The hosted platforms have free plans: Mastra Free and VoltOps Developer."
+    },
+    {
+      "question": "Are they open source?",
+      "answer": "VoltAgent is MIT. Mastra's core is Apache 2.0; code in its ee/ directories is source-available."
+    },
+    {
+      "question": "Do both support MCP?",
+      "answer": "Yes, both as an MCP client and as an MCP server."
+    },
+    {
+      "question": "Which is more popular?",
+      "answer": "Mastra: about 30.3k GitHub stars and 15.5 million monthly npm downloads. VoltAgent: about 11.2k stars and 161,000 downloads."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Mastra",
+      "links": [
+        {
+          "title": "pricing",
+          "url": "https://mastra.ai/pricing"
+        },
+        {
+          "title": "homepage",
+          "url": "https://mastra.ai"
+        },
+        {
+          "title": "docs",
+          "url": "https://mastra.ai/docs"
+        },
+        {
+          "title": "quickstart",
+          "url": "https://mastra.ai/docs/getting-started/start"
+        },
+        {
+          "title": "GitHub",
+          "url": "https://github.com/mastra-ai/mastra"
+        },
+        {
+          "title": "GitHub issues",
+          "url": "https://github.com/mastra-ai/mastra/issues"
+        }
+      ]
+    },
+    {
+      "name": "VoltAgent",
+      "links": [
+        {
+          "title": "pricing",
+          "url": "https://voltagent.dev/pricing"
+        },
+        {
+          "title": "homepage",
+          "url": "https://voltagent.dev"
+        },
+        {
+          "title": "docs",
+          "url": "https://voltagent.dev/docs/"
+        },
+        {
+          "title": "quickstart",
+          "url": "https://voltagent.dev/docs/quick-start/"
+        },
+        {
+          "title": "GitHub",
+          "url": "https://github.com/VoltAgent/voltagent"
+        },
+        {
+          "title": "GitHub issues",
+          "url": "https://github.com/VoltAgent/voltagent/issues"
+        }
+      ]
+    },
+    {
+      "name": "viaSocket",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://viasocket.com"
+        },
+        {
+          "title": "browser actions",
+          "url": "https://viasocket.com/features/browser-actions"
+        },
+        {
+          "title": "pricing",
+          "url": "https://viasocket.com/pricing"
+        }
+      ]
+    }
+  ],
+  "viasocket": {
+    "intro": "viaSocket is not a framework and not part of this comparison. A framework runs the agent; viaSocket gives that agent the apps and the browser it acts in, with auth handled.",
+    "offers": [
+      "2,300+ app integrations as agent tools: every action has an input schema, so your agent can call it (per viaSocket).",
+      "Browser actions: your agent can browse, click and fill in forms on sites with no API (browser actions).",
+      "Managed auth: users connect through the app's own consent screen; tokens are stored and refreshed.",
+      "Triggers and webhooks: react to events like a new Stripe payment, with polling and retries handled.",
+      "Free plan: 100K free tool calls a month plus a $2 viaSocket Pass for AI and built-in tools (pricing)."
+    ],
+    "build": [
+      "A Mastra or VoltAgent agent that updates HubSpot and emails through Gmail.",
+      "A support agent that looks up Shopify orders and closes the ticket.",
+      "An agent that reads a portal with no API in the browser, then logs the result in a sheet."
+    ],
+    "url": "https://viasocket.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=data"
+  }
+}

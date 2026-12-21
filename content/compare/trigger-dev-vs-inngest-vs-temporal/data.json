@@ -1,0 +1,320 @@
+{
+  "schema": "viasocket-discovery/compare/v1",
+  "slug": "trigger-dev-vs-inngest-vs-temporal",
+  "type": "comparison",
+  "title": "Trigger.dev vs Inngest vs Temporal: Durable Execution",
+  "canonical": "https://viasocket.com/discovery/compare/trigger-dev-vs-inngest-vs-temporal",
+  "llm_txt": "https://viasocket.com/discovery/compare/trigger-dev-vs-inngest-vs-temporal/llm.txt",
+  "author": {
+    "id": 79503,
+    "name": "Jatin Kashiv",
+    "url": "https://viasocket.com/discovery/user/79503"
+  },
+  "published_at": "2026-11-04",
+  "verified_at": "2026-12-21",
+  "short_answer": "Trigger.dev, Inngest and Temporal run long jobs and AI agent workflows that survive failures. Trigger.dev runs Apache-2.0 TypeScript tasks billed by compute second. Inngest adds durable steps to your own app, from $99 a month on Pro. Temporal is an MIT engine with SDKs in eight languages, and its cloud charges $50 per million Actions.",
+  "tools": [
+    {
+      "id": "trigger-dev",
+      "name": "Trigger.dev",
+      "url": "https://trigger.dev/",
+      "facts": {
+        "What it is": "Durable TypeScript tasks and AI agents, billed by compute",
+        "Free plan": "$5 compute credits, 20 concurrent runs",
+        "Paid from": "$10 a month (Hobby)",
+        "License": "Apache-2.0, self-hostable"
+      },
+      "best_for": "TypeScript teams running long AI or browser jobs who want them off their own servers."
+    },
+    {
+      "id": "inngest",
+      "name": "Inngest",
+      "url": "https://www.inngest.com/",
+      "facts": {
+        "What it is": "Durable steps for functions in your own app",
+        "Free plan": "50,000 executions a month",
+        "Paid from": "$99 a month (Pro)",
+        "License": "SSPL server, Apache-2.0 SDKs"
+      },
+      "best_for": "event-driven apps that want durable steps without moving code to another platform."
+    },
+    {
+      "id": "temporal",
+      "name": "Temporal",
+      "url": "https://temporal.io/",
+      "facts": {
+        "What it is": "Durable workflow engine with SDKs in eight languages",
+        "Free plan": "$150 cloud credits for 90 days, then $5 a month",
+        "Paid from": "Pay as you go, no base fee",
+        "License": "MIT, self-hostable"
+      },
+      "best_for": "multi-language teams and long-running workflows where failure is expensive."
+    }
+  ],
+  "features": [
+    {
+      "label": "Billing unit",
+      "values": {
+        "Trigger.dev": "Runs plus compute seconds",
+        "Inngest": "Executions: each run and each step",
+        "Temporal": "Actions: starts, activities, timers, signals"
+      }
+    },
+    {
+      "label": "SDK languages",
+      "values": {
+        "Trigger.dev": "TypeScript (can run Python scripts)",
+        "Inngest": "TypeScript, Python, Go, Kotlin",
+        "Temporal": "Go, Java, .NET, PHP, Python, Ruby, Rust, TypeScript"
+      }
+    },
+    {
+      "label": "Where code runs",
+      "values": {
+        "Trigger.dev": "Trigger.dev cloud, or your self-host",
+        "Inngest": "Your own app and infrastructure",
+        "Temporal": "Your own workers"
+      }
+    },
+    {
+      "label": "Self-host",
+      "values": {
+        "Trigger.dev": "Yes, self-hosting guide",
+        "Inngest": "Single binary; Postgres and Redis to scale",
+        "Temporal": "Docker, Kubernetes or manual"
+      }
+    },
+    {
+      "label": "AI agent tooling",
+      "values": {
+        "Trigger.dev": "Chat agents (per Trigger.dev), MCP server",
+        "Inngest": "AgentKit framework (Apache-2.0)",
+        "Temporal": "OpenAI Agents SDK integration (Python)"
+      }
+    },
+    {
+      "label": "Run length",
+      "values": {
+        "Trigger.dev": "No timeouts (per Trigger.dev)",
+        "Inngest": "Up to 90 days on Pro",
+        "Temporal": "51,200-event history cap per workflow"
+      }
+    },
+    {
+      "label": "History kept",
+      "values": {
+        "Trigger.dev": "1 to 30 days by plan",
+        "Inngest": "24 hours to 14 days; 90 on Enterprise",
+        "Temporal": "1 to 90 days, default 30"
+      }
+    },
+    {
+      "label": "Compliance",
+      "values": {
+        "Trigger.dev": "SOC 2 Type II, report for Enterprise; HIPAA add-on",
+        "Inngest": "SOC 2 Type II (per Inngest); HIPAA add-on",
+        "Temporal": "SOC 2 and HIPAA listed"
+      }
+    },
+    {
+      "label": "GitHub stars",
+      "values": {
+        "Trigger.dev": "17.0k",
+        "Inngest": "6.1k",
+        "Temporal": "25.2k"
+      }
+    }
+  ],
+  "pricing": [
+    {
+      "label": "Free",
+      "values": {
+        "Trigger.dev": "$5 compute credits, 20 concurrent runs",
+        "Inngest": "50,000 executions, 5 concurrent steps",
+        "Temporal": "$150 credits for 90 days, plus $5 a month"
+      }
+    },
+    {
+      "label": "Entry paid",
+      "values": {
+        "Trigger.dev": "Hobby $10 or Pro $50, usage credits included",
+        "Inngest": "Pro $99, 1M executions included",
+        "Temporal": "Pay as you go, no base fee"
+      }
+    },
+    {
+      "label": "Unit rate",
+      "values": {
+        "Trigger.dev": "$0.000025 a run + $0.0000338/s (Small 1x)",
+        "Inngest": "$50 per 1M executions over plan",
+        "Temporal": "$50 per 1M Actions (lower tiers on Business)"
+      }
+    },
+    {
+      "label": "200k runs, 5 steps",
+      "values": {
+        "Trigger.dev": "About $50 (Pro)",
+        "Inngest": "Up to $109 (Pro)",
+        "Temporal": "$60 plus storage"
+      }
+    },
+    {
+      "label": "Next tier",
+      "values": {
+        "Trigger.dev": "Pro, 200+ concurrent runs, 30-day logs",
+        "Inngest": "Business $499, 10M executions",
+        "Temporal": "Business add-on, $500 or 10% of usage"
+      }
+    },
+    {
+      "label": "Enterprise",
+      "values": {
+        "Trigger.dev": "Custom: SSO, RBAC, SOC 2 report",
+        "Inngest": "Custom: SAML, audit trails, HIPAA",
+        "Temporal": "Custom: 30-minute P0 SLA, private Slack"
+      }
+    }
+  ],
+  "choose": [
+    "Choose Trigger.dev if you write TypeScript and want long jobs run for you, billed by compute time.",
+    "Choose Inngest if you want durable steps inside your existing app and a large free tier.",
+    "Choose Temporal if you need many languages, very long workflows or a mature engine you can self-host."
+  ],
+  "faq": [
+    {
+      "question": "What is the difference between Trigger.dev and Inngest?",
+      "answer": "Trigger.dev runs your TypeScript tasks on its own machines and bills compute time. Inngest runs durable steps inside your own app and bills each run and each step as an execution."
+    },
+    {
+      "question": "Is Temporal free?",
+      "answer": "The server is MIT and free to self-host. Temporal Cloud has no base fee, charges from $50 per million Actions and gives $150 in credits for 90 days, plus $5 of usage credit each month."
+    },
+    {
+      "question": "Can I self-host Inngest?",
+      "answer": "Yes, as a single binary, with Docker or a Helm chart. The default SQLite setup runs on one node only, scaling needs Postgres and Redis, and Inngest does not guarantee support for self-hosted instances."
+    },
+    {
+      "question": "Which is best for AI agents?",
+      "answer": "Trigger.dev has durable chat agents and an MCP server, Inngest has the AgentKit framework and Temporal integrates with the OpenAI Agents SDK. Per-step billing on Inngest and Temporal adds up on long agent loops."
+    },
+    {
+      "question": "What is the difference between Inngest and Temporal?",
+      "answer": "Inngest wraps functions in your own app as steps and bills executions. Temporal runs workflows on your own workers in eight languages, enforces determinism rules and bills Actions."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Trigger.dev",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://trigger.dev"
+        },
+        {
+          "title": "pricing",
+          "url": "https://trigger.dev/pricing"
+        },
+        {
+          "title": "MCP docs",
+          "url": "https://trigger.dev/docs/mcp-introduction"
+        },
+        {
+          "title": "security disclosure",
+          "url": "https://trigger.dev/blog/security-incident-nov-2026"
+        },
+        {
+          "title": "GitHub",
+          "url": "https://github.com/triggerdotdev/trigger.dev"
+        }
+      ]
+    },
+    {
+      "name": "Inngest",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://www.inngest.com"
+        },
+        {
+          "title": "pricing",
+          "url": "https://www.inngest.com/pricing"
+        },
+        {
+          "title": "limits",
+          "url": "https://www.inngest.com/docs/durable-execution/limits"
+        },
+        {
+          "title": "self-hosting",
+          "url": "https://www.inngest.com/docs/self-hosting"
+        },
+        {
+          "title": "GitHub",
+          "url": "https://github.com/inngest/inngest"
+        }
+      ]
+    },
+    {
+      "name": "Temporal",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://temporal.io"
+        },
+        {
+          "title": "pricing",
+          "url": "https://temporal.io/pricing"
+        },
+        {
+          "title": "Cloud pricing docs",
+          "url": "https://docs.temporal.io/cloud/pricing"
+        },
+        {
+          "title": "Cloud limits",
+          "url": "https://docs.temporal.io/cloud/limits"
+        },
+        {
+          "title": "GitHub",
+          "url": "https://github.com/temporalio/temporal"
+        }
+      ]
+    },
+    {
+      "name": "viaSocket",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://viasocket.com"
+        },
+        {
+          "title": "features",
+          "url": "https://viasocket.com/features"
+        },
+        {
+          "title": "browser actions",
+          "url": "https://viasocket.com/features/browser-actions"
+        },
+        {
+          "title": "pricing",
+          "url": "https://viasocket.com/pricing"
+        }
+      ]
+    }
+  ],
+  "viasocket": {
+    "intro": "These platforms are for developers writing workflow code. viaSocket covers the connections around it: 2,300+ apps your workflows and agents can call without writing each integration, with retries and replay built in.",
+    "offers": [
+      "2,300+ app integrations with managed authentication (features).",
+      "Triggers, webhooks and schedules, with background execution and retries.",
+      "Execution monitoring, debugging and replay for every run.",
+      "AI agents and MCP access, so agents can use your apps as tools.",
+      "Browser actions: agents can browse, click and fill in forms on sites with no API (browser actions).",
+      "Free plan: 100K free tool calls a month, plus a $2 monthly viaSocket Pass (pricing)."
+    ],
+    "build": [
+      "A webhook flow that your job calls when it finishes, which updates HubSpot, posts to Slack and logs a row in Google Sheets.",
+      "An AI agent that uses your CRM, inbox and calendar as tools, with sign-in handled for each app.",
+      "A nightly schedule that reads figures from a portal with no API and saves them to a sheet."
+    ],
+    "url": "https://viasocket.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=data"
+  }
+}

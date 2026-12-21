@@ -1,0 +1,317 @@
+{
+  "schema": "viasocket-discovery/compare/v1",
+  "slug": "onyx-vs-open-webui-vs-librechat",
+  "type": "comparison",
+  "title": "Onyx vs Open WebUI vs LibreChat for Teams",
+  "canonical": "https://viasocket.com/discovery/compare/onyx-vs-open-webui-vs-librechat",
+  "llm_txt": "https://viasocket.com/discovery/compare/onyx-vs-open-webui-vs-librechat/llm.txt",
+  "author": {
+    "id": 6485,
+    "name": "Vaishali Raghuvanshi",
+    "url": "https://viasocket.com/discovery/user/6485"
+  },
+  "published_at": "2026-12-02",
+  "verified_at": "2026-12-21",
+  "short_answer": "Onyx, Open WebUI and LibreChat are open-source AI chat apps you host yourself. Onyx adds search across 50+ company apps, is free to self-host and prices Enterprise by quote. Open WebUI (162k GitHub stars) has the lightest install and a branding clause above 50 users. LibreChat (MIT, 48.4k stars) focuses on many AI providers.",
+  "tools": [
+    {
+      "id": "onyx",
+      "name": "Onyx",
+      "url": "https://www.onyx.app/",
+      "facts": {
+        "What it is": "AI chat plus search across connected company apps",
+        "Free plan": "Community Edition free; Cloud 2-week trial",
+        "Paid from": "Enterprise, custom pricing",
+        "License": "MIT core; GitHub stars 33.9k"
+      },
+      "best_for": "teams that want one place to ask questions across Slack, Drive and other apps."
+    },
+    {
+      "id": "open-webui",
+      "name": "Open WebUI",
+      "url": "https://openwebui.com/",
+      "facts": {
+        "What it is": "Self-hosted chat UI for Ollama and OpenAI-compatible models",
+        "Free plan": "Free to self-host with branding intact",
+        "Paid from": "Enterprise license; price not listed",
+        "License": "Open WebUI License; GitHub stars 162k"
+      },
+      "best_for": "teams that want the quickest self-hosted chat with local or cloud models."
+    },
+    {
+      "id": "librechat",
+      "name": "LibreChat",
+      "url": "https://www.librechat.ai/",
+      "facts": {
+        "What it is": "Self-hosted chat UI that unifies many AI providers",
+        "Free plan": "Free; public demo for evaluation",
+        "Paid from": "None listed",
+        "License": "MIT; GitHub stars 48.4k"
+      },
+      "best_for": "teams that mix several AI providers and want SAML or LDAP with an MIT license."
+    }
+  ],
+  "features": [
+    {
+      "label": "SSO",
+      "values": {
+        "Onyx": "OIDC and SAML SSO; docs place SSO in Enterprise",
+        "Open WebUI": "OIDC, LDAP, trusted header, SCIM 2.0; SAML via proxy",
+        "LibreChat": "OAuth2/OIDC, SAML, LDAP, passkeys, 2FA; no SCIM"
+      }
+    },
+    {
+      "label": "Company app connectors",
+      "values": {
+        "Onyx": "50+ connectors, per Onyx",
+        "Open WebUI": "Knowledge Bases; folder and wiki sync via add-on",
+        "LibreChat": "File upload and file search; no app connectors listed"
+      }
+    },
+    {
+      "label": "RAG",
+      "values": {
+        "Onyx": "Agentic RAG; hybrid vector and keyword index",
+        "Open WebUI": "Hybrid BM25 and vector, reranking, 13 vector databases",
+        "LibreChat": "Separate RAG API; pgvector option"
+      }
+    },
+    {
+      "label": "MCP",
+      "values": {
+        "Onyx": "Client and server",
+        "Open WebUI": "Native Streamable HTTP client",
+        "LibreChat": "Streamable HTTP, SSE, stdio; per-user OAuth"
+      }
+    },
+    {
+      "label": "Model providers",
+      "values": {
+        "Onyx": "All major LLMs, per Onyx",
+        "Open WebUI": "Ollama and OpenAI-compatible APIs",
+        "LibreChat": "32 providers listed on the homepage"
+      }
+    },
+    {
+      "label": "Agents and tools",
+      "values": {
+        "Onyx": "Custom agents, deep research, code sandbox",
+        "Open WebUI": "Python Tools and Functions; Open Terminal",
+        "LibreChat": "Agent builder, marketplace, code interpreter"
+      }
+    },
+    {
+      "label": "Deployment",
+      "values": {
+        "Onyx": "Docker, Kubernetes, Helm; Lite mode",
+        "Open WebUI": "pip, Docker, Kubernetes, Helm, desktop app",
+        "LibreChat": "Docker Compose, Helm, Railway, Sealos"
+      }
+    },
+    {
+      "label": "Stack to run",
+      "values": {
+        "Onyx": "Standard 4 vCPU, 10 GB; Lite 2 vCPU, 2 GB",
+        "Open WebUI": "One container for a single instance",
+        "LibreChat": "MongoDB, Meilisearch, optional RAG service"
+      }
+    },
+    {
+      "label": "License",
+      "values": {
+        "Onyx": "MIT; ee folders under Enterprise License",
+        "Open WebUI": "BSD-3 to v0.6.5; branding clause after",
+        "LibreChat": "MIT"
+      }
+    }
+  ],
+  "pricing": [
+    {
+      "label": "Free",
+      "values": {
+        "Onyx": "$0. Community Edition self-hosted; Cloud has a 2-week trial",
+        "Open WebUI": "$0. Self-host with branding intact",
+        "LibreChat": "$0. Self-host under MIT"
+      }
+    },
+    {
+      "label": "Entry paid",
+      "values": {
+        "Onyx": "Enterprise, custom. No per-seat price listed",
+        "Open WebUI": "None listed",
+        "LibreChat": "None listed"
+      }
+    },
+    {
+      "label": "Cost for 50 users",
+      "values": {
+        "Onyx": "$0 Community license; Enterprise by quote; infrastructure extra",
+        "Open WebUI": "$0 license; infrastructure extra",
+        "LibreChat": "$0 license; infrastructure extra"
+      }
+    },
+    {
+      "label": "Enterprise",
+      "values": {
+        "Onyx": "Custom, volume-based. RBAC, white-labelling, SLA",
+        "Open WebUI": "Custom. White-labelling, Terminals, dedicated support",
+        "LibreChat": "None listed"
+      }
+    }
+  ],
+  "choose": [
+    "Choose Onyx if you need answers from 50+ connected company apps and are fine with a quoted Enterprise plan for RBAC and permission inheritance.",
+    "Choose Open WebUI if you want the lightest install, groups with SCIM 2.0 and LDAP, and you can keep its branding above 50 users.",
+    "Choose LibreChat if you need MIT licensing, SAML or LDAP sign-in and several AI providers behind one interface."
+  ],
+  "faq": [
+    {
+      "question": "What are Onyx, Open WebUI and LibreChat?",
+      "answer": "Each is an open-source AI chat interface you host yourself. Onyx adds search across connected company apps, Open WebUI centres on local and cloud models, and LibreChat unifies many AI providers."
+    },
+    {
+      "question": "Which of them are free?",
+      "answer": "All three are free to self-host. Onyx also sells a custom-priced Enterprise plan. Open WebUI requires its branding to stay intact above 50 users unless you buy an enterprise license."
+    },
+    {
+      "question": "Which supports SSO?",
+      "answer": "Onyx lists OIDC and SAML SSO on its pricing page, while its docs place SSO in Enterprise. Open WebUI offers OIDC, LDAP and SCIM 2.0, with SAML through a proxy. LibreChat offers OAuth2/OIDC, SAML and LDAP, without SCIM."
+    },
+    {
+      "question": "Do they support MCP?",
+      "answer": "Yes. Onyx runs as an MCP client and server, Open WebUI has a native Streamable HTTP client, and LibreChat supports Streamable HTTP, SSE and stdio."
+    },
+    {
+      "question": "Which is easiest to self-host?",
+      "answer": "Open WebUI runs as a single container for one instance. LibreChat adds MongoDB and Meilisearch. Onyx Standard needs about 4 vCPU and 10 GB of RAM, and its Lite mode needs 2 vCPU and 2 GB."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Onyx",
+      "links": [
+        {
+          "title": "GitHub",
+          "url": "https://github.com/onyx-dot-app/onyx"
+        },
+        {
+          "title": "pricing",
+          "url": "https://www.onyx.app/pricing"
+        },
+        {
+          "title": "homepage",
+          "url": "https://www.onyx.app"
+        },
+        {
+          "title": "docs",
+          "url": "https://docs.onyx.app/"
+        },
+        {
+          "title": "Zoom announcement",
+          "url": "https://www.onyx.app/blog/onyx-joins-zoom"
+        }
+      ]
+    },
+    {
+      "name": "Open WebUI",
+      "links": [
+        {
+          "title": "GitHub",
+          "url": "https://github.com/open-webui/open-webui"
+        },
+        {
+          "title": "license",
+          "url": "https://docs.openwebui.com/license/"
+        },
+        {
+          "title": "enterprise",
+          "url": "https://docs.openwebui.com/enterprise/"
+        },
+        {
+          "title": "features",
+          "url": "https://docs.openwebui.com/features/"
+        },
+        {
+          "title": "SSO docs",
+          "url": "https://docs.openwebui.com/features/authentication-access/auth/sso.md"
+        }
+      ]
+    },
+    {
+      "name": "LibreChat",
+      "links": [
+        {
+          "title": "GitHub",
+          "url": "https://github.com/LibreChat-AI/LibreChat"
+        },
+        {
+          "title": "homepage",
+          "url": "https://www.librechat.ai"
+        },
+        {
+          "title": "authentication",
+          "url": "https://www.librechat.ai/docs/configuration/authentication"
+        },
+        {
+          "title": "MCP",
+          "url": "https://www.librechat.ai/docs/features/mcp"
+        }
+      ]
+    },
+    {
+      "name": "Independent comparisons",
+      "links": [
+        {
+          "title": "WZ-IT",
+          "url": "https://wz-it.com/en/blog/open-source-ai-chat-platforms-comparison/"
+        },
+        {
+          "title": "DEV Community",
+          "url": "https://dev.to/jovan_chan_9500711396d4e6/librechat-vs-open-webui-vs-chatbot-ui-2026-comparison-3750"
+        },
+        {
+          "title": "TrueFoundry",
+          "url": "https://www.truefoundry.com/blog/librechat-vs-open-webui"
+        }
+      ]
+    },
+    {
+      "name": "viaSocket",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://viasocket.com"
+        },
+        {
+          "title": "features",
+          "url": "https://viasocket.com/features"
+        },
+        {
+          "title": "browser actions",
+          "url": "https://viasocket.com/features/browser-actions"
+        },
+        {
+          "title": "pricing",
+          "url": "https://viasocket.com/pricing"
+        }
+      ]
+    }
+  ],
+  "viasocket": {
+    "intro": "viaSocket is an integration layer, not a chat interface, so it sits behind whichever of these you pick. Where a chat app can call tools through MCP, viaSocket can supply app actions and browser actions as those tools.",
+    "offers": [
+      "2,300+ app integrations as agent tools, each with an input schema (per viaSocket).",
+      "MCP support for compatible AI clients (features).",
+      "Browser actions: browse, click, fill in forms and read pages on sites with no API (details).",
+      "Managed authentication for each connected account.",
+      "Triggers, webhooks and scheduled runs, with retries handled.",
+      "Free plan: 100K free tool calls and a $2 viaSocket Pass a month (pricing)."
+    ],
+    "build": [
+      "A team chat assistant that looks up a HubSpot contact and drafts a Gmail reply.",
+      "A supplier-portal report pulled in the browser and logged to a sheet.",
+      "A scheduled run that posts a summary of new records to Slack."
+    ],
+    "url": "https://viasocket.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=data"
+  }
+}

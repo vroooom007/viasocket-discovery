@@ -1,0 +1,295 @@
+{
+  "schema": "viasocket-discovery/compare/v1",
+  "slug": "momentic-vs-qa-tech-vs-testsprite",
+  "type": "comparison",
+  "title": "Momentic vs QA.tech vs TestSprite: AI QA Agents Compared",
+  "canonical": "https://viasocket.com/discovery/compare/momentic-vs-qa-tech-vs-testsprite",
+  "llm_txt": "https://viasocket.com/discovery/compare/momentic-vs-qa-tech-vs-testsprite/llm.txt",
+  "author": {
+    "id": 6485,
+    "name": "Vaishali Raghuvanshi",
+    "url": "https://viasocket.com/discovery/user/6485"
+  },
+  "published_at": "2026-11-27",
+  "verified_at": "2026-12-21",
+  "short_answer": "Momentic, QA.tech and TestSprite are AI agents that test web apps. Momentic keeps YAML tests in your repo and bills by usage across web and mobile. QA.tech runs plain-language agents in its cloud on credit plans. TestSprite works through an MCP server inside coding tools and sells monthly credit plans.",
+  "tools": [
+    {
+      "id": "momentic",
+      "name": "Momentic",
+      "url": "https://momentic.ai/",
+      "facts": {
+        "What it is": "AI QA for web, iOS and Android",
+        "Free plan": "$0, $50 of usage a month",
+        "Paid from": "$500 a month (Scale), usage-based",
+        "Self-host": "Not listed"
+      },
+      "best_for": "engineering teams that want repo-based tests across web and mobile."
+    },
+    {
+      "id": "qa-tech",
+      "name": "QA.tech",
+      "url": "https://qa.tech/",
+      "facts": {
+        "What it is": "Cloud AI agents that test from plain-language goals",
+        "Free plan": "Free trial: 10 credits, 1 application",
+        "Paid from": "$89 a month (Starter)",
+        "Self-host": "Not listed"
+      },
+      "best_for": "product teams that want agents to cover flows without writing test code."
+    },
+    {
+      "id": "testsprite",
+      "name": "TestSprite",
+      "url": "https://www.testsprite.com/",
+      "facts": {
+        "What it is": "AI testing agent for coding tools, via MCP and CLI",
+        "Free plan": "$0, 150 credits a month",
+        "Paid from": "$19 a month (Starter)",
+        "Self-host": "Single-tenant option on Enterprise"
+      },
+      "best_for": "developers who want tests triggered from inside their coding agent."
+    }
+  ],
+  "features": [
+    {
+      "label": "Test authoring",
+      "values": {
+        "Momentic": "YAML files in your repo, plus plain-language AI steps",
+        "QA.tech": "Plain-language goals and chat, no scripts",
+        "TestSprite": "Plain language or PRDs; Playwright and Python output"
+      }
+    },
+    {
+      "label": "Platforms",
+      "values": {
+        "Momentic": "Web, iOS, Android, desktop on hosted Macs",
+        "QA.tech": "Web, mobile web, iOS, Android, API",
+        "TestSprite": "Web UI and API; mobile not listed"
+      }
+    },
+    {
+      "label": "Browser engines",
+      "values": {
+        "Momentic": "Chromium, Chrome, Chrome for Testing",
+        "QA.tech": "Not listed",
+        "TestSprite": "Real browser; engines not listed"
+      }
+    },
+    {
+      "label": "Exploratory testing",
+      "values": {
+        "Momentic": "Mo agent files bugs with repro steps",
+        "QA.tech": "Agents explore the app and rank issues",
+        "TestSprite": "Agents explore the live app before writing tests"
+      }
+    },
+    {
+      "label": "Pull requests and CI",
+      "values": {
+        "Momentic": "GitHub comments, CI, required checks",
+        "QA.tech": "PR bot; GitHub, GitLab, Azure DevOps, Bitrise",
+        "TestSprite": "GitHub Actions gate on every pull request"
+      }
+    },
+    {
+      "label": "Coding-agent access",
+      "values": {
+        "Momentic": "Hosted MCP server at mcp.momentic.ai",
+        "QA.tech": "Hosted MCP server, OAuth or API key",
+        "TestSprite": "MCP server and Apache-2.0 CLI"
+      }
+    },
+    {
+      "label": "Security",
+      "values": {
+        "Momentic": "SOC 2 Type 2; SAML and OIDC SSO",
+        "QA.tech": "SOC 2 Type 2; SSO on Enterprise",
+        "TestSprite": "SOC 2 badge; SSO and SCIM on Enterprise"
+      }
+    }
+  ],
+  "pricing": [
+    {
+      "label": "Free",
+      "values": {
+        "Momentic": "$0, $50 of usage a month, 5 concurrent browsers",
+        "QA.tech": "Free trial: 10 credits, 1 application",
+        "TestSprite": "$0, 150 credits a month, 1 environment"
+      }
+    },
+    {
+      "label": "Entry paid",
+      "values": {
+        "Momentic": "$500 a month (Scale), includes $500 of usage",
+        "QA.tech": "$89 a month (Starter), 50 credits, 5 users",
+        "TestSprite": "$19 a month (Starter), 400 credits, first month free"
+      }
+    },
+    {
+      "label": "Unit rate",
+      "values": {
+        "Momentic": "$0.0125 per test step, $0.025 per AI step",
+        "QA.tech": "Test executions use credits; creation does not",
+        "TestSprite": "Credits; amount per test not listed"
+      }
+    },
+    {
+      "label": "Derived cost",
+      "values": {
+        "Momentic": "A 20-step test is $0.25 in step charges",
+        "QA.tech": "$89 / 50 credits is $1.78 per credit",
+        "TestSprite": "Pro $69 / 1,600 credits is about $0.043 per credit"
+      }
+    },
+    {
+      "label": "Higher tiers",
+      "values": {
+        "Momentic": "Enterprise, custom",
+        "QA.tech": "Growth and Enterprise, custom",
+        "TestSprite": "$39 Standard, $69 Pro, $199+ Enterprise"
+      }
+    }
+  ],
+  "choose": [
+    "Choose Momentic if you want YAML tests in your repo across web, iOS and Android, with usage-based billing.",
+    "Choose QA.tech if you want plain-language agents in a vendor cloud.",
+    "Choose TestSprite if you want a coding agent to trigger tests over MCP, on a plan from $19 a month.",
+    "Tight budget? QA.tech Starter ($89) and TestSprite ($19 to $69) sit below $100. Momentic Scale is $500."
+  ],
+  "faq": [
+    {
+      "question": "Which is cheapest: Momentic, QA.tech or TestSprite?",
+      "answer": "TestSprite has the lowest paid entry at $19 a month. QA.tech Starter is $89 a month and Momentic Scale is $500, though Momentic Free includes $50 of usage."
+    },
+    {
+      "question": "Do Momentic, QA.tech and TestSprite have free plans?",
+      "answer": "Momentic Free gives $50 of usage a month, TestSprite Free gives 150 credits, and QA.tech lists a trial of 10 credits."
+    },
+    {
+      "question": "Can they run from Claude Code or Cursor?",
+      "answer": "Yes. Momentic has a hosted MCP server, QA.tech documents Claude Code and Cursor setup, and TestSprite lists both."
+    },
+    {
+      "question": "Do they test mobile apps?",
+      "answer": "Momentic covers iOS and Android. QA.tech lists mobile testing on its Growth plan. TestSprite lists web UI and API testing, and mobile is not listed."
+    },
+    {
+      "question": "Are they SOC 2 compliant?",
+      "answer": "Each vendor says so. Momentic and QA.tech state SOC 2 Type 2, and TestSprite shows a SOC 2 badge."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Momentic",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://momentic.ai/"
+        },
+        {
+          "title": "pricing",
+          "url": "https://momentic.ai/pricing"
+        },
+        {
+          "title": "docs",
+          "url": "https://momentic.ai/docs/"
+        },
+        {
+          "title": "browsers",
+          "url": "https://momentic.ai/docs/platforms/web/browsers"
+        },
+        {
+          "title": "changelog",
+          "url": "https://momentic.ai/changelog"
+        }
+      ]
+    },
+    {
+      "name": "QA.tech",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://qa.tech/"
+        },
+        {
+          "title": "pricing",
+          "url": "https://qa.tech/pricing"
+        },
+        {
+          "title": "docs",
+          "url": "https://docs.qa.tech/llms.txt"
+        },
+        {
+          "title": "MCP server",
+          "url": "https://docs.qa.tech/integrations/mcp.md"
+        },
+        {
+          "title": "FAQ",
+          "url": "https://docs.qa.tech/getting-started/faq.md"
+        }
+      ]
+    },
+    {
+      "name": "TestSprite",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://www.testsprite.com/"
+        },
+        {
+          "title": "pricing",
+          "url": "https://www.testsprite.com/pricing"
+        },
+        {
+          "title": "docs",
+          "url": "https://docs.testsprite.com/"
+        },
+        {
+          "title": "changelog",
+          "url": "https://www.testsprite.com/changelog"
+        },
+        {
+          "title": "independent review",
+          "url": "https://dev.to/vspissak68940/i-let-testsprites-ai-agent-test-my-app-heres-what-it-found-and-what-it-missed-1ke4"
+        }
+      ]
+    },
+    {
+      "name": "viaSocket",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://viasocket.com"
+        },
+        {
+          "title": "features",
+          "url": "https://viasocket.com/features"
+        },
+        {
+          "title": "browser actions",
+          "url": "https://viasocket.com/features/browser-actions"
+        },
+        {
+          "title": "pricing",
+          "url": "https://viasocket.com/pricing"
+        }
+      ]
+    }
+  ],
+  "viasocket": {
+    "intro": "Momentic, QA.tech and TestSprite find and verify bugs in your app. viaSocket works around that loop: it carries test results into the tools your team already uses, and it can handle steps on sites that have no API.",
+    "offers": [
+      "2,300+ app integrations with managed authentication (features).",
+      "Triggers and webhooks, so a finished test run can start a workflow.",
+      "AI agents: every action has an input schema, so an agent can call it as a tool.",
+      "Browser actions: agents can browse, click, fill in forms and read pages on sites with no API (browser actions).",
+      "Free plan: 100K free tool calls a month plus a $2 viaSocket Pass for AI and built-in tools (pricing)."
+    ],
+    "build": [
+      "A failed test run posts the summary to Slack and opens a ticket in your tracker.",
+      "An agent reads a supplier portal with browser actions, then updates your CRM."
+    ],
+    "url": "https://viasocket.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=data"
+  }
+}

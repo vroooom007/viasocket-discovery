@@ -5,7 +5,23 @@
   "authorId": 95758,
   "authorName": "Dhwanil Bhavsar",
   "publishedAt": "2026-10-31",
+  "dateModified": "2026-12-21",
   "category": "Compare",
   "h1": "OpenRouter alternatives: OpenRouter vs Vercel AI Gateway vs LiteLLM",
-  "readMinutes": 5
+  "readMinutes": 5,
+  "type": "comparison",
+  "tools": [
+    {
+      "name": "OpenRouter",
+      "url": "https://openrouter.ai/"
+    },
+    {
+      "name": "Vercel AI Gateway",
+      "url": "https://vercel.com/ai-gateway"
+    },
+    {
+      "name": "LiteLLM",
+      "url": "https://www.litellm.ai/"
+    }
+  ]
 }

@@ -7,5 +7,21 @@
   "publishedAt": "2026-11-27",
   "category": "Compare",
   "h1": "Alternatives to Instant (InstantDB): Convex, PowerSync and Supabase compared",
-  "readMinutes": 6
+  "readMinutes": 6,
+  "dateModified": "2026-12-21",
+  "type": "alternatives",
+  "tools": [
+    {
+      "name": "Convex",
+      "url": "https://www.convex.dev/"
+    },
+    {
+      "name": "PowerSync",
+      "url": "https://www.powersync.com/"
+    },
+    {
+      "name": "Supabase",
+      "url": "https://supabase.com/"
+    }
+  ]
 }

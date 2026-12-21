@@ -5,7 +5,23 @@
   "authorId": 99440,
   "authorName": "Yashraj Sharma",
   "publishedAt": "2026-11-03",
+  "dateModified": "2026-12-21",
   "category": "Compare",
   "h1": "OpenCode vs goose vs Crush: which free coding agent CLI to use",
-  "readMinutes": 5
+  "readMinutes": 5,
+  "type": "comparison",
+  "tools": [
+    {
+      "name": "OpenCode",
+      "url": "https://opencode.ai/"
+    },
+    {
+      "name": "goose",
+      "url": "https://github.com/aaif-goose/goose"
+    },
+    {
+      "name": "Crush",
+      "url": "https://github.com/charmbracelet/crush"
+    }
+  ]
 }

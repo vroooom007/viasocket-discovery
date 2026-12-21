@@ -1,0 +1,307 @@
+{
+  "schema": "viasocket-discovery/compare/v1",
+  "slug": "activepieces-vs-windmill-vs-n8n",
+  "type": "comparison",
+  "title": "n8n vs Activepieces vs Windmill: Pricing, Licenses",
+  "canonical": "https://viasocket.com/discovery/compare/activepieces-vs-windmill-vs-n8n",
+  "llm_txt": "https://viasocket.com/discovery/compare/activepieces-vs-windmill-vs-n8n/llm.txt",
+  "author": {
+    "id": 99440,
+    "name": "Yashraj Sharma",
+    "url": "https://viasocket.com/discovery/user/99440"
+  },
+  "published_at": "2026-10-31",
+  "verified_at": "2026-12-21",
+  "short_answer": "n8n vs Activepieces vs Windmill comes down to license, style and billing unit. n8n is a visual builder under the fair-code Sustainable Use License, Activepieces is a visual builder with an MIT core, and Windmill is code-first. All three run on your own server. They bill by executions, credits and seats.",
+  "tools": [
+    {
+      "id": "n8n",
+      "name": "n8n",
+      "url": "https://n8n.io/",
+      "facts": {
+        "What it is": "Visual workflow builder with AI agent nodes",
+        "Free plan": "Community Edition, self-hosted",
+        "Paid from": "€20 a month, billed annually",
+        "License": "Sustainable Use (fair-code)"
+      },
+      "best_for": "teams that want the largest community and a visual canvas with code escape hatches."
+    },
+    {
+      "id": "activepieces",
+      "name": "Activepieces",
+      "url": "https://www.activepieces.com/",
+      "facts": {
+        "What it is": "Visual, Zapier-style builder with open-source pieces",
+        "Free plan": "1,000 credits, up to 5 users",
+        "Paid from": "$20 a month",
+        "License": "MIT outside the ee folders"
+      },
+      "best_for": "ops and marketing teams that want an MIT-licensed Zapier alternative."
+    },
+    {
+      "id": "windmill",
+      "name": "Windmill",
+      "url": "https://www.windmill.dev/",
+      "facts": {
+        "What it is": "Code-first workflows, scripts and internal apps",
+        "Free plan": "Unlimited executions, 3 workspaces, 50 users",
+        "Paid from": "$120 a month (Enterprise)",
+        "License": "AGPLv3 and Apache 2.0, plus proprietary EE"
+      },
+      "best_for": "engineering teams that want scripts, workflows and internal tools on one self-hosted platform."
+    }
+  ],
+  "features": [
+    {
+      "label": "Style",
+      "values": {
+        "n8n": "Visual canvas, code nodes",
+        "Activepieces": "Visual step builder",
+        "Windmill": "Code-first, visual flow editor"
+      }
+    },
+    {
+      "label": "License",
+      "values": {
+        "n8n": "Sustainable Use; .ee files licensed separately",
+        "Activepieces": "MIT; ee folders licensed separately",
+        "Windmill": "AGPLv3 and Apache 2.0; proprietary EE"
+      }
+    },
+    {
+      "label": "GitHub stars",
+      "values": {
+        "n8n": "215k",
+        "Activepieces": "26.2k",
+        "Windmill": "19.2k"
+      }
+    },
+    {
+      "label": "Integrations",
+      "values": {
+        "n8n": "3,000+ (n8n integrations page)",
+        "Activepieces": "770+ pieces (per Activepieces)",
+        "Windmill": "Hub of scripts; REST and GraphQL"
+      }
+    },
+    {
+      "label": "Languages",
+      "values": {
+        "n8n": "JavaScript, Python in Code node",
+        "Activepieces": "TypeScript pieces and code",
+        "Windmill": "20+ languages"
+      }
+    },
+    {
+      "label": "MCP",
+      "values": {
+        "n8n": "Instance server; server trigger node",
+        "Activepieces": "MCP server; agents use any MCP server",
+        "Windmill": "Server and client"
+      }
+    },
+    {
+      "label": "Self-host",
+      "values": {
+        "n8n": "Docker; free Community Edition",
+        "Activepieces": "Docker Compose, Helm, air-gapped",
+        "Windmill": "Docker, Kubernetes, Fargate"
+      }
+    },
+    {
+      "label": "Cloud",
+      "values": {
+        "n8n": "Starter and Pro plans",
+        "Activepieces": "Free, Plus and Team plans",
+        "Windmill": "Windmill Cloud"
+      }
+    }
+  ],
+  "pricing": [
+    {
+      "label": "Free",
+      "values": {
+        "n8n": "Community Edition, $0. Self-hosted",
+        "Activepieces": "Free, $0. 1,000 credits, 5 users",
+        "Windmill": "Free, $0. Unlimited executions, 3 workspaces"
+      }
+    },
+    {
+      "label": "Entry paid",
+      "values": {
+        "n8n": "Starter, €20 a month (annual). 2.5K executions",
+        "Activepieces": "Plus, $20 a month. 10,000 credits",
+        "Windmill": "Enterprise, from $120 a month"
+      }
+    },
+    {
+      "label": "Unit rate",
+      "values": {
+        "n8n": "Pro, €50 a month (annual). 10K executions",
+        "Activepieces": "$0.007 per extra credit; 1 credit per run",
+        "Windmill": "$20 per builder, $10 per non-builder"
+      }
+    },
+    {
+      "label": "10,000 runs a month",
+      "values": {
+        "n8n": "Pro, €50 (annual), 10K executions",
+        "Activepieces": "Plus, $20, 10,000 credits at 1 credit per run",
+        "Windmill": "Free, $0. Unlimited executions; seats and compute on paid plans"
+      }
+    },
+    {
+      "label": "Larger plan",
+      "values": {
+        "n8n": "Business, €667 a month (annual). 40K executions, self-hosted",
+        "Activepieces": "Team, $200 a month. 50,000 credits, 25 users",
+        "Windmill": "Compute billed per worker memory"
+      }
+    },
+    {
+      "label": "Enterprise",
+      "values": {
+        "n8n": "Custom; hosted or self-hosted",
+        "Activepieces": "Custom; air-gapped option",
+        "Windmill": "Custom; SOC 2 Type II per Windmill"
+      }
+    }
+  ],
+  "choose": [
+    "Choose n8n for the biggest community and integration directory, and if the license terms fit your use.",
+    "Choose Activepieces for an MIT-licensed visual builder that non-developers can run.",
+    "Choose Windmill if your team writes code and wants scripts, flows and internal apps together."
+  ],
+  "faq": [
+    {
+      "question": "Which is cheapest to self-host?",
+      "answer": "The Community editions of all three are free to run, so the cost is your server and upgrade time. Paid tiers add support and enterprise features."
+    },
+    {
+      "question": "Which is better, n8n, Activepieces or Windmill?",
+      "answer": "It depends on the team. n8n has the largest community, Activepieces has the most permissive license for a visual builder, and Windmill suits developers who want code-first workflows."
+    },
+    {
+      "question": "Is n8n open source?",
+      "answer": "n8n describes itself as fair-code under the Sustainable Use License, which is source-available rather than OSI open source. Files marked .ee need an enterprise license."
+    },
+    {
+      "question": "Is Activepieces free to self-host?",
+      "answer": "Yes. The core is MIT-licensed and the Community edition is free to run with Docker Compose. Code in its ee folders has a separate license."
+    },
+    {
+      "question": "Does Windmill charge per execution?",
+      "answer": "No. Its pricing page lists unlimited executions on both the free and Enterprise plans. Paid plans charge per builder and non-builder seat, plus compute."
+    },
+    {
+      "question": "Do all three support MCP?",
+      "answer": "Yes. n8n offers an instance-level MCP server, Activepieces has an MCP server, and Windmill works as both an MCP server and client."
+    }
+  ],
+  "sources": [
+    {
+      "name": "n8n",
+      "links": [
+        {
+          "title": "pricing",
+          "url": "https://n8n.io/pricing/"
+        },
+        {
+          "title": "integrations",
+          "url": "https://n8n.io/integrations/"
+        },
+        {
+          "title": "GitHub",
+          "url": "https://github.com/n8n-io/n8n"
+        },
+        {
+          "title": "license",
+          "url": "https://github.com/n8n-io/n8n/blob/master/LICENSE.md"
+        },
+        {
+          "title": "MCP docs",
+          "url": "https://docs.n8n.io/advanced-ai/mcp/accessing-n8n-mcp-server/"
+        }
+      ]
+    },
+    {
+      "name": "Activepieces",
+      "links": [
+        {
+          "title": "pricing",
+          "url": "https://www.activepieces.com/pricing"
+        },
+        {
+          "title": "homepage",
+          "url": "https://www.activepieces.com/"
+        },
+        {
+          "title": "install docs",
+          "url": "https://www.activepieces.com/docs/install/overview"
+        },
+        {
+          "title": "GitHub",
+          "url": "https://github.com/activepieces/activepieces"
+        }
+      ]
+    },
+    {
+      "name": "Windmill",
+      "links": [
+        {
+          "title": "pricing",
+          "url": "https://www.windmill.dev/pricing"
+        },
+        {
+          "title": "homepage",
+          "url": "https://www.windmill.dev/"
+        },
+        {
+          "title": "MCP docs",
+          "url": "https://www.windmill.dev/docs/core_concepts/mcp"
+        },
+        {
+          "title": "GitHub",
+          "url": "https://github.com/windmill-labs/windmill"
+        }
+      ]
+    },
+    {
+      "name": "viaSocket",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://viasocket.com"
+        },
+        {
+          "title": "features",
+          "url": "https://viasocket.com/features"
+        },
+        {
+          "title": "browser actions",
+          "url": "https://viasocket.com/features/browser-actions"
+        },
+        {
+          "title": "pricing",
+          "url": "https://viasocket.com/pricing"
+        }
+      ]
+    }
+  ],
+  "viasocket": {
+    "intro": "viaSocket is a hosted option rather than a self-hosted one, so it suits teams that would rather not run servers. It covers the same ground as these tools: triggers, actions and AI agents.",
+    "offers": [
+      "2,300+ app integrations with managed authentication (features).",
+      "Browser actions: browse, click, fill in forms and read pages on sites with no API, in the same task as app actions (browser actions).",
+      "AI agents and MCP support, so compatible AI clients can use your tools.",
+      "Triggers, webhooks and schedules, with retries, execution replay and monitoring.",
+      "Free plan: 100K free tool calls a month plus a $2 viaSocket Pass (pricing)."
+    ],
+    "build": [
+      "A new-lead flow that enriches the contact and posts to Slack.",
+      "An agent that reads a supplier portal with no API, then logs the result in a sheet.",
+      "A scheduled report that pulls from several apps and emails a summary."
+    ],
+    "url": "https://viasocket.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=data"
+  }
+}

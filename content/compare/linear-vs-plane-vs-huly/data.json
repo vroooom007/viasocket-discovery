@@ -1,0 +1,300 @@
+{
+  "schema": "viasocket-discovery/compare/v1",
+  "slug": "linear-vs-plane-vs-huly",
+  "type": "comparison",
+  "title": "Linear vs Plane vs Huly: Pricing and Features",
+  "canonical": "https://viasocket.com/discovery/compare/linear-vs-plane-vs-huly",
+  "llm_txt": "https://viasocket.com/discovery/compare/linear-vs-plane-vs-huly/llm.txt",
+  "author": {
+    "id": 92927,
+    "name": "Ragini Mahobiya",
+    "url": "https://viasocket.com/discovery/user/92927"
+  },
+  "published_at": "2026-11-12",
+  "verified_at": "2026-12-21",
+  "short_answer": "Linear, Plane and Huly are issue trackers for software teams. Linear is fast and cloud-only, from $10 a seat a month, billed yearly. Plane is open source, free for 12 users, with paid plans from $6 a seat. Huly bundles chat and docs, and its README says hosted Huly has shut down.",
+  "tools": [
+    {
+      "id": "linear",
+      "name": "Linear",
+      "url": "https://linear.app/",
+      "facts": {
+        "What it is": "Fast, cloud-only issue tracker with built-in agents",
+        "Free plan": "250 issues, 2 teams, unlimited members",
+        "Paid from": "$10 a user a month, yearly (Basic)",
+        "Self-host": "No self-host option found"
+      },
+      "best_for": "engineering-led teams that value speed and a strong default workflow."
+    },
+    {
+      "id": "plane",
+      "name": "Plane",
+      "url": "https://plane.so/",
+      "facts": {
+        "What it is": "Open-source project and knowledge management",
+        "Free plan": "Cloud free for up to 12 users",
+        "Paid from": "$6 a user a month, annual (Pro)",
+        "License": "AGPL-3.0 Community; proprietary Commercial"
+      },
+      "best_for": "small to mid software teams that want open source at a lower seat price."
+    },
+    {
+      "id": "huly",
+      "name": "Huly",
+      "url": "https://huly.io/",
+      "facts": {
+        "What it is": "Open-source tracker, chat, docs and planner in one",
+        "Free plan": "Cloud tiers listed, but hosting is reported shut down",
+        "Paid from": "Self-host free; no per-seat price",
+        "License": "EPL-2.0"
+      },
+      "best_for": "GitHub-centred teams that can run their own server and want chat and docs in the same tool."
+    }
+  ],
+  "features": [
+    {
+      "label": "Hosting",
+      "values": {
+        "Linear": "Cloud only",
+        "Plane": "Cloud or self-host",
+        "Huly": "Self-host (cloud shut down per README)"
+      }
+    },
+    {
+      "label": "License",
+      "values": {
+        "Linear": "Proprietary",
+        "Plane": "AGPL-3.0 core; paid proprietary",
+        "Huly": "EPL-2.0"
+      }
+    },
+    {
+      "label": "API",
+      "values": {
+        "Linear": "GraphQL, webhooks, OAuth",
+        "Plane": "REST, 60 requests a minute",
+        "Huly": "Typed API client"
+      }
+    },
+    {
+      "label": "MCP server",
+      "values": {
+        "Linear": "Official remote, read-write by default",
+        "Plane": "MIT, hosted and stdio",
+        "Huly": "None found"
+      }
+    },
+    {
+      "label": "AI",
+      "values": {
+        "Linear": "Linear Agent, Loops; credits",
+        "Plane": "Plane AI; credits per seat",
+        "Huly": "AI on self-host needs OpenAI"
+      }
+    },
+    {
+      "label": "Integrations",
+      "values": {
+        "Linear": "56+ listed",
+        "Plane": "50+ per Plane",
+        "Huly": "About 8 named"
+      }
+    },
+    {
+      "label": "Compliance",
+      "values": {
+        "Linear": "SOC 2 Type II, GDPR",
+        "Plane": "SOC 2, ISO 27001 per Plane",
+        "Huly": "None claimed"
+      }
+    }
+  ],
+  "pricing": [
+    {
+      "label": "Free",
+      "values": {
+        "Linear": "250 issues, 2 teams",
+        "Plane": "12 users on cloud; Community self-host free",
+        "Huly": "Self-host free"
+      }
+    },
+    {
+      "label": "Entry paid",
+      "values": {
+        "Linear": "Basic $10, yearly",
+        "Plane": "Pro $6 annual, $8 monthly",
+        "Huly": "$19.99 a workspace (listed)"
+      }
+    },
+    {
+      "label": "Higher paid",
+      "values": {
+        "Linear": "Business $16, yearly",
+        "Plane": "Business $13 annual, $15 monthly",
+        "Huly": "$99.99 and $399.99 (listed)"
+      }
+    },
+    {
+      "label": "10 seats a year, entry plan",
+      "values": {
+        "Linear": "$1,200",
+        "Plane": "$720",
+        "Huly": "Not per seat"
+      }
+    },
+    {
+      "label": "10 seats a year, Business",
+      "values": {
+        "Linear": "$1,920",
+        "Plane": "$1,560",
+        "Huly": "Not per seat"
+      }
+    },
+    {
+      "label": "Enterprise",
+      "values": {
+        "Linear": "Custom; SAML, SCIM, HIPAA",
+        "Plane": "Custom",
+        "Huly": "Custom on request"
+      }
+    }
+  ],
+  "choose": [
+    "Choose Linear if you want the most polished, fastest tracker and are fine with cloud only.",
+    "Choose Plane if you want open source, a free tier or self-hosting, and a lower seat price.",
+    "Choose Huly if you will run your own server and want chat and docs in the same app."
+  ],
+  "faq": [
+    {
+      "question": "Is Plane really free?",
+      "answer": "Plane's cloud Free plan covers up to 12 users. The AGPL-3.0 Community Edition is free to self-host, and the maintainer says it has no user, project or work-item limits."
+    },
+    {
+      "question": "Is Plane cheaper than Linear?",
+      "answer": "On paid plans, yes. Plane Pro is $6 a seat on annual billing against $10 for Linear Basic, so 10 seats cost $720 a year against $1,200."
+    },
+    {
+      "question": "Can I self-host Linear?",
+      "answer": "No self-host option was found. Linear is a cloud product with a choice of EU or US data storage."
+    },
+    {
+      "question": "Do Linear and Plane have MCP servers?",
+      "answer": "Yes. Linear has an official remote server that is read-write by default, with a separate read-only endpoint. Plane has an MIT-licensed server with 30 tools. No MCP was found for Huly."
+    },
+    {
+      "question": "Is Huly still maintained?",
+      "answer": "Its README says the repository is frozen and hosted Huly has shut down, though the repository still receives pushes. Check the repository before adopting it."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Linear",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://linear.app"
+        },
+        {
+          "title": "pricing",
+          "url": "https://linear.app/pricing"
+        },
+        {
+          "title": "MCP docs",
+          "url": "https://linear.app/docs/mcp"
+        },
+        {
+          "title": "Jira import",
+          "url": "https://linear.app/docs/jira-to-linear"
+        },
+        {
+          "title": "security",
+          "url": "https://linear.app/security"
+        }
+      ]
+    },
+    {
+      "name": "Plane",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://plane.so"
+        },
+        {
+          "title": "pricing",
+          "url": "https://plane.so/pricing"
+        },
+        {
+          "title": "editions",
+          "url": "https://developers.plane.so/self-hosting/editions-and-versions"
+        },
+        {
+          "title": "MCP server",
+          "url": "https://developers.plane.so/dev-tools/mcp-server"
+        },
+        {
+          "title": "GitHub",
+          "url": "https://github.com/makeplane/plane"
+        }
+      ]
+    },
+    {
+      "name": "Huly",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://huly.io"
+        },
+        {
+          "title": "pricing",
+          "url": "https://huly.io/pricing"
+        },
+        {
+          "title": "platform README",
+          "url": "https://github.com/hcengineering/platform"
+        },
+        {
+          "title": "self-host",
+          "url": "https://github.com/hcengineering/huly-selfhost"
+        }
+      ]
+    },
+    {
+      "name": "viaSocket",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://viasocket.com"
+        },
+        {
+          "title": "features",
+          "url": "https://viasocket.com/features"
+        },
+        {
+          "title": "browser actions",
+          "url": "https://viasocket.com/features/browser-actions"
+        },
+        {
+          "title": "pricing",
+          "url": "https://viasocket.com/pricing"
+        }
+      ]
+    }
+  ],
+  "viasocket": {
+    "intro": "Issue trackers keep the work; viaSocket moves it between the rest of your stack. It connects Linear, Plane or a self-hosted tracker to 2,300+ apps, so issues, support tickets and deploys update each other.",
+    "offers": [
+      "2,300+ app integrations with managed authentication (features).",
+      "Triggers, webhooks and schedules, with background execution and retries.",
+      "Custom API requests, for endpoints without a ready-made action.",
+      "AI agents and MCP access, so agents can use your apps as tools.",
+      "Browser actions: agents can browse, click, fill in forms and read pages on sites with no API (browser actions).",
+      "Free plan: 100K free tool calls a month plus a $2 viaSocket Pass for AI and built-in tools (pricing)."
+    ],
+    "build": [
+      "A flow that turns a new support ticket or Slack message into a labelled issue.",
+      "A release flow that closes shipped issues and posts the notes to a channel.",
+      "An agent that triages new issues, links duplicates and writes the result back."
+    ],
+    "url": "https://viasocket.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=data"
+  }
+}
