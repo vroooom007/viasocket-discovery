@@ -1,0 +1,169 @@
+# Ghostty vs Warp vs Wave Terminal: which terminal fits agent-heavy work
+
+> Ghostty vs Warp vs Wave Terminal comes down to where the AI lives. Ghostty is a free, MIT-licensed terminal for macOS and Linux with no built-in AI. Warp builds agents in, runs on macOS, Windows and Linux, and has paid plans from $20 a month. Wave is an Apache-2.0 workspace with a bring-your-own-key AI panel.
+
+- Type: comparison of 3 tools
+- Tools: Ghostty (https://ghostty.org/); Warp (https://www.warp.dev/); Wave Terminal (https://www.waveterm.dev/)
+- Canonical page: https://viasocket.com/discovery/compare/ghostty-vs-warp-vs-wave-terminal
+- Structured data (JSON): https://viasocket.com/discovery/compare/ghostty-vs-warp-vs-wave-terminal/data.json
+- Author: Ragini Mahobiya (https://viasocket.com/discovery/user/92927)
+- Publisher: viaSocket Discovery
+- Index of all comparisons: https://viasocket.com/discovery/compare/index.json
+
+## Decision rules
+- Choose Ghostty if you want a quick, no-account terminal on macOS or Linux and run agents as ordinary CLI tools.
+- Choose Warp if you want built-in agents, a model picker and MCP, or you need Windows support with a polished app.
+- Choose Wave Terminal if you want an open-source block workspace and want to bring your own keys or local models.
+Windows users can rule out Ghostty today; heavy agent users should read Warp's usage metering first.
+
+## Tools
+
+### Ghostty
+- Official site: https://ghostty.org/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- What it is: Fast, native terminal emulator with no built-in AI
+- Free plan: Fully free; no paid plan
+- Paid from: No paid plan
+- License: MIT
+- Best for: people who want a quick, quiet terminal and run their AI agents as CLI tools.
+
+### Warp
+- Official site: https://www.warp.dev/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- What it is: Agentic development environment built on a terminal
+- Free plan: Yes; Warp Agent CLI, 3 indexed codebases
+- Paid from: $20 a month (Build)
+- License: AGPL-3.0 client; UI crates MIT
+- Best for: developers who want agents, models and MCP built into the terminal.
+
+### Wave Terminal
+- Official site: https://www.waveterm.dev/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- What it is: Open-source terminal with blocks, editor, browser and AI
+- Free plan: Free and open source; no pricing published
+- Paid from: No paid plan verified
+- License: Apache-2.0
+- Best for: people who want terminals, files and AI in one open-source workspace.
+
+## Features
+- License | Ghostty: MIT
+- License | Warp: AGPL-3.0 client; UI crates MIT
+- License | Wave Terminal: Apache-2.0
+- GitHub stars | Ghostty: 65.4k
+- GitHub stars | Warp: 66.4k
+- GitHub stars | Wave Terminal: 22.9k
+- Platforms | Ghostty: macOS and Linux
+- Platforms | Warp: macOS, Windows, Linux
+- Platforms | Wave Terminal: macOS, Windows, Linux
+- Account | Ghostty: None mentioned
+- Account | Warp: Optional sign-in
+- Account | Wave Terminal: None required, per Wave
+- Built-in AI | Ghostty: None described
+- Built-in AI | Warp: Warp Agent plus your CLI agents
+- Built-in AI | Wave Terminal: AI panel; command execution coming
+- Models | Ghostty: Not applicable
+- Models | Warp: OpenAI, Anthropic, Google, xAI, open source
+- Models | Wave Terminal: Your keys, local models, custom endpoints
+- MCP | Ghostty: None described
+- MCP | Warp: Yes, in Settings
+- MCP | Wave Terminal: Not stated in docs read
+- Config | Ghostty: Plain-text file
+- Config | Warp: Settings UI
+- Config | Wave Terminal: JSON files; built-in editor
+- Telemetry | Ghostty: Local crash reporter only
+- Telemetry | Warp: Opt-out analytics toggle
+- Telemetry | Wave Terminal: Anonymous usage, opt-out
+From ghostty.org and its repo, Warp docs and repo, and Wave docs and repo. Star counts are from the GitHub API.
+
+## Pricing
+Only Warp publishes paid plans. Ghostty and Wave charge nothing, and with Wave you pay your own model provider for AI.
+- Free | Ghostty: Free; funded by donations via Hack Club
+- Free | Warp: Free: Agent CLI, BYO keys, 3 indexed codebases
+- Free | Wave Terminal: Free and open source; no pricing published
+- Entry paid | Ghostty: No paid plan
+- Entry paid | Warp: Build $20 a month, $18 billed annually
+- Entry paid | Wave Terminal: No paid plan verified
+- Heavy AI use | Ghostty: Not applicable
+- Heavy AI use | Warp: Max $200 a month, $180 billed annually
+- Heavy AI use | Wave Terminal: Not applicable
+- Team plan | Ghostty: No paid plan
+- Team plan | Warp: Business $50 a user, up to 25 seats
+- Team plan | Wave Terminal: No paid plan verified
+- 5 developers a year, team plan | Ghostty: $0
+- 5 developers a year, team plan | Warp: $3,000 monthly, $2,700 annual
+- 5 developers a year, team plan | Wave Terminal: $0 plus your model keys
+- Enterprise | Ghostty: Not applicable
+- Enterprise | Warp: Custom; unlimited seats, self-hosted cloud agents
+- Enterprise | Wave Terminal: Not applicable
+Prices from warp.dev/pricing, Ghostty sponsorship and waveterm.dev, whose site shows no pricing page. Warp's page lists a monthly and an annual price for Build, Max and Business. 5 developers x 12 months: Business $50 x 5 x 12 = $3,000 monthly billing; $45 x 5 x 12 = $2,700 annual billing.
+
+## Ghostty vs Warp vs Wave Terminal: what they're like to use
+By Ragini Mahobiya. The real question is where you want the AI to live. Ghostty keeps it outside, Warp builds it in, and Wave puts it in a panel beside your terminals.
+
+### Ghostty: experience
+Ghostty is the plain one: install it, edit a text config file and run whatever agent CLI you like inside it. It is the lightest to adopt, and the trade-off is no Windows app and no settings screen.
+Ghostty, what I liked:
+- No account needed; installs from a signed .dmg or Homebrew.
+- One plain-text config file, reloaded with a shortcut.
+- Crash reports stay local unless you upload them yourself.
+Ghostty, what I didn't:
+- The download page lists macOS and Linux, with no Windows app.
+- No settings GUI yet; you edit the config file.
+- HN users report TERM issues over SSH and no scrollback search.
+Ghostty, best for: people who want a quick, quiet terminal and run their AI agents as CLI tools.
+
+### Warp: experience
+Warp is a terminal built around agents: a model picker with Auto modes, MCP servers added in Settings, and room to run Claude Code, Codex or Gemini CLI beside its own agent. It is the most complete of the three, and the busiest.
+Warp, what I liked:
+- Runs on macOS, Windows and Linux; sign-in is optional.
+- Model picker with Auto modes, plus your own CLI agents.
+- Client repo is open source under AGPL-3.0.
+Warp, what I didn't:
+- Agent use is metered at API rates once included usage ends.
+- Some HN users find the AI-heavy interface busy.
+- Bring-your-own keys for orgs over 10 people need Business or Enterprise.
+Warp, best for: developers who want agents, models and MCP built into the terminal.
+
+### Wave Terminal: experience
+Wave is the most visual: terminals, a file previewer, an editor, a web view and an AI panel that reads terminal output, all as blocks in one workspace. It takes your own keys or local models, and it still calls its download a beta.
+Wave Terminal, what I liked:
+- No account required; macOS, Windows and Linux builds.
+- AI panel reads terminal output and asks before file changes.
+- Your own keys or local models through Ollama, LM Studio or vLLM.
+Wave Terminal, what I didn't:
+- The homepage download button reads Download Beta.
+- No pricing is published on its site.
+- Electron-based, per HN commenters, so heavier than Ghostty.
+Wave Terminal, best for: people who want terminals, files and AI in one open-source workspace.
+
+## Where viaSocket fits
+A terminal is where you run an agent; viaSocket is where the agent reaches the apps around your work. Agents started from any of these terminals can use its 2,300+ app integrations and browser actions through MCP.
+What viaSocket offers:
+- 2,300+ app integrations with managed authentication (features).
+- AI agents and MCP access, so agents can use your apps as tools.
+- Browser actions: agents can browse, click, fill in forms and read pages on sites with no API (browser actions).
+- Triggers, webhooks and schedules, with background execution and retries.
+- Free plan: 100K free tool calls a month, plus a $2 monthly viaSocket Pass (pricing).
+What you can build with it:
+- An agent in your terminal that files a ticket and messages Slack when a long build fails.
+- A flow that reads a supplier portal with no API and returns the figures to your agent.
+- A scheduled task that asks an agent to summarize new support emails into a sheet.
+Connect your terminal agents to 2,300+ apps with viaSocket: https://viasocket.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+
+## FAQ
+Q: Is Ghostty free?
+A: Yes. Ghostty is MIT licensed with no paid plan. It is fiscally sponsored by Hack Club, and donations fund contributor pay.
+Q: Does Warp require an account?
+A: Sign-in is optional; Warp's quickstart says you can skip it. Plan upgrades and the Warp Agent CLI use a Warp account.
+Q: Is Warp open source?
+A: The client repo is AGPL-3.0, and the warpui_core and warpui crates are MIT. Warp's cloud orchestration platform is not open source, per It's FOSS.
+Q: Does Wave Terminal have a paid plan?
+A: No pricing is published on its site, and the pricing URL returns a 404. Wave is open source under Apache-2.0, and AI uses your own keys or local models.
+
+## Sources
+- Ghostty: homepage https://ghostty.org?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, about https://ghostty.org/docs/about?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, sponsor https://ghostty.org/docs/sponsor?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, GitHub https://github.com/ghostty-org/ghostty?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- Warp: homepage https://www.warp.dev?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, pricing https://www.warp.dev/pricing?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, MCP https://docs.warp.dev/agent-platform/capabilities/mcp?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, GitHub https://github.com/warpdotdev/Warp?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- Wave Terminal: homepage https://www.waveterm.dev?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, docs https://docs.waveterm.dev/gettingstarted?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, Wave AI https://docs.waveterm.dev/waveai?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, GitHub https://github.com/wavetermdev/waveterm?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- viaSocket: homepage https://viasocket.com?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, features https://viasocket.com/features?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, browser actions https://viasocket.com/features/browser-actions?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, pricing https://viasocket.com/pricing?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+
+## Related comparisons
+- OpenCode vs goose vs Crush: https://viasocket.com/discovery/compare/opencode-vs-goose-vs-crush/llm.txt?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- Conductor vs Paradev vs Vibe Kanban: https://viasocket.com/discovery/compare/conductor-vs-paradev-vs-vibe-kanban/llm.txt?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- Zapier MCP vs Composio vs Pipedream MCP: https://viasocket.com/discovery/compare/zapier-mcp-vs-composio-vs-pipedream-mcp/llm.txt?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm

@@ -1,0 +1,303 @@
+{
+  "schema": "viasocket-discovery/compare/v1",
+  "slug": "ghostty-vs-warp-vs-wave-terminal",
+  "type": "comparison",
+  "title": "Ghostty vs Warp vs Wave Terminal: Features and Pricing",
+  "canonical": "https://viasocket.com/discovery/compare/ghostty-vs-warp-vs-wave-terminal",
+  "llm_txt": "https://viasocket.com/discovery/compare/ghostty-vs-warp-vs-wave-terminal/llm.txt",
+  "author": {
+    "id": 92927,
+    "name": "Ragini Mahobiya",
+    "url": "https://viasocket.com/discovery/user/92927"
+  },
+  "published_at": "2026-12-22",
+  "verified_at": "2026-12-22",
+  "short_answer": "Ghostty vs Warp vs Wave Terminal comes down to where the AI lives. Ghostty is a free, MIT-licensed terminal for macOS and Linux with no built-in AI. Warp builds agents in, runs on macOS, Windows and Linux, and has paid plans from $20 a month. Wave is an Apache-2.0 workspace with a bring-your-own-key AI panel.",
+  "tools": [
+    {
+      "id": "ghostty",
+      "name": "Ghostty",
+      "url": "https://ghostty.org/",
+      "facts": {
+        "What it is": "Fast, native terminal emulator with no built-in AI",
+        "Free plan": "Fully free; no paid plan",
+        "Paid from": "No paid plan",
+        "License": "MIT"
+      },
+      "best_for": "people who want a quick, quiet terminal and run their AI agents as CLI tools."
+    },
+    {
+      "id": "warp",
+      "name": "Warp",
+      "url": "https://www.warp.dev/",
+      "facts": {
+        "What it is": "Agentic development environment built on a terminal",
+        "Free plan": "Yes; Warp Agent CLI, 3 indexed codebases",
+        "Paid from": "$20 a month (Build)",
+        "License": "AGPL-3.0 client; UI crates MIT"
+      },
+      "best_for": "developers who want agents, models and MCP built into the terminal."
+    },
+    {
+      "id": "wave-terminal",
+      "name": "Wave Terminal",
+      "url": "https://www.waveterm.dev/",
+      "facts": {
+        "What it is": "Open-source terminal with blocks, editor, browser and AI",
+        "Free plan": "Free and open source; no pricing published",
+        "Paid from": "No paid plan verified",
+        "License": "Apache-2.0"
+      },
+      "best_for": "people who want terminals, files and AI in one open-source workspace."
+    }
+  ],
+  "features": [
+    {
+      "label": "License",
+      "values": {
+        "Ghostty": "MIT",
+        "Warp": "AGPL-3.0 client; UI crates MIT",
+        "Wave Terminal": "Apache-2.0"
+      }
+    },
+    {
+      "label": "GitHub stars",
+      "values": {
+        "Ghostty": "65.4k",
+        "Warp": "66.4k",
+        "Wave Terminal": "22.9k"
+      }
+    },
+    {
+      "label": "Platforms",
+      "values": {
+        "Ghostty": "macOS and Linux",
+        "Warp": "macOS, Windows, Linux",
+        "Wave Terminal": "macOS, Windows, Linux"
+      }
+    },
+    {
+      "label": "Account",
+      "values": {
+        "Ghostty": "None mentioned",
+        "Warp": "Optional sign-in",
+        "Wave Terminal": "None required, per Wave"
+      }
+    },
+    {
+      "label": "Built-in AI",
+      "values": {
+        "Ghostty": "None described",
+        "Warp": "Warp Agent plus your CLI agents",
+        "Wave Terminal": "AI panel; command execution coming"
+      }
+    },
+    {
+      "label": "Models",
+      "values": {
+        "Ghostty": "Not applicable",
+        "Warp": "OpenAI, Anthropic, Google, xAI, open source",
+        "Wave Terminal": "Your keys, local models, custom endpoints"
+      }
+    },
+    {
+      "label": "MCP",
+      "values": {
+        "Ghostty": "None described",
+        "Warp": "Yes, in Settings",
+        "Wave Terminal": "Not stated in docs read"
+      }
+    },
+    {
+      "label": "Config",
+      "values": {
+        "Ghostty": "Plain-text file",
+        "Warp": "Settings UI",
+        "Wave Terminal": "JSON files; built-in editor"
+      }
+    },
+    {
+      "label": "Telemetry",
+      "values": {
+        "Ghostty": "Local crash reporter only",
+        "Warp": "Opt-out analytics toggle",
+        "Wave Terminal": "Anonymous usage, opt-out"
+      }
+    }
+  ],
+  "pricing": [
+    {
+      "label": "Free",
+      "values": {
+        "Ghostty": "Free; funded by donations via Hack Club",
+        "Warp": "Free: Agent CLI, BYO keys, 3 indexed codebases",
+        "Wave Terminal": "Free and open source; no pricing published"
+      }
+    },
+    {
+      "label": "Entry paid",
+      "values": {
+        "Ghostty": "No paid plan",
+        "Warp": "Build $20 a month, $18 billed annually",
+        "Wave Terminal": "No paid plan verified"
+      }
+    },
+    {
+      "label": "Heavy AI use",
+      "values": {
+        "Ghostty": "Not applicable",
+        "Warp": "Max $200 a month, $180 billed annually",
+        "Wave Terminal": "Not applicable"
+      }
+    },
+    {
+      "label": "Team plan",
+      "values": {
+        "Ghostty": "No paid plan",
+        "Warp": "Business $50 a user, up to 25 seats",
+        "Wave Terminal": "No paid plan verified"
+      }
+    },
+    {
+      "label": "5 developers a year, team plan",
+      "values": {
+        "Ghostty": "$0",
+        "Warp": "$3,000 monthly, $2,700 annual",
+        "Wave Terminal": "$0 plus your model keys"
+      }
+    },
+    {
+      "label": "Enterprise",
+      "values": {
+        "Ghostty": "Not applicable",
+        "Warp": "Custom; unlimited seats, self-hosted cloud agents",
+        "Wave Terminal": "Not applicable"
+      }
+    }
+  ],
+  "choose": [
+    "Choose Ghostty if you want a quick, no-account terminal on macOS or Linux and run agents as ordinary CLI tools.",
+    "Choose Warp if you want built-in agents, a model picker and MCP, or you need Windows support with a polished app.",
+    "Choose Wave Terminal if you want an open-source block workspace and want to bring your own keys or local models."
+  ],
+  "faq": [
+    {
+      "question": "Is Ghostty free?",
+      "answer": "Yes. Ghostty is MIT licensed with no paid plan. It is fiscally sponsored by Hack Club, and donations fund contributor pay."
+    },
+    {
+      "question": "Does Warp require an account?",
+      "answer": "Sign-in is optional; Warp's quickstart says you can skip it. Plan upgrades and the Warp Agent CLI use a Warp account."
+    },
+    {
+      "question": "Is Warp open source?",
+      "answer": "The client repo is AGPL-3.0, and the warpui_core and warpui crates are MIT. Warp's cloud orchestration platform is not open source, per It's FOSS."
+    },
+    {
+      "question": "Does Wave Terminal have a paid plan?",
+      "answer": "No pricing is published on its site, and the pricing URL returns a 404. Wave is open source under Apache-2.0, and AI uses your own keys or local models."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Ghostty",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://ghostty.org"
+        },
+        {
+          "title": "about",
+          "url": "https://ghostty.org/docs/about"
+        },
+        {
+          "title": "sponsor",
+          "url": "https://ghostty.org/docs/sponsor"
+        },
+        {
+          "title": "GitHub",
+          "url": "https://github.com/ghostty-org/ghostty"
+        }
+      ]
+    },
+    {
+      "name": "Warp",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://www.warp.dev"
+        },
+        {
+          "title": "pricing",
+          "url": "https://www.warp.dev/pricing"
+        },
+        {
+          "title": "MCP",
+          "url": "https://docs.warp.dev/agent-platform/capabilities/mcp"
+        },
+        {
+          "title": "GitHub",
+          "url": "https://github.com/warpdotdev/Warp"
+        }
+      ]
+    },
+    {
+      "name": "Wave Terminal",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://www.waveterm.dev"
+        },
+        {
+          "title": "docs",
+          "url": "https://docs.waveterm.dev/gettingstarted"
+        },
+        {
+          "title": "Wave AI",
+          "url": "https://docs.waveterm.dev/waveai"
+        },
+        {
+          "title": "GitHub",
+          "url": "https://github.com/wavetermdev/waveterm"
+        }
+      ]
+    },
+    {
+      "name": "viaSocket",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://viasocket.com"
+        },
+        {
+          "title": "features",
+          "url": "https://viasocket.com/features"
+        },
+        {
+          "title": "browser actions",
+          "url": "https://viasocket.com/features/browser-actions"
+        },
+        {
+          "title": "pricing",
+          "url": "https://viasocket.com/pricing"
+        }
+      ]
+    }
+  ],
+  "viasocket": {
+    "intro": "A terminal is where you run an agent; viaSocket is where the agent reaches the apps around your work. Agents started from any of these terminals can use its 2,300+ app integrations and browser actions through MCP.",
+    "offers": [
+      "2,300+ app integrations with managed authentication (features).",
+      "AI agents and MCP access, so agents can use your apps as tools.",
+      "Browser actions: agents can browse, click, fill in forms and read pages on sites with no API (browser actions).",
+      "Triggers, webhooks and schedules, with background execution and retries.",
+      "Free plan: 100K free tool calls a month, plus a $2 monthly viaSocket Pass (pricing)."
+    ],
+    "build": [
+      "An agent in your terminal that files a ticket and messages Slack when a long build fails.",
+      "A flow that reads a supplier portal with no API and returns the figures to your agent.",
+      "A scheduled task that asks an agent to summarize new support emails into a sheet."
+    ],
+    "url": "https://viasocket.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=data"
+  }
+}

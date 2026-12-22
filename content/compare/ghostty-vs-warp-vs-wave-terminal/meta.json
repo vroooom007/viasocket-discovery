@@ -1,0 +1,27 @@
+{
+  "title": "Ghostty vs Warp vs Wave Terminal: Features and Pricing",
+  "description": "Ghostty is free and MIT, Warp has agents from a free plan to $20, Wave is open source with BYOK AI. Platforms, AI and pricing compared.",
+  "canonical": "https://viasocket.com/discovery/compare/ghostty-vs-warp-vs-wave-terminal",
+  "authorId": 92927,
+  "authorName": "Ragini Mahobiya",
+  "publishedAt": "2026-12-22",
+  "category": "Compare",
+  "h1": "Ghostty vs Warp vs Wave Terminal: which terminal fits agent-heavy work",
+  "readMinutes": 6,
+  "dateModified": "2026-12-22",
+  "type": "comparison",
+  "tools": [
+    {
+      "name": "Ghostty",
+      "url": "https://ghostty.org/"
+    },
+    {
+      "name": "Warp",
+      "url": "https://www.warp.dev/"
+    },
+    {
+      "name": "Wave Terminal",
+      "url": "https://www.waveterm.dev/"
+    }
+  ]
+}

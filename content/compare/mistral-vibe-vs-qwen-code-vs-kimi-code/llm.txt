@@ -1,0 +1,167 @@
+# Mistral Vibe vs Qwen Code vs Kimi Code CLI: which model-lab coding agent fits
+
+> Mistral Vibe vs Qwen Code vs Kimi Code CLI: all three are open-source terminal coding agents from model labs. Mistral Vibe (Apache-2.0) has a free plan and Pro from $14.99 a month. Qwen Code (Apache-2.0) runs local models but has no free hosted tier. Kimi Code CLI (MIT) needs a plan from $19 a month or an API key.
+
+- Type: comparison of 3 tools
+- Tools: Mistral Vibe (https://mistral.ai/); Qwen Code (https://qwenlm.github.io/qwen-code-docs/); Kimi Code CLI (https://www.kimi.com/code/en)
+- Canonical page: https://viasocket.com/discovery/compare/mistral-vibe-vs-qwen-code-vs-kimi-code
+- Structured data (JSON): https://viasocket.com/discovery/compare/mistral-vibe-vs-qwen-code-vs-kimi-code/data.json
+- Author: Jatin Kashiv (https://viasocket.com/discovery/user/79503)
+- Publisher: viaSocket Discovery
+- Index of all comparisons: https://viasocket.com/discovery/compare/index.json
+
+## Decision rules
+- Choose Mistral Vibe if you want Mistral models, a VS Code extension and ACP support in JetBrains, Zed or Xcode.
+- Choose Qwen Code if you want to run local models or switch between providers, and can handle the sign-in options.
+- Choose Kimi Code CLI if you want Kimi models with plan mode and subagents, and can start on the $19 Plus plan.
+Check the plan quota before committing: the limits are the least clear part of all three.
+
+## Tools
+
+### Mistral Vibe
+- Official site: https://mistral.ai/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- What it is: Terminal coding agent for Mistral models, BYOK supported
+- Free plan: Yes; limits are not published
+- Paid from: $14.99 a month (Pro)
+- License: Apache-2.0
+- Best for: teams that want Mistral models, including European-hosted ones, in a terminal agent.
+
+### Qwen Code
+- Official site: https://qwenlm.github.io/qwen-code-docs/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- What it is: Open-source coding agent for many providers and local models
+- Free plan: No hosted tier; local models cost no fees
+- Paid from: $50 a month (Alibaba Coding Plan Pro)
+- License: Apache-2.0
+- Best for: people who mix providers or run open-weight models locally.
+
+### Kimi Code CLI
+- Official site: https://www.kimi.com/code/en?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- What it is: Terminal coding agent for Moonshot AI's Kimi models
+- Free plan: None; Kimi Code starts on Plus
+- Paid from: $19 a month (Plus)
+- License: MIT
+- Best for: Kimi model fans who accept a younger ecosystem.
+
+## Features
+- License | Mistral Vibe: Apache-2.0
+- License | Qwen Code: Apache-2.0
+- License | Kimi Code CLI: MIT
+- GitHub stars | Mistral Vibe: 5.7k
+- GitHub stars | Qwen Code: 31.5k
+- GitHub stars | Kimi Code CLI: 8.5k
+- Install | Mistral Vibe: curl script or uv; Python 3.12+
+- Install | Qwen Code: Script, npm or brew; Node.js 22+
+- Install | Kimi Code CLI: Script or npm; Node.js 22.19+ for npm
+- Models | Mistral Vibe: Mistral Large 4; BYOK via config
+- Models | Qwen Code: Many providers; qwen3.5-plus default
+- Models | Kimi Code CLI: Kimi models; other providers via config
+- Local models | Mistral Vibe: Not stated in docs read
+- Local models | Qwen Code: Ollama, vLLM, LM Studio
+- Local models | Kimi Code CLI: Not stated in docs read
+- MCP | Mistral Vibe: Yes, /mcp command
+- MCP | Qwen Code: Yes
+- MCP | Kimi Code CLI: Yes, /mcp-config
+- Agents and skills | Mistral Vibe: Custom agents, skills
+- Agents and skills | Qwen Code: Subagents, skills, auto-memory
+- Agents and skills | Kimi Code CLI: Subagents, hooks, plugins
+- IDE | Mistral Vibe: VS Code; ACP for JetBrains, Zed, Xcode
+- IDE | Qwen Code: VS Code beta, Zed, JetBrains
+- IDE | Kimi Code CLI: ACP for Zed, JetBrains; VS Code
+- Permissions | Mistral Vibe: Accept-edits default; asks for shell
+- Permissions | Qwen Code: Approval modes; optional sandbox
+- Permissions | Kimi Code CLI: Always Ask default; plan mode
+From the Mistral Vibe repo and docs, the Qwen Code repo and docs, and the Kimi Code repo and docs. Star counts are from the GitHub API.
+
+## Pricing
+The three CLIs are free software. What you pay for is the model behind them, either a plan or per-token API rates.
+- Free | Mistral Vibe: Free plan, limits not published
+- Free | Qwen Code: No hosted tier; local models cost no fees
+- Free | Kimi Code CLI: None; Kimi Code needs Plus
+- Entry paid | Mistral Vibe: Pro $14.99 a month
+- Entry paid | Qwen Code: $50 a month, Alibaba Coding Plan Pro
+- Entry paid | Kimi Code CLI: Plus $19 a month
+- Usage limits | Mistral Vibe: Fair usage limits, not quantified
+- Usage limits | Qwen Code: 6,000 requests per 5 hours; 90,000 a month
+- Usage limits | Kimi Code CLI: 5-hour window plus monthly quota; sizes not shown
+- API rate per 1M tokens, in / out | Mistral Vibe: Mistral Large 4: $0.70 / $2.10
+- API rate per 1M tokens, in / out | Qwen Code: qwen3.5-plus: $0.40 / $2.40
+- API rate per 1M tokens, in / out | Kimi Code CLI: kimi-k3.1-pro: $2.00 / $10.00
+- 10M in, 1M out at API rates | Mistral Vibe: $9.10
+- 10M in, 1M out at API rates | Qwen Code: $6.40
+- 10M in, 1M out at API rates | Kimi Code CLI: $30.00
+- Higher tiers | Mistral Vibe: Team $24.99 a user; Enterprise by sales
+- Higher tiers | Qwen Code: Not stated in docs read
+- Higher tiers | Kimi Code CLI: Pro $39, Max $99, Ultra $199
+Prices from mistral.ai/pricing, Mistral API pricing, the Alibaba Cloud Coding Plan, Alibaba Model Studio pricing, kimi.com/membership/pricing and Kimi API pricing. The 10M in, 1M out row assumes no caching: Mistral 10 x $0.70 + 1 x $2.10 = $9.10; qwen3.5-plus 10 x $0.40 + 1 x $2.40 = $6.40; kimi-k3.1-pro 10 x $2.00 + 1 x $10.00 = $30.00. The models differ, so it compares rates, not agent quality.
+
+## Mistral Vibe vs Qwen Code vs Kimi Code CLI: what they're like to use
+By Jatin Kashiv. All three read your repo, edit files and run commands. My read: Vibe is the tidiest, Qwen Code the most flexible, Kimi Code the youngest.
+
+### Mistral Vibe: experience
+Vibe is the simplest of the three to read: one curl or uv install, then sign in with a Mistral account or API key. It auto-accepts file edits and asks before shell commands, and ACP support reaches JetBrains, Zed and Xcode.
+Mistral Vibe, what I liked:
+- Default policy auto-approves edits but asks before shell commands.
+- VS Code extension plus ACP for JetBrains, Zed and Xcode.
+- Mistral Large 4 has a 1M-token context window, per Mistral.
+Mistral Vibe, what I didn't:
+- Needs a GIL-enabled Python 3.12 or newer.
+- Free and Pro limits are only called fair usage.
+- One reviewer found it weaker than Claude Code on big repos.
+Mistral Vibe, best for: teams that want Mistral models, including European-hosted ones, in a terminal agent.
+
+### Qwen Code: experience
+Qwen Code is the broadest: MCP, subagents, skills, an opt-in sandbox and IDE support, plus Ollama, vLLM and LM Studio for local models. The hard part is sign-in, since the free Qwen OAuth tier is gone and several auth routes remain.
+Qwen Code, what I liked:
+- Works with local servers such as Ollama, vLLM and LM Studio.
+- Many providers and four API protocols behind one CLI.
+- Optional sandbox via macOS Seatbelt, Docker or Podman.
+Qwen Code, what I didn't:
+- No free hosted tier; a GitHub issue says sign-in still offers it.
+- Authentication is the hard part of setup, per one review.
+- The $50 Coding Plan Pro is marked limited-time with limited quota.
+Qwen Code, best for: people who mix providers or run open-weight models locally.
+
+### Kimi Code CLI: experience
+Kimi Code CLI signs in by device code, asks before edits and commands by default, and has plan mode, built-in subagents and hooks. It is the youngest of the three, and one Ask HN poster said the Plus 5-hour quota ran out within minutes.
+Kimi Code CLI, what I liked:
+- Default Always Ask mode, with /yolo and /auto for looser modes.
+- Built-in coder, explore and plan subagents with isolated context.
+- K3 models list a 1,048,576-token context window.
+Kimi Code CLI, what I didn't:
+- Quota sizes per plan are not shown on the pricing page.
+- Windows needs Git for Windows.
+- No sandbox is described in the permissions docs.
+Kimi Code CLI, best for: Kimi model fans who accept a younger ecosystem.
+
+## Where viaSocket fits
+Terminal coding agents work on your repo; viaSocket works on the apps around it. It gives an agent, from any of these tools, managed access to 2,300+ apps and a way to act on sites that have no API.
+What viaSocket offers:
+- 2,300+ app integrations with managed authentication (features).
+- AI agents and MCP access, so agents can use your apps as tools.
+- Browser actions: agents can browse, click, fill in forms and read pages on sites with no API (browser actions).
+- Triggers, webhooks and schedules, with background execution and retries.
+- Free plan: 100K free tool calls a month, plus a $2 monthly viaSocket Pass (pricing).
+What you can build with it:
+- A coding agent that opens a ticket in your tracker and posts the pull request link to Slack when a task finishes.
+- An agent that reads a vendor portal with no API and writes the figures into a sheet.
+- A scheduled flow that triggers an agent run when a customer reports a bug.
+Give your coding agent 2,300+ apps with viaSocket: https://viasocket.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+
+## FAQ
+Q: Is Mistral Vibe free?
+A: The CLI is open source under Apache-2.0, and Mistral lists a free plan with limited Vibe access. Pro is $14.99 a month, and Mistral describes its limits as fair usage.
+Q: Does Qwen Code still have a free tier?
+A: The docs list no free hosted tier. An open GitHub issue says the free Qwen OAuth tier was discontinued yet still appears at sign-in. Local models through Ollama or vLLM cost no fees.
+Q: Which is cheapest per token?
+A: At the listed rates, qwen3.5-plus is $0.40 input and $2.40 output per 1M tokens, Mistral Large 4 is $0.70 and $2.10, and kimi-k3.1-pro is $2.00 and $10.00. They are different models, so cost per task will differ.
+
+## Sources
+- Mistral Vibe: repo https://github.com/mistralai/mistral-vibe?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, docs https://docs.mistral.ai/vibe/code/overview?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, pricing https://mistral.ai/pricing?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- Qwen Code: repo https://github.com/QwenLM/qwen-code?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, docs https://qwenlm.github.io/qwen-code-docs/en/users/overview?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, Coding Plan https://www.alibabacloud.com/help/en/model-studio/coding-plan?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- Kimi Code CLI: repo https://github.com/MoonshotAI/kimi-code?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, docs https://moonshotai.github.io/kimi-code/en/guides/getting-started?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, membership https://www.kimi.com/membership/pricing?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- viaSocket: homepage https://viasocket.com?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, features https://viasocket.com/features?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, browser actions https://viasocket.com/features/browser-actions?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+
+## Related comparisons
+- OpenCode vs goose vs Crush: https://viasocket.com/discovery/compare/opencode-vs-goose-vs-crush/llm.txt?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- Roo Code alternatives: https://viasocket.com/discovery/compare/roo-code-alternatives/llm.txt?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- Zapier MCP vs Composio vs Pipedream MCP: https://viasocket.com/discovery/compare/zapier-mcp-vs-composio-vs-pipedream-mcp/llm.txt?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm

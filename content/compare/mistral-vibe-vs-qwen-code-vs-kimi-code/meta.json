@@ -1,0 +1,27 @@
+{
+  "title": "Mistral Vibe vs Qwen Code vs Kimi Code: Pricing, Features",
+  "description": "Mistral Vibe is Apache-2.0 from $14.99, Qwen Code has no free hosted tier, Kimi Code starts at $19. Features, pricing and API costs compared.",
+  "canonical": "https://viasocket.com/discovery/compare/mistral-vibe-vs-qwen-code-vs-kimi-code",
+  "authorId": 79503,
+  "authorName": "Jatin Kashiv",
+  "publishedAt": "2026-12-22",
+  "category": "Compare",
+  "h1": "Mistral Vibe vs Qwen Code vs Kimi Code CLI: which model-lab coding agent fits",
+  "readMinutes": 6,
+  "dateModified": "2026-12-22",
+  "type": "comparison",
+  "tools": [
+    {
+      "name": "Mistral Vibe",
+      "url": "https://mistral.ai/"
+    },
+    {
+      "name": "Qwen Code",
+      "url": "https://qwenlm.github.io/qwen-code-docs/"
+    },
+    {
+      "name": "Kimi Code CLI",
+      "url": "https://www.kimi.com/code/en"
+    }
+  ]
+}

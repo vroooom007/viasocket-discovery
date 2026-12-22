@@ -1,0 +1,283 @@
+{
+  "schema": "viasocket-discovery/compare/v1",
+  "slug": "mistral-vibe-vs-qwen-code-vs-kimi-code",
+  "type": "comparison",
+  "title": "Mistral Vibe vs Qwen Code vs Kimi Code: Pricing, Features",
+  "canonical": "https://viasocket.com/discovery/compare/mistral-vibe-vs-qwen-code-vs-kimi-code",
+  "llm_txt": "https://viasocket.com/discovery/compare/mistral-vibe-vs-qwen-code-vs-kimi-code/llm.txt",
+  "author": {
+    "id": 79503,
+    "name": "Jatin Kashiv",
+    "url": "https://viasocket.com/discovery/user/79503"
+  },
+  "published_at": "2026-12-22",
+  "verified_at": "2026-12-22",
+  "short_answer": "Mistral Vibe vs Qwen Code vs Kimi Code CLI: all three are open-source terminal coding agents from model labs. Mistral Vibe (Apache-2.0) has a free plan and Pro from $14.99 a month. Qwen Code (Apache-2.0) runs local models but has no free hosted tier. Kimi Code CLI (MIT) needs a plan from $19 a month or an API key.",
+  "tools": [
+    {
+      "id": "mistral-vibe",
+      "name": "Mistral Vibe",
+      "url": "https://mistral.ai/",
+      "facts": {
+        "What it is": "Terminal coding agent for Mistral models, BYOK supported",
+        "Free plan": "Yes; limits are not published",
+        "Paid from": "$14.99 a month (Pro)",
+        "License": "Apache-2.0"
+      },
+      "best_for": "teams that want Mistral models, including European-hosted ones, in a terminal agent."
+    },
+    {
+      "id": "qwen-code",
+      "name": "Qwen Code",
+      "url": "https://qwenlm.github.io/qwen-code-docs/",
+      "facts": {
+        "What it is": "Open-source coding agent for many providers and local models",
+        "Free plan": "No hosted tier; local models cost no fees",
+        "Paid from": "$50 a month (Alibaba Coding Plan Pro)",
+        "License": "Apache-2.0"
+      },
+      "best_for": "people who mix providers or run open-weight models locally."
+    },
+    {
+      "id": "kimi-code-cli",
+      "name": "Kimi Code CLI",
+      "url": "https://www.kimi.com/code/en",
+      "facts": {
+        "What it is": "Terminal coding agent for Moonshot AI's Kimi models",
+        "Free plan": "None; Kimi Code starts on Plus",
+        "Paid from": "$19 a month (Plus)",
+        "License": "MIT"
+      },
+      "best_for": "Kimi model fans who accept a younger ecosystem."
+    }
+  ],
+  "features": [
+    {
+      "label": "License",
+      "values": {
+        "Mistral Vibe": "Apache-2.0",
+        "Qwen Code": "Apache-2.0",
+        "Kimi Code CLI": "MIT"
+      }
+    },
+    {
+      "label": "GitHub stars",
+      "values": {
+        "Mistral Vibe": "5.7k",
+        "Qwen Code": "31.5k",
+        "Kimi Code CLI": "8.5k"
+      }
+    },
+    {
+      "label": "Install",
+      "values": {
+        "Mistral Vibe": "curl script or uv; Python 3.12+",
+        "Qwen Code": "Script, npm or brew; Node.js 22+",
+        "Kimi Code CLI": "Script or npm; Node.js 22.19+ for npm"
+      }
+    },
+    {
+      "label": "Models",
+      "values": {
+        "Mistral Vibe": "Mistral Large 4; BYOK via config",
+        "Qwen Code": "Many providers; qwen3.5-plus default",
+        "Kimi Code CLI": "Kimi models; other providers via config"
+      }
+    },
+    {
+      "label": "Local models",
+      "values": {
+        "Mistral Vibe": "Not stated in docs read",
+        "Qwen Code": "Ollama, vLLM, LM Studio",
+        "Kimi Code CLI": "Not stated in docs read"
+      }
+    },
+    {
+      "label": "MCP",
+      "values": {
+        "Mistral Vibe": "Yes, /mcp command",
+        "Qwen Code": "Yes",
+        "Kimi Code CLI": "Yes, /mcp-config"
+      }
+    },
+    {
+      "label": "Agents and skills",
+      "values": {
+        "Mistral Vibe": "Custom agents, skills",
+        "Qwen Code": "Subagents, skills, auto-memory",
+        "Kimi Code CLI": "Subagents, hooks, plugins"
+      }
+    },
+    {
+      "label": "IDE",
+      "values": {
+        "Mistral Vibe": "VS Code; ACP for JetBrains, Zed, Xcode",
+        "Qwen Code": "VS Code beta, Zed, JetBrains",
+        "Kimi Code CLI": "ACP for Zed, JetBrains; VS Code"
+      }
+    },
+    {
+      "label": "Permissions",
+      "values": {
+        "Mistral Vibe": "Accept-edits default; asks for shell",
+        "Qwen Code": "Approval modes; optional sandbox",
+        "Kimi Code CLI": "Always Ask default; plan mode"
+      }
+    }
+  ],
+  "pricing": [
+    {
+      "label": "Free",
+      "values": {
+        "Mistral Vibe": "Free plan, limits not published",
+        "Qwen Code": "No hosted tier; local models cost no fees",
+        "Kimi Code CLI": "None; Kimi Code needs Plus"
+      }
+    },
+    {
+      "label": "Entry paid",
+      "values": {
+        "Mistral Vibe": "Pro $14.99 a month",
+        "Qwen Code": "$50 a month, Alibaba Coding Plan Pro",
+        "Kimi Code CLI": "Plus $19 a month"
+      }
+    },
+    {
+      "label": "Usage limits",
+      "values": {
+        "Mistral Vibe": "Fair usage limits, not quantified",
+        "Qwen Code": "6,000 requests per 5 hours; 90,000 a month",
+        "Kimi Code CLI": "5-hour window plus monthly quota; sizes not shown"
+      }
+    },
+    {
+      "label": "API rate per 1M tokens, in / out",
+      "values": {
+        "Mistral Vibe": "Mistral Large 4: $0.70 / $2.10",
+        "Qwen Code": "qwen3.5-plus: $0.40 / $2.40",
+        "Kimi Code CLI": "kimi-k3.1-pro: $2.00 / $10.00"
+      }
+    },
+    {
+      "label": "10M in, 1M out at API rates",
+      "values": {
+        "Mistral Vibe": "$9.10",
+        "Qwen Code": "$6.40",
+        "Kimi Code CLI": "$30.00"
+      }
+    },
+    {
+      "label": "Higher tiers",
+      "values": {
+        "Mistral Vibe": "Team $24.99 a user; Enterprise by sales",
+        "Qwen Code": "Not stated in docs read",
+        "Kimi Code CLI": "Pro $39, Max $99, Ultra $199"
+      }
+    }
+  ],
+  "choose": [
+    "Choose Mistral Vibe if you want Mistral models, a VS Code extension and ACP support in JetBrains, Zed or Xcode.",
+    "Choose Qwen Code if you want to run local models or switch between providers, and can handle the sign-in options.",
+    "Choose Kimi Code CLI if you want Kimi models with plan mode and subagents, and can start on the $19 Plus plan."
+  ],
+  "faq": [
+    {
+      "question": "Is Mistral Vibe free?",
+      "answer": "The CLI is open source under Apache-2.0, and Mistral lists a free plan with limited Vibe access. Pro is $14.99 a month, and Mistral describes its limits as fair usage."
+    },
+    {
+      "question": "Does Qwen Code still have a free tier?",
+      "answer": "The docs list no free hosted tier. An open GitHub issue says the free Qwen OAuth tier was discontinued yet still appears at sign-in. Local models through Ollama or vLLM cost no fees."
+    },
+    {
+      "question": "Which is cheapest per token?",
+      "answer": "At the listed rates, qwen3.5-plus is $0.40 input and $2.40 output per 1M tokens, Mistral Large 4 is $0.70 and $2.10, and kimi-k3.1-pro is $2.00 and $10.00. They are different models, so cost per task will differ."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Mistral Vibe",
+      "links": [
+        {
+          "title": "repo",
+          "url": "https://github.com/mistralai/mistral-vibe"
+        },
+        {
+          "title": "docs",
+          "url": "https://docs.mistral.ai/vibe/code/overview"
+        },
+        {
+          "title": "pricing",
+          "url": "https://mistral.ai/pricing"
+        }
+      ]
+    },
+    {
+      "name": "Qwen Code",
+      "links": [
+        {
+          "title": "repo",
+          "url": "https://github.com/QwenLM/qwen-code"
+        },
+        {
+          "title": "docs",
+          "url": "https://qwenlm.github.io/qwen-code-docs/en/users/overview"
+        },
+        {
+          "title": "Coding Plan",
+          "url": "https://www.alibabacloud.com/help/en/model-studio/coding-plan"
+        }
+      ]
+    },
+    {
+      "name": "Kimi Code CLI",
+      "links": [
+        {
+          "title": "repo",
+          "url": "https://github.com/MoonshotAI/kimi-code"
+        },
+        {
+          "title": "docs",
+          "url": "https://moonshotai.github.io/kimi-code/en/guides/getting-started"
+        },
+        {
+          "title": "membership",
+          "url": "https://www.kimi.com/membership/pricing"
+        }
+      ]
+    },
+    {
+      "name": "viaSocket",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://viasocket.com"
+        },
+        {
+          "title": "features",
+          "url": "https://viasocket.com/features"
+        },
+        {
+          "title": "browser actions",
+          "url": "https://viasocket.com/features/browser-actions"
+        }
+      ]
+    }
+  ],
+  "viasocket": {
+    "intro": "Terminal coding agents work on your repo; viaSocket works on the apps around it. It gives an agent, from any of these tools, managed access to 2,300+ apps and a way to act on sites that have no API.",
+    "offers": [
+      "2,300+ app integrations with managed authentication (features).",
+      "AI agents and MCP access, so agents can use your apps as tools.",
+      "Browser actions: agents can browse, click, fill in forms and read pages on sites with no API (browser actions).",
+      "Triggers, webhooks and schedules, with background execution and retries.",
+      "Free plan: 100K free tool calls a month, plus a $2 monthly viaSocket Pass (pricing)."
+    ],
+    "build": [
+      "A coding agent that opens a ticket in your tracker and posts the pull request link to Slack when a task finishes.",
+      "An agent that reads a vendor portal with no API and writes the figures into a sheet.",
+      "A scheduled flow that triggers an agent run when a customer reports a bug."
+    ],
+    "url": "https://viasocket.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=data"
+  }
+}
