@@ -1,0 +1,312 @@
+{
+  "schema": "viasocket-discovery/compare/v1",
+  "slug": "paraph-vs-hedgedoc-vs-docmost",
+  "type": "comparison",
+  "title": "Paraph vs HedgeDoc vs Docmost: Features, Pricing",
+  "canonical": "https://viasocket.com/discovery/compare/paraph-vs-hedgedoc-vs-docmost",
+  "llm_txt": "https://viasocket.com/discovery/compare/paraph-vs-hedgedoc-vs-docmost/llm.txt",
+  "author": {
+    "id": 22351,
+    "name": "Abhijeet Singh",
+    "url": "https://viasocket.com/discovery/user/22351"
+  },
+  "published_at": "2026-12-23",
+  "verified_at": "2026-12-23",
+  "short_answer": "Paraph, HedgeDoc and Docmost are self-hosted tools for writing docs together. Paraph is a new Markdown editor with suggestions and a built-in MCP server. HedgeDoc is a plain shared Markdown pad. Docmost is a Confluence-style wiki, with MCP, API and SSO behind a paid license from $6 a seat a month.",
+  "tools": [
+    {
+      "id": "paraph",
+      "name": "Paraph",
+      "url": "https://paraph.page/",
+      "facts": {
+        "What it is": "Markdown docs with suggestions, approvals and MCP",
+        "License": "AGPL-3.0",
+        "GitHub stars": "107",
+        "Paid plan": "None listed; free to self-host"
+      },
+      "best_for": "teams that want tracked changes and agent edits on Markdown."
+    },
+    {
+      "id": "hedgedoc",
+      "name": "HedgeDoc",
+      "url": "https://hedgedoc.org/",
+      "facts": {
+        "What it is": "Real-time collaborative Markdown notes",
+        "License": "AGPL-3.0",
+        "GitHub stars": "7.6k",
+        "Paid plan": "None listed; free to self-host"
+      },
+      "best_for": "quick shared Markdown notes and slides for small teams or communities."
+    },
+    {
+      "id": "docmost",
+      "name": "Docmost",
+      "url": "https://docmost.com/",
+      "facts": {
+        "What it is": "Self-hosted wiki, open-source Confluence and Notion alternative",
+        "License": "AGPL-3.0 core; paid ee code",
+        "GitHub stars": "22.7k",
+        "Paid plan": "Business, $6 a seat a month, yearly"
+      },
+      "best_for": "teams replacing Confluence or Notion with a self-hosted wiki."
+    }
+  ],
+  "features": [
+    {
+      "label": "License",
+      "values": {
+        "Paraph": "AGPL-3.0",
+        "HedgeDoc": "AGPL-3.0",
+        "Docmost": "AGPL-3.0 core; ee folders under a paid license"
+      }
+    },
+    {
+      "label": "Adoption",
+      "values": {
+        "Paraph": "107 stars; latest v0.3.3",
+        "HedgeDoc": "7.6k stars; latest 1.12.3",
+        "Docmost": "22.7k stars; latest v0.98.2"
+      }
+    },
+    {
+      "label": "Editor",
+      "values": {
+        "Paraph": "Rich text and Markdown source",
+        "HedgeDoc": "Markdown notes; slides and diagrams",
+        "Docmost": "Rich text with slash menu"
+      }
+    },
+    {
+      "label": "Review",
+      "values": {
+        "Paraph": "Suggesting mode, comments, approvals",
+        "HedgeDoc": "Revisions with revert",
+        "Docmost": "Comments; page verification on Enterprise"
+      }
+    },
+    {
+      "label": "MCP",
+      "values": {
+        "Paraph": "Built in; Suggest-only tokens",
+        "HedgeDoc": "None in its docs",
+        "Docmost": "Server included; Business or higher"
+      }
+    },
+    {
+      "label": "API",
+      "values": {
+        "Paraph": "REST API and scoped tokens",
+        "HedgeDoc": "HTTP endpoints for notes and export",
+        "Docmost": "REST API; paid license"
+      }
+    },
+    {
+      "label": "Self-host",
+      "values": {
+        "Paraph": "One binary or container; SQLite or PostgreSQL",
+        "HedgeDoc": "Docker image or manual install",
+        "Docmost": "Docker Compose with PostgreSQL and Redis"
+      }
+    },
+    {
+      "label": "Sign-in",
+      "values": {
+        "Paraph": "OIDC and a local admin",
+        "HedgeDoc": "Local accounts, LDAP, OAuth, SAML",
+        "Docmost": "SAML, OIDC, LDAP on paid plans"
+      }
+    },
+    {
+      "label": "Structure",
+      "values": {
+        "Paraph": "Personal and team spaces, folders, tags",
+        "HedgeDoc": "Notes with per-note permissions",
+        "Docmost": "Spaces, groups, nested pages"
+      }
+    }
+  ],
+  "pricing": [
+    {
+      "label": "Software",
+      "values": {
+        "Paraph": "$0, AGPL-3.0",
+        "HedgeDoc": "$0, AGPL-3.0",
+        "Docmost": "Community, $0. AGPL-3.0 core"
+      }
+    },
+    {
+      "label": "Paid plan",
+      "values": {
+        "Paraph": "None listed",
+        "HedgeDoc": "None listed",
+        "Docmost": "Business, $6 a seat a month, billed yearly; 10 seats minimum"
+      }
+    },
+    {
+      "label": "A paid plan adds",
+      "values": {
+        "Paraph": "Not applicable",
+        "HedgeDoc": "Not applicable",
+        "Docmost": "MCP, AI, SSO, API keys, Bases, page-level permissions"
+      }
+    },
+    {
+      "label": "Cost for 10 users",
+      "values": {
+        "Paraph": "$0 plus your server",
+        "HedgeDoc": "$0 plus your server",
+        "Docmost": "$0 Community; $60 a month ($720 a year) on Business"
+      }
+    },
+    {
+      "label": "Enterprise",
+      "values": {
+        "Paraph": "None listed",
+        "HedgeDoc": "None listed",
+        "Docmost": "Custom; SCIM, audit logs, air-gapped ready"
+      }
+    }
+  ],
+  "choose": [
+    "Choose Paraph if you want tracked suggestions on Markdown and a free MCP server where agents can only propose edits.",
+    "Choose HedgeDoc if you want a plain shared Markdown pad with slides, and you do not need new features.",
+    "Choose Docmost if you want a multi-space team wiki and can pay $6 a seat a month for MCP, API or SSO."
+  ],
+  "faq": [
+    {
+      "question": "What is the difference between Paraph, HedgeDoc and Docmost?",
+      "answer": "Paraph is a Markdown editor with suggesting mode, approvals and MCP. HedgeDoc is a real-time Markdown pad with slides. Docmost is a wiki with spaces, groups and a rich-text editor."
+    },
+    {
+      "question": "Which of them has an MCP server?",
+      "answer": "Paraph includes one, with Suggest-only tokens for agents. Docmost has one, but it needs a Business or Enterprise license. HedgeDoc's docs list none."
+    },
+    {
+      "question": "Are Paraph, HedgeDoc and Docmost free to self-host?",
+      "answer": "Yes. Their cores are AGPL-3.0 and free. Docmost also sells Business at $6 a seat a month, billed yearly, with a 10 seat minimum."
+    },
+    {
+      "question": "Which is easiest to run?",
+      "answer": "Paraph is one binary or container on SQLite or PostgreSQL. HedgeDoc runs as a Docker image or manual install with a database. Docmost's Compose file adds PostgreSQL and Redis."
+    },
+    {
+      "question": "How established are they?",
+      "answer": "Docmost has about 22.7k GitHub stars and HedgeDoc about 7.6k. Paraph has about 107 and ships v0.3 releases. HedgeDoc 1.x is maintenance-only."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Paraph",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://paraph.page"
+        },
+        {
+          "title": "GitHub",
+          "url": "https://github.com/mr-karan/paraph"
+        },
+        {
+          "title": "MCP guide",
+          "url": "https://github.com/mr-karan/paraph/blob/main/docs/mcp-agents.md"
+        },
+        {
+          "title": "self-hosting",
+          "url": "https://github.com/mr-karan/paraph/blob/main/docs/self-hosting.md"
+        },
+        {
+          "title": "Show HN",
+          "url": "https://news.ycombinator.com/item?id=51010129"
+        }
+      ]
+    },
+    {
+      "name": "HedgeDoc",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://hedgedoc.org"
+        },
+        {
+          "title": "docs",
+          "url": "https://docs.hedgedoc.org/"
+        },
+        {
+          "title": "API",
+          "url": "https://docs.hedgedoc.org/dev/api/"
+        },
+        {
+          "title": "permissions",
+          "url": "https://docs.hedgedoc.org/references/permissions/"
+        },
+        {
+          "title": "GitHub",
+          "url": "https://github.com/hedgedoc/hedgedoc"
+        }
+      ]
+    },
+    {
+      "name": "Docmost",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://docmost.com"
+        },
+        {
+          "title": "pricing",
+          "url": "https://docmost.com/pricing"
+        },
+        {
+          "title": "docs",
+          "url": "https://docmost.com/docs"
+        },
+        {
+          "title": "MCP",
+          "url": "https://docmost.com/docs/user-guide/mcp"
+        },
+        {
+          "title": "GitHub",
+          "url": "https://github.com/docmost/docmost"
+        }
+      ]
+    },
+    {
+      "name": "viaSocket",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://viasocket.com"
+        },
+        {
+          "title": "features",
+          "url": "https://viasocket.com/features"
+        },
+        {
+          "title": "browser actions",
+          "url": "https://viasocket.com/features/browser-actions"
+        },
+        {
+          "title": "pricing",
+          "url": "https://viasocket.com/pricing"
+        }
+      ]
+    }
+  ],
+  "viasocket": {
+    "intro": "viaSocket is not a docs tool and is not part of this comparison. It connects whichever one you pick to the rest of your stack, so doc events can trigger work elsewhere and agents can reach your apps.",
+    "offers": [
+      "2,300+ app integrations with managed authentication (features).",
+      "Triggers and webhooks, with background execution and retries.",
+      "Custom API requests, for tools with an HTTP API but no ready-made action.",
+      "AI agents and MCP access, so agents can use your apps as tools.",
+      "Browser actions: agents can browse, click, fill in forms and read pages on sites with no API (browser actions).",
+      "Free plan: 100K free tool calls a month plus a $2 viaSocket Pass for AI and built-in tools (pricing)."
+    ],
+    "build": [
+      "A flow that receives a Paraph webhook and posts it to a team channel.",
+      "An agent that reads docs through an MCP server or HTTP API, then files tasks in a tracker.",
+      "An agent that pulls a report from a portal with no API in the browser and saves it into a doc."
+    ],
+    "url": "https://viasocket.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=data"
+  }
+}

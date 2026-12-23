@@ -1,0 +1,169 @@
+# Paraph vs HedgeDoc vs Docmost: self-hosted Markdown and docs tools compared
+
+> Paraph, HedgeDoc and Docmost are self-hosted tools for writing docs together. Paraph is a new Markdown editor with suggestions and a built-in MCP server. HedgeDoc is a plain shared Markdown pad. Docmost is a Confluence-style wiki, with MCP, API and SSO behind a paid license from $6 a seat a month.
+
+- Type: comparison of 3 tools
+- Tools: Paraph (https://paraph.page/); HedgeDoc (https://hedgedoc.org/); Docmost (https://docmost.com/)
+- Canonical page: https://viasocket.com/discovery/compare/paraph-vs-hedgedoc-vs-docmost
+- Structured data (JSON): https://viasocket.com/discovery/compare/paraph-vs-hedgedoc-vs-docmost/data.json
+- Author: Abhijeet Singh (https://viasocket.com/discovery/user/22351)
+- Publisher: viaSocket Discovery
+- Index of all comparisons: https://viasocket.com/discovery/compare/index.json
+
+## Decision rules
+- Choose Paraph if you want tracked suggestions on Markdown and a free MCP server where agents can only propose edits.
+- Choose HedgeDoc if you want a plain shared Markdown pad with slides, and you do not need new features.
+- Choose Docmost if you want a multi-space team wiki and can pay $6 a seat a month for MCP, API or SSO.
+All three cores are AGPL-3.0, so try each with a small team before moving real documents.
+
+## Tools
+
+### Paraph
+- Official site: https://paraph.page/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- What it is: Markdown docs with suggestions, approvals and MCP
+- License: AGPL-3.0
+- GitHub stars: 107
+- Paid plan: None listed; free to self-host
+- Best for: teams that want tracked changes and agent edits on Markdown.
+
+### HedgeDoc
+- Official site: https://hedgedoc.org/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- What it is: Real-time collaborative Markdown notes
+- License: AGPL-3.0
+- GitHub stars: 7.6k
+- Paid plan: None listed; free to self-host
+- Best for: quick shared Markdown notes and slides for small teams or communities.
+
+### Docmost
+- Official site: https://docmost.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- What it is: Self-hosted wiki, open-source Confluence and Notion alternative
+- License: AGPL-3.0 core; paid ee code
+- GitHub stars: 22.7k
+- Paid plan: Business, $6 a seat a month, yearly
+- Best for: teams replacing Confluence or Notion with a self-hosted wiki.
+
+## Features
+- License | Paraph: AGPL-3.0
+- License | HedgeDoc: AGPL-3.0
+- License | Docmost: AGPL-3.0 core; ee folders under a paid license
+- Adoption | Paraph: 107 stars; latest v0.3.3
+- Adoption | HedgeDoc: 7.6k stars; latest 1.12.3
+- Adoption | Docmost: 22.7k stars; latest v0.98.2
+- Editor | Paraph: Rich text and Markdown source
+- Editor | HedgeDoc: Markdown notes; slides and diagrams
+- Editor | Docmost: Rich text with slash menu
+- Review | Paraph: Suggesting mode, comments, approvals
+- Review | HedgeDoc: Revisions with revert
+- Review | Docmost: Comments; page verification on Enterprise
+- MCP | Paraph: Built in; Suggest-only tokens
+- MCP | HedgeDoc: None in its docs
+- MCP | Docmost: Server included; Business or higher
+- API | Paraph: REST API and scoped tokens
+- API | HedgeDoc: HTTP endpoints for notes and export
+- API | Docmost: REST API; paid license
+- Self-host | Paraph: One binary or container; SQLite or PostgreSQL
+- Self-host | HedgeDoc: Docker image or manual install
+- Self-host | Docmost: Docker Compose with PostgreSQL and Redis
+- Sign-in | Paraph: OIDC and a local admin
+- Sign-in | HedgeDoc: Local accounts, LDAP, OAuth, SAML
+- Sign-in | Docmost: SAML, OIDC, LDAP on paid plans
+- Structure | Paraph: Personal and team spaces, folders, tags
+- Structure | HedgeDoc: Notes with per-note permissions
+- Structure | Docmost: Spaces, groups, nested pages
+From Paraph docs, HedgeDoc docs, Docmost docs and GitHub.
+
+## Pricing
+All three are free to self-host. Only Docmost sells paid plans, and its pricing page lists self-managed editions.
+- Software | Paraph: $0, AGPL-3.0
+- Software | HedgeDoc: $0, AGPL-3.0
+- Software | Docmost: Community, $0. AGPL-3.0 core
+- Paid plan | Paraph: None listed
+- Paid plan | HedgeDoc: None listed
+- Paid plan | Docmost: Business, $6 a seat a month, billed yearly; 10 seats minimum
+- A paid plan adds | Paraph: Not applicable
+- A paid plan adds | HedgeDoc: Not applicable
+- A paid plan adds | Docmost: MCP, AI, SSO, API keys, Bases, page-level permissions
+- Cost for 10 users | Paraph: $0 plus your server
+- Cost for 10 users | HedgeDoc: $0 plus your server
+- Cost for 10 users | Docmost: $0 Community; $60 a month ($720 a year) on Business
+- Enterprise | Paraph: None listed
+- Enterprise | HedgeDoc: None listed
+- Enterprise | Docmost: Custom; SCIM, audit logs, air-gapped ready
+Prices from docmost.com/pricing, paraph.page and hedgedoc.org. Business total is 10 seats x $6.
+
+## Paraph vs HedgeDoc vs Docmost: what they're like to use
+By Abhijeet Singh. These three solve different problems. HedgeDoc is a shared notepad, Docmost is a wiki, and Paraph sits between them with a review workflow built for people and agents working on the same file.
+
+### Paraph: experience
+The most opinionated of the three about review. It reads like Google Docs for Markdown: suggesting mode, margin comments and approvals that go stale when the text changes. Setup is a Compose file that writes a generated admin password to an env file, plus a TLS reverse proxy.
+Paraph, what I liked:
+- Suggest-only MCP tokens: agents propose edits, people accept.
+- Rich text and Markdown source edit the same document.
+- One Rust binary or container, on SQLite or PostgreSQL.
+Paraph, what I didn't:
+- Very young: v0.3 releases and about 107 GitHub stars.
+- Git sync is marked experimental.
+- Early feedback calls the default UI generic.
+Paraph, best for: teams that want tracked changes and agent edits on Markdown.
+
+### HedgeDoc: experience
+The classic pad: open a note, share the link, type together. It also builds slides and diagrams from Markdown. The 1.x line is maintenance-only while HedgeDoc 2 is rewritten, so expect stability over new features. Its own sample Compose file is marked as not for production use.
+HedgeDoc, what I liked:
+- Share a link and co-edit Markdown with no setup per note.
+- Slides from Markdown, powered by reveal.js.
+- Per-note permissions from Freely to Private.
+HedgeDoc, what I didn't:
+- 1.x takes no new features; the rewrite lives on another branch.
+- One server process per database; multiple instances are unsupported.
+- Releases 1.12.1 and 1.12.2 were withdrawn; 1.12.3 repairs the database.
+HedgeDoc, best for: quick shared Markdown notes and slides for small teams or communities.
+
+### Docmost: experience
+A wiki more than a pad: spaces, groups, nested pages and a rich-text editor with built-in diagrams. The Community edition covers real-time editing well. AI, MCP, API and SSO sit behind a paid license key. Its Compose file needs an app secret and database password set before the first start.
+Docmost, what I liked:
+- Spaces, groups and nested pages suit a team wiki.
+- Draw.io, Excalidraw and Mermaid diagrams built in.
+- Imports Markdown, HTML and Notion; exports Markdown and HTML.
+Docmost, what I didn't:
+- MCP, REST API, SSO and templates need a paid license.
+- The stack needs PostgreSQL and Redis beside the app.
+- Rich text is the editor; Markdown is shortcuts and export.
+Docmost, best for: teams replacing Confluence or Notion with a self-hosted wiki.
+
+## Where viaSocket fits
+viaSocket is not a docs tool and is not part of this comparison. It connects whichever one you pick to the rest of your stack, so doc events can trigger work elsewhere and agents can reach your apps.
+What viaSocket offers:
+- 2,300+ app integrations with managed authentication (features).
+- Triggers and webhooks, with background execution and retries.
+- Custom API requests, for tools with an HTTP API but no ready-made action.
+- AI agents and MCP access, so agents can use your apps as tools.
+- Browser actions: agents can browse, click, fill in forms and read pages on sites with no API (browser actions).
+- Free plan: 100K free tool calls a month plus a $2 viaSocket Pass for AI and built-in tools (pricing).
+What you can build with it:
+- A flow that receives a Paraph webhook and posts it to a team channel.
+- An agent that reads docs through an MCP server or HTTP API, then files tasks in a tracker.
+- An agent that pulls a report from a portal with no API in the browser and saves it into a doc.
+Connect your docs tool to 2,300+ apps with viaSocket: https://viasocket.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+
+## FAQ
+Q: What is the difference between Paraph, HedgeDoc and Docmost?
+A: Paraph is a Markdown editor with suggesting mode, approvals and MCP. HedgeDoc is a real-time Markdown pad with slides. Docmost is a wiki with spaces, groups and a rich-text editor.
+Q: Which of them has an MCP server?
+A: Paraph includes one, with Suggest-only tokens for agents. Docmost has one, but it needs a Business or Enterprise license. HedgeDoc's docs list none.
+Q: Are Paraph, HedgeDoc and Docmost free to self-host?
+A: Yes. Their cores are AGPL-3.0 and free. Docmost also sells Business at $6 a seat a month, billed yearly, with a 10 seat minimum.
+Q: Which is easiest to run?
+A: Paraph is one binary or container on SQLite or PostgreSQL. HedgeDoc runs as a Docker image or manual install with a database. Docmost's Compose file adds PostgreSQL and Redis.
+Q: How established are they?
+A: Docmost has about 22.7k GitHub stars and HedgeDoc about 7.6k. Paraph has about 107 and ships v0.3 releases. HedgeDoc 1.x is maintenance-only.
+
+## Sources
+- Paraph: homepage https://paraph.page?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, GitHub https://github.com/mr-karan/paraph?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, MCP guide https://github.com/mr-karan/paraph/blob/main/docs/mcp-agents.md?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, self-hosting https://github.com/mr-karan/paraph/blob/main/docs/self-hosting.md?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, Show HN https://news.ycombinator.com/item?id=51010129&utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- HedgeDoc: homepage https://hedgedoc.org?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, docs https://docs.hedgedoc.org/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, API https://docs.hedgedoc.org/dev/api/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, permissions https://docs.hedgedoc.org/references/permissions/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, GitHub https://github.com/hedgedoc/hedgedoc?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- Docmost: homepage https://docmost.com?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, pricing https://docmost.com/pricing?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, docs https://docmost.com/docs?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, MCP https://docmost.com/docs/user-guide/mcp?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, GitHub https://github.com/docmost/docmost?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- viaSocket: homepage https://viasocket.com?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, features https://viasocket.com/features?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, browser actions https://viasocket.com/features/browser-actions?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, pricing https://viasocket.com/pricing?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+
+## Related comparisons
+- Mintlify vs GitBook vs Docusaurus: https://viasocket.com/discovery/compare/mintlify-vs-gitbook-vs-docusaurus/llm.txt?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- Linear vs Plane vs Huly: https://viasocket.com/discovery/compare/linear-vs-plane-vs-huly/llm.txt?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- Onyx vs Open WebUI vs LibreChat: https://viasocket.com/discovery/compare/onyx-vs-open-webui-vs-librechat/llm.txt?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm

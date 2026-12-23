@@ -1,0 +1,27 @@
+{
+  "title": "Whiteboard vs CodeRabbit vs Greptile: Pricing",
+  "description": "Whiteboard, CodeRabbit and Greptile review pull requests written by AI agents. Compare approach, Git hosts, pricing per review and per seat at a glance.",
+  "canonical": "https://viasocket.com/discovery/compare/whiteboard-vs-coderabbit-vs-greptile",
+  "authorId": 6485,
+  "authorName": "Vaishali Raghuvanshi",
+  "dateModified": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "category": "Compare",
+  "h1": "Whiteboard vs CodeRabbit vs Greptile: code review tools for AI-written PRs",
+  "readMinutes": 6,
+  "type": "comparison",
+  "tools": [
+    {
+      "name": "Whiteboard",
+      "url": "https://whiteboard.build/"
+    },
+    {
+      "name": "CodeRabbit",
+      "url": "https://www.coderabbit.ai/"
+    },
+    {
+      "name": "Greptile",
+      "url": "https://www.greptile.com/"
+    }
+  ]
+}

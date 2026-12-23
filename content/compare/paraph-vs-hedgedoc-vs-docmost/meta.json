@@ -1,0 +1,27 @@
+{
+  "title": "Paraph vs HedgeDoc vs Docmost: Features, Pricing",
+  "description": "Paraph, HedgeDoc and Docmost are AGPL-3.0 self-hosted docs tools. Only Paraph ships MCP free; Docmost MCP needs a paid seat license.",
+  "canonical": "https://viasocket.com/discovery/compare/paraph-vs-hedgedoc-vs-docmost",
+  "authorId": 22351,
+  "authorName": "Abhijeet Singh",
+  "dateModified": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "category": "Compare",
+  "h1": "Paraph vs HedgeDoc vs Docmost: self-hosted Markdown and docs tools compared",
+  "readMinutes": 6,
+  "type": "comparison",
+  "tools": [
+    {
+      "name": "Paraph",
+      "url": "https://paraph.page/"
+    },
+    {
+      "name": "HedgeDoc",
+      "url": "https://hedgedoc.org/"
+    },
+    {
+      "name": "Docmost",
+      "url": "https://docmost.com/"
+    }
+  ]
+}

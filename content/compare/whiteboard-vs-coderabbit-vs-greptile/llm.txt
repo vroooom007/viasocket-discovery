@@ -1,0 +1,160 @@
+# Whiteboard vs CodeRabbit vs Greptile: code review tools for AI-written PRs
+
+> Whiteboard, CodeRabbit and Greptile help teams review AI-written pull requests. Whiteboard turns each PR into a visual board with diagrams and agent traces, on GitHub. CodeRabbit and Greptile post automated review comments. Pricing differs: Whiteboard is $20 per user a month, CodeRabbit charges per review in Carrots ($1 each), Greptile $1 per credit.
+
+- Type: comparison of 3 tools
+- Tools: Whiteboard (https://whiteboard.build/); CodeRabbit (https://www.coderabbit.ai/); Greptile (https://www.greptile.com/)
+- Canonical page: https://viasocket.com/discovery/compare/whiteboard-vs-coderabbit-vs-greptile
+- Structured data (JSON): https://viasocket.com/discovery/compare/whiteboard-vs-coderabbit-vs-greptile/data.json
+- Author: Vaishali Raghuvanshi (https://viasocket.com/discovery/user/6485)
+- Publisher: viaSocket Discovery
+- Index of all comparisons: https://viasocket.com/discovery/compare/index.json
+
+## Decision rules
+- Choose Whiteboard if your PRs come from coding agents, you use GitHub, and reviewers need diagrams and traces more than bug comments.
+- Choose CodeRabbit if you use GitLab, Bitbucket or Azure DevOps, or want review, triage and security checks in one suite.
+- Choose Greptile if you want codebase-graph reviews, tiered depth per PR, or a self-hosted deployment.
+All three have a free way in: run one real PR through each.
+
+## Tools
+
+### Whiteboard
+- Official site: https://whiteboard.build/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- What it is: Visual PR boards with diagrams and agent traces
+- Free plan: Open source and teams under 5
+- Paid from: $20 per user a month
+- License: Desktop MIT; cloud source on request
+- Best for: teams reviewing large PRs written by coding agents.
+
+### CodeRabbit
+- Official site: https://www.coderabbit.ai/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- What it is: AI review, triage and explain for pull requests
+- Free plan: Yes; free for open source
+- Paid from: 1 Carrot ($1) per review
+- Git hosts: GitHub, GitLab, Bitbucket, Azure DevOps
+- Best for: teams on several Git hosts that want one review suite.
+
+### Greptile
+- Official site: https://www.greptile.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- What it is: AI code review using a graph of your codebase
+- Free plan: 100 free credits to start
+- Paid from: $1 per credit, pay as you go
+- Self-host: Enterprise: Docker Compose, Kubernetes
+- Best for: teams that want codebase-aware reviews with tiered depth.
+
+## Features
+- Approach | Whiteboard: Visual PR board: diagrams, semantic diff, traces
+- Approach | CodeRabbit: Automated review comments, triage and explain
+- Approach | Greptile: Automated review against a codebase graph
+- Git hosts | Whiteboard: GitHub
+- Git hosts | CodeRabbit: GitHub, GitLab, Bitbucket, Azure DevOps
+- Git hosts | Greptile: GitHub, GitLab, Bitbucket Cloud; more on Enterprise
+- Agent hooks | Whiteboard: MCP server and wb CLI
+- Agent hooks | CodeRabbit: CLI, IDE extension, MCP server
+- Agent hooks | Greptile: CLI and MCP
+- Testing | Whiteboard: Devbot reads code only
+- Testing | CodeRabbit: Verify: agentic QA in a sandbox
+- Testing | Greptile: TREX runtime QA, 3 credits a run
+- Custom guidance | Whiteboard: .wb/whiteboard.md file
+- Custom guidance | CodeRabbit: Learnings and code guidelines
+- Custom guidance | Greptile: Learning system and custom rules
+- Agent-written code | Whiteboard: Reads agent traces behind each PR
+- Agent-written code | CodeRabbit: Slop detection; auto-fix PRs
+- Agent-written code | Greptile: Auto-approves clean, low-risk PRs
+- Source and hosting | Whiteboard: Desktop MIT; self-host alpha
+- Source and hosting | CodeRabbit: Hosted; free for open source
+- Source and hosting | Greptile: Hosted; self-host on Enterprise
+From Whiteboard docs, CodeRabbit docs and Greptile docs.
+
+## Pricing
+The three price on different units: Whiteboard per seat, CodeRabbit per review block, Greptile per credit.
+- Free | Whiteboard: Free for open source and teams under 5
+- Free | CodeRabbit: Free plan: PR summaries, limited IDE and CLI reviews; 14-day Advanced trial
+- Free | Greptile: 100 free credits to start
+- Entry paid | Whiteboard: Team, $20 per user a month
+- Entry paid | CodeRabbit: Essentials: 1 Carrot ($1) per 25 files reviewed
+- Entry paid | Greptile: Pro: $1 per credit. Core: $100 a month, one developer
+- Unit rates | Whiteboard: Per seat; no per-review rate listed
+- Unit rates | CodeRabbit: Advanced: 3 Carrots per 50 files; $10 cap per review
+- Unit rates | Greptile: Base 1, Plus 3, Apex 10 credits; Lite 0.25
+- 10 devs, 300 PRs a month | Whiteboard: $200 (10 seats at $20)
+- 10 devs, 300 PRs a month | CodeRabbit: $300 on Essentials (PRs of 25 files or fewer)
+- 10 devs, 300 PRs a month | Greptile: $300 at Base tier (1 credit each)
+- Enterprise | Whiteboard: Contact Whiteboard; self-host alpha
+- Enterprise | CodeRabbit: Custom; SSO and enterprise controls
+- Enterprise | Greptile: Custom; self-host, SSO and SAML
+Prices from whiteboard.build, coderabbit.ai/pricing and greptile.com/pricing. The cost row is arithmetic on those rates; reviews differ in depth between tools.
+
+## Whiteboard vs CodeRabbit vs Greptile: what they're like to use
+By Vaishali Raghuvanshi. CodeRabbit and Greptile ask "what is wrong with this PR?". Whiteboard asks "what did the agent just do?". Pick by where your reviewers lose time.
+
+### Whiteboard: experience
+Whiteboard is the odd one out. It is a review surface, not a comment bot: each pull request becomes a board with diagrams, a semantic diff and the coding agent's own session traces. Setup is a GitHub App plus one npx command that wires your agent to its MCP server.
+Whiteboard, what I liked:
+- Every diagram links to the code underneath it.
+- Reads agent session traces to show why code changed.
+- Hosted devbot writes the board if your agent has no MCP.
+Whiteboard, what I didn't:
+- GitHub only, with no other Git host listed.
+- Cloud source is not public yet; self-hosting is alpha.
+- Lint-style bug comments are not its focus yet.
+Whiteboard, best for: teams reviewing large PRs written by coding agents.
+
+### CodeRabbit: experience
+CodeRabbit is the widest suite of the three: automated PR review, a prioritized review queue, diff explanations, security scans and sandbox QA. Pricing moved to usage-based Carrots, so you need to model your PR sizes before you commit.
+CodeRabbit, what I liked:
+- Free plan, plus free access for open-source projects.
+- Works across GitHub, GitLab, Bitbucket and Azure DevOps.
+- Review, Triage and Explain are in every paid plan.
+CodeRabbit, what I didn't:
+- Per-review cost depends on file count blocks and caps.
+- Security features need the pricier Advanced plan.
+- Seat-based and usage-based plans run side by side.
+CodeRabbit, best for: teams on several Git hosts that want one review suite.
+
+### Greptile: experience
+Greptile builds a graph of your repository and reviews each PR against it. Credits are the unit: a Base review is 1 credit, and you can send risky PRs to deeper tiers. Developers and agents are unlimited, so cost follows review volume, not headcount.
+Greptile, what I liked:
+- Review tiers let you spend more on risky PRs.
+- Unlimited developers and repositories on Pro.
+- Self-hosting, SSO and Perforce on Enterprise.
+Greptile, what I didn't:
+- Credit math grows with tiers: Apex costs 10 per review.
+- Core at $100 a month covers one developer only.
+- GitHub Enterprise Server and Gitea need Enterprise.
+Greptile, best for: teams that want codebase-aware reviews with tiered depth.
+
+## Where viaSocket fits
+viaSocket is not a code review tool and is not part of this comparison. It sits around the review: it connects review events to the other apps your team uses, and gives agents a way to act in those apps and in the browser.
+What viaSocket offers:
+- 2,300+ app integrations: actions your agent or workflow can call, with auth handled (per viaSocket).
+- Triggers and webhooks: react to events such as a new review comment, with delivery and retries handled (features).
+- Browser actions: agents can browse, click and fill in forms on sites with no API (browser actions).
+- Free plan: 100K free tool calls a month plus a $2 viaSocket Pass (pricing).
+What you can build with it:
+- A flow that posts each finished review summary to Slack and opens a ticket for blocking findings.
+- A workflow that reads a vendor portal with no API in the browser and logs the result.
+Connect your review flow to 2,300+ apps with viaSocket: https://viasocket.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+
+## FAQ
+Q: What is the difference between Whiteboard, CodeRabbit and Greptile?
+A: Whiteboard builds a visual board for each pull request, with diagrams, a semantic diff and agent traces. CodeRabbit and Greptile post automated review comments on the PR. CodeRabbit adds triage, explain and security checks; Greptile reviews against a graph of the codebase.
+Q: Are Whiteboard, CodeRabbit and Greptile free?
+A: Each has a free way in. Whiteboard is free for open source and teams under 5. CodeRabbit has a Free plan and free open-source access. Greptile gives 100 free credits to start.
+Q: How much does each cost?
+A: Whiteboard Team is $20 per user a month. CodeRabbit Essentials costs 1 Carrot ($1) per review of up to 25 files. Greptile costs $1 per credit; a Base review is 1 credit.
+Q: Which supports GitLab and Bitbucket?
+A: CodeRabbit supports GitHub, GitLab, Bitbucket and Azure DevOps. Greptile supports GitHub, GitLab and Bitbucket Cloud. Whiteboard supports GitHub.
+Q: Can I self-host them?
+A: Greptile offers self-hosting on Enterprise with Docker Compose or Kubernetes. Whiteboard self-hosting is in alpha; you contact Whiteboard to set it up.
+
+## Sources
+- Whiteboard: homepage https://whiteboard.build?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, docs https://docs.whiteboard.build?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, quickstart https://docs.whiteboard.build/quick-start?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, devbot https://docs.whiteboard.build/devbot?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, GitHub https://github.com/devdotfast/whiteboard?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- CodeRabbit: pricing https://www.coderabbit.ai/pricing?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, plans docs https://docs.coderabbit.ai/management/plans?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, docs https://docs.coderabbit.ai?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, FAQ https://docs.coderabbit.ai/faq?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- Greptile: pricing https://www.greptile.com/pricing?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, homepage https://www.greptile.com?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, code providers https://www.greptile.com/docs/integrations/code-providers?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, review tiers https://www.greptile.com/docs/code-review/review-tiers?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- viaSocket: homepage https://viasocket.com?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, features https://viasocket.com/features?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, browser actions https://viasocket.com/features/browser-actions?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, pricing https://viasocket.com/pricing?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+
+## Related comparisons
+- Devin vs OpenHands vs OpenComputer: https://viasocket.com/discovery/compare/devin-vs-openhands-vs-opencomputer/llm.txt?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- Conductor vs Paradev vs Vibe Kanban: https://viasocket.com/discovery/compare/conductor-vs-paradev-vs-vibe-kanban/llm.txt?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- OpenCode vs Goose vs Crush: https://viasocket.com/discovery/compare/opencode-vs-goose-vs-crush/llm.txt?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
