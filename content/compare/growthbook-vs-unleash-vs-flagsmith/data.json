@@ -1,0 +1,292 @@
+{
+  "schema": "viasocket-discovery/compare/v1",
+  "slug": "growthbook-vs-unleash-vs-flagsmith",
+  "type": "comparison",
+  "title": "GrowthBook vs Unleash vs Flagsmith: Features and Pricing",
+  "canonical": "https://viasocket.com/discovery/compare/growthbook-vs-unleash-vs-flagsmith",
+  "llm_txt": "https://viasocket.com/discovery/compare/growthbook-vs-unleash-vs-flagsmith/llm.txt",
+  "author": {
+    "id": 95758,
+    "name": "Dhwanil Bhavsar",
+    "url": "https://viasocket.com/discovery/user/95758"
+  },
+  "published_at": "2026-12-24",
+  "verified_at": "2026-12-24",
+  "short_answer": "GrowthBook, Unleash and Flagsmith are open-source feature flag platforms. GrowthBook adds warehouse-native A/B test analysis, Unleash centers on enterprise flag governance, and Flagsmith pairs flags with remote config and beta built-in experiments. Cloud pricing differs: GrowthBook Pro is $40 per seat a month, Unleash $75 per seat, Flagsmith from $40 a month by request volume.",
+  "tools": [
+    {
+      "id": "growthbook",
+      "name": "GrowthBook",
+      "url": "https://www.growthbook.io/",
+      "facts": {
+        "What it is": "Feature flags with warehouse-native A/B testing",
+        "Free plan": "Starter: up to 3 users; open-source self-host",
+        "Paid from": "$40 per seat a month (Pro)",
+        "License": "MIT; enterprise folders under a paid license"
+      },
+      "best_for": "product teams running experiments on warehouse data."
+    },
+    {
+      "id": "unleash",
+      "name": "Unleash",
+      "url": "https://www.getunleash.io/",
+      "facts": {
+        "What it is": "Feature flag platform built for enterprise rollout control",
+        "Free plan": "Open source: 1 project, 2 environments",
+        "Paid from": "$75 per seat a month",
+        "License": "AGPL-3.0 from v8.0.0; Apache-2.0 before"
+      },
+      "best_for": "larger teams that want governed rollouts, SSO and audit trails."
+    },
+    {
+      "id": "flagsmith",
+      "name": "Flagsmith",
+      "url": "https://www.flagsmith.com/",
+      "facts": {
+        "What it is": "Feature flags and remote config, cloud or self-hosted",
+        "Free plan": "50,000 requests a month, 1 team member",
+        "Paid from": "$40 a month, billed yearly (Start-Up)",
+        "License": "BSD-3-Clause, with enterprise features separate"
+      },
+      "best_for": "teams that want remote config and flexible hosting, priced by traffic."
+    }
+  ],
+  "features": [
+    {
+      "label": "License",
+      "values": {
+        "GrowthBook": "MIT; enterprise folders under a paid license",
+        "Unleash": "AGPL-3.0 from v8.0.0",
+        "Flagsmith": "BSD-3-Clause for most; some repositories MIT"
+      }
+    },
+    {
+      "label": "Adoption",
+      "values": {
+        "GrowthBook": "8.7k stars; latest v5.2.2",
+        "Unleash": "14.4k stars; latest v8.4.0",
+        "Flagsmith": "10.6k stars; latest v2.301.0"
+      }
+    },
+    {
+      "label": "Experiments",
+      "values": {
+        "GrowthBook": "Built in: Bayesian, sequential, CUPED; needs a warehouse",
+        "Unleash": "A/B/n testing with variants on paid plans",
+        "Flagsmith": "Beta: built-in Bayesian stats, or bring analytics"
+      }
+    },
+    {
+      "label": "Self-host stack",
+      "values": {
+        "GrowthBook": "Docker image plus MongoDB; Helm chart",
+        "Unleash": "Docker Compose or Node.js from source",
+        "Flagsmith": "Docker, Helm, OpenShift Operator; optional Redis"
+      }
+    },
+    {
+      "label": "Access control",
+      "values": {
+        "GrowthBook": "Google SSO on cloud plans; OIDC and SCIM on Enterprise",
+        "Unleash": "RBAC, SSO, approvals on paid plans",
+        "Flagsmith": "Roles and SAML on Scale-Up; LDAP, SCIM on Enterprise"
+      }
+    },
+    {
+      "label": "MCP",
+      "values": {
+        "GrowthBook": "Official MCP server",
+        "Unleash": "MCP server, described as alpha",
+        "Flagsmith": "MCP server listed on GitHub"
+      }
+    },
+    {
+      "label": "Free self-host limits",
+      "values": {
+        "GrowthBook": "1 project; unlimited flags, experiments, traffic",
+        "Unleash": "1 project, 2 environments, 5,000 flags",
+        "Flagsmith": "Free open-source build; governance in Enterprise"
+      }
+    }
+  ],
+  "pricing": [
+    {
+      "label": "Free",
+      "values": {
+        "GrowthBook": "Starter, $0: up to 3 users, 1 project",
+        "Unleash": "Open source, $0: 1 project, 2 environments, 5,000 flags",
+        "Flagsmith": "Free, $0: 50,000 requests, 1 member, 1 project"
+      }
+    },
+    {
+      "label": "Entry paid",
+      "values": {
+        "GrowthBook": "Pro, $40 per seat a month; up to 30 users, 3 projects",
+        "Unleash": "Pay-as-you-go, $75 per seat a month; 14-day trial",
+        "Flagsmith": "Start-Up, $40 a month yearly ($45 monthly); 1M requests, 3 members"
+      }
+    },
+    {
+      "label": "Unit rates",
+      "values": {
+        "GrowthBook": "2M events, 2M CDN requests included; extra $30, $10 per million",
+        "Unleash": "53M API requests included; $5 per extra million",
+        "Flagsmith": "Scale-Up, $250 a month yearly: 5M requests, 5 members, extra $50 each"
+      }
+    },
+    {
+      "label": "10 people, cloud",
+      "values": {
+        "GrowthBook": "$400 a month (10 seats x $40)",
+        "Unleash": "$750 a month (10 seats x $75)",
+        "Flagsmith": "$500 a month on Scale-Up, yearly ($250 plus 5 x $50)"
+      }
+    },
+    {
+      "label": "Enterprise",
+      "values": {
+        "GrowthBook": "Custom; SSO, SCIM, 99.99% SLA",
+        "Unleash": "Custom annual contract; 99.99% uptime",
+        "Flagsmith": "Custom; LDAP, SCIM, air-gapped hosting"
+      }
+    }
+  ],
+  "choose": [
+    "Choose GrowthBook if you run A/B tests and keep event data in a warehouse.",
+    "Choose Unleash if you need SSO, approvals and audit logs, and can pay $75 per seat.",
+    "Choose Flagsmith if you want remote config, a permissive license, or private cloud, priced by requests."
+  ],
+  "faq": [
+    {
+      "question": "What is the difference between GrowthBook, Unleash and Flagsmith?",
+      "answer": "GrowthBook analyzes experiments in your warehouse, Unleash focuses on governed rollouts, and Flagsmith adds remote config and flexible hosting."
+    },
+    {
+      "question": "Which of them is cheapest?",
+      "answer": "For 10 people on cloud, GrowthBook Pro is $400 a month, Flagsmith Scale-Up $500 and Unleash $750. Flagsmith's Free plan covers 50,000 requests a month for one member."
+    },
+    {
+      "question": "Which has built-in A/B test analysis?",
+      "answer": "GrowthBook has Bayesian, sequential and CUPED stats on a connected data source. Flagsmith lists built-in Bayesian stats in beta. Unleash lists A/B/n testing on paid plans."
+    },
+    {
+      "question": "What changes for open-source Unleash Edge?",
+      "answer": "Per Unleash, open-source Edge is deprecated in favor of Enterprise Edge, with end of life on 31 December. Unleash says Unleash Open Source is not going away."
+    }
+  ],
+  "sources": [
+    {
+      "name": "GrowthBook",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://www.growthbook.io"
+        },
+        {
+          "title": "pricing",
+          "url": "https://www.growthbook.io/pricing"
+        },
+        {
+          "title": "self-hosting",
+          "url": "https://docs.growthbook.io/self-host"
+        },
+        {
+          "title": "GitHub",
+          "url": "https://github.com/growthbook/growthbook"
+        }
+      ]
+    },
+    {
+      "name": "Unleash",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://www.getunleash.io"
+        },
+        {
+          "title": "pricing",
+          "url": "https://www.getunleash.io/pricing"
+        },
+        {
+          "title": "availability",
+          "url": "https://docs.getunleash.io/support/availability"
+        },
+        {
+          "title": "GitHub",
+          "url": "https://github.com/Unleash/unleash"
+        }
+      ]
+    },
+    {
+      "name": "Flagsmith",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://www.flagsmith.com"
+        },
+        {
+          "title": "pricing",
+          "url": "https://www.flagsmith.com/pricing"
+        },
+        {
+          "title": "experimentation",
+          "url": "https://docs.flagsmith.com/experimentation"
+        },
+        {
+          "title": "GitHub",
+          "url": "https://github.com/Flagsmith/flagsmith"
+        }
+      ]
+    },
+    {
+      "name": "Independent reviews",
+      "links": [
+        {
+          "title": "DeployHQ comparison",
+          "url": "https://www.deployhq.com/blog/feature-flag-tools-compared"
+        },
+        {
+          "title": "Stribog on self-hosting",
+          "url": "https://stribog.com/blog/openfeature-flagsmith-unleash-self-hosted-feature-flags-runtime-control"
+        }
+      ]
+    },
+    {
+      "name": "viaSocket",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://viasocket.com"
+        },
+        {
+          "title": "features",
+          "url": "https://viasocket.com/features"
+        },
+        {
+          "title": "browser actions",
+          "url": "https://viasocket.com/features/browser-actions"
+        },
+        {
+          "title": "pricing",
+          "url": "https://viasocket.com/pricing"
+        }
+      ]
+    }
+  ],
+  "viasocket": {
+    "intro": "viaSocket is not a feature flag tool. It connects whichever one you pick to the rest of your stack, so flag events can trigger work in other apps.",
+    "offers": [
+      "2,300+ app integrations with managed authentication (features).",
+      "Triggers and webhooks, with background execution and retries.",
+      "AI agents and MCP access, so agents can use your apps as tools.",
+      "Browser actions: agents can browse, click, fill in forms and read pages on sites with no API (browser actions).",
+      "Free plan: 100K free tool calls a month plus a $2 viaSocket Pass for AI and built-in tools (pricing)."
+    ],
+    "build": [
+      "A flow that receives a flag-change webhook and posts it to a team channel.",
+      "An agent that reads experiment results through an MCP server and files a follow-up task.",
+      "An agent that pulls a report from a portal with no API and logs it."
+    ],
+    "url": "https://viasocket.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=data"
+  }
+}

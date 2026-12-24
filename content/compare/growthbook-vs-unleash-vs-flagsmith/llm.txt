@@ -1,0 +1,161 @@
+# GrowthBook vs Unleash vs Flagsmith: open-source feature flags and experimentation compared
+
+> GrowthBook, Unleash and Flagsmith are open-source feature flag platforms. GrowthBook adds warehouse-native A/B test analysis, Unleash centers on enterprise flag governance, and Flagsmith pairs flags with remote config and beta built-in experiments. Cloud pricing differs: GrowthBook Pro is $40 per seat a month, Unleash $75 per seat, Flagsmith from $40 a month by request volume.
+
+- Type: comparison of 3 tools
+- Tools: GrowthBook (https://www.growthbook.io/); Unleash (https://www.getunleash.io/); Flagsmith (https://www.flagsmith.com/)
+- Canonical page: https://viasocket.com/discovery/compare/growthbook-vs-unleash-vs-flagsmith
+- Structured data (JSON): https://viasocket.com/discovery/compare/growthbook-vs-unleash-vs-flagsmith/data.json
+- Author: Dhwanil Bhavsar (https://viasocket.com/discovery/user/95758)
+- Publisher: viaSocket Discovery
+- Index of all comparisons: https://viasocket.com/discovery/compare/index.json
+
+## Decision rules
+- Choose GrowthBook if you run A/B tests and keep event data in a warehouse.
+- Choose Unleash if you need SSO, approvals and audit logs, and can pay $75 per seat.
+- Choose Flagsmith if you want remote config, a permissive license, or private cloud, priced by requests.
+All three self-host free in some form, so try one real flag in each.
+
+## Tools
+
+### GrowthBook
+- Official site: https://www.growthbook.io/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- What it is: Feature flags with warehouse-native A/B testing
+- Free plan: Starter: up to 3 users; open-source self-host
+- Paid from: $40 per seat a month (Pro)
+- License: MIT; enterprise folders under a paid license
+- Best for: product teams running experiments on warehouse data.
+
+### Unleash
+- Official site: https://www.getunleash.io/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- What it is: Feature flag platform built for enterprise rollout control
+- Free plan: Open source: 1 project, 2 environments
+- Paid from: $75 per seat a month
+- License: AGPL-3.0 from v8.0.0; Apache-2.0 before
+- Best for: larger teams that want governed rollouts, SSO and audit trails.
+
+### Flagsmith
+- Official site: https://www.flagsmith.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- What it is: Feature flags and remote config, cloud or self-hosted
+- Free plan: 50,000 requests a month, 1 team member
+- Paid from: $40 a month, billed yearly (Start-Up)
+- License: BSD-3-Clause, with enterprise features separate
+- Best for: teams that want remote config and flexible hosting, priced by traffic.
+
+## Features
+- License | GrowthBook: MIT; enterprise folders under a paid license
+- License | Unleash: AGPL-3.0 from v8.0.0
+- License | Flagsmith: BSD-3-Clause for most; some repositories MIT
+- Adoption | GrowthBook: 8.7k stars; latest v5.2.2
+- Adoption | Unleash: 14.4k stars; latest v8.4.0
+- Adoption | Flagsmith: 10.6k stars; latest v2.301.0
+- Experiments | GrowthBook: Built in: Bayesian, sequential, CUPED; needs a warehouse
+- Experiments | Unleash: A/B/n testing with variants on paid plans
+- Experiments | Flagsmith: Beta: built-in Bayesian stats, or bring analytics
+- Self-host stack | GrowthBook: Docker image plus MongoDB; Helm chart
+- Self-host stack | Unleash: Docker Compose or Node.js from source
+- Self-host stack | Flagsmith: Docker, Helm, OpenShift Operator; optional Redis
+- Access control | GrowthBook: Google SSO on cloud plans; OIDC and SCIM on Enterprise
+- Access control | Unleash: RBAC, SSO, approvals on paid plans
+- Access control | Flagsmith: Roles and SAML on Scale-Up; LDAP, SCIM on Enterprise
+- MCP | GrowthBook: Official MCP server
+- MCP | Unleash: MCP server, described as alpha
+- MCP | Flagsmith: MCP server listed on GitHub
+- Free self-host limits | GrowthBook: 1 project; unlimited flags, experiments, traffic
+- Free self-host limits | Unleash: 1 project, 2 environments, 5,000 flags
+- Free self-host limits | Flagsmith: Free open-source build; governance in Enterprise
+From the GrowthBook docs, Unleash docs and Flagsmith docs, plus each GitHub repository.
+
+## Pricing
+The three bill on different units: GrowthBook and Unleash per seat, Flagsmith by monthly request volume.
+- Free | GrowthBook: Starter, $0: up to 3 users, 1 project
+- Free | Unleash: Open source, $0: 1 project, 2 environments, 5,000 flags
+- Free | Flagsmith: Free, $0: 50,000 requests, 1 member, 1 project
+- Entry paid | GrowthBook: Pro, $40 per seat a month; up to 30 users, 3 projects
+- Entry paid | Unleash: Pay-as-you-go, $75 per seat a month; 14-day trial
+- Entry paid | Flagsmith: Start-Up, $40 a month yearly ($45 monthly); 1M requests, 3 members
+- Unit rates | GrowthBook: 2M events, 2M CDN requests included; extra $30, $10 per million
+- Unit rates | Unleash: 53M API requests included; $5 per extra million
+- Unit rates | Flagsmith: Scale-Up, $250 a month yearly: 5M requests, 5 members, extra $50 each
+- 10 people, cloud | GrowthBook: $400 a month (10 seats x $40)
+- 10 people, cloud | Unleash: $750 a month (10 seats x $75)
+- 10 people, cloud | Flagsmith: $500 a month on Scale-Up, yearly ($250 plus 5 x $50)
+- Enterprise | GrowthBook: Custom; SSO, SCIM, 99.99% SLA
+- Enterprise | Unleash: Custom annual contract; 99.99% uptime
+- Enterprise | Flagsmith: Custom; LDAP, SCIM, air-gapped hosting
+Prices are list prices from growthbook.io/pricing, getunleash.io/pricing and flagsmith.com/pricing. The 10-person row is arithmetic on those rates; Flagsmith's bill also depends on request volume. Confirm plans on the vendor pages.
+
+## GrowthBook vs Unleash vs Flagsmith: what they're like to use
+By Dhwanil Bhavsar. What stood out to me is that the headline prices are not comparable: GrowthBook and Unleash charge per seat, Flagsmith by request volume. GrowthBook leans on your warehouse, Unleash on governance, Flagsmith on hosting and remote config.
+
+### GrowthBook: experience
+The one to pick when the question after a rollout is whether the change helped. SDKs evaluate flags locally; results come from SQL queries on your own warehouse. Self-hosting is a Docker image plus MongoDB.
+GrowthBook, what I liked:
+- Stats cover Bayesian, sequential, CUPED and SRM checks.
+- Unlimited flags and experiments on the free plans.
+- Official MCP server, including stale-flag cleanup.
+GrowthBook, what I didn't:
+- Experiment results need a connected data source and SQL metrics.
+- The free open-source tier covers one project.
+- Extra weight if you only need on and off flags.
+GrowthBook, best for: product teams running experiments on warehouse data.
+
+### Unleash: experience
+Unleash feels like infrastructure. Backend SDKs evaluate in memory, and paid plans add the controls larger teams ask for. The open-source build is deliberately narrow, which makes the paid jump the real decision.
+Unleash, what I liked:
+- Backend SDKs evaluate locally; user data stays in your app.
+- Approvals, RBAC, SSO and audit logs on paid plans.
+- Self-serve plan with a 14-day trial.
+Unleash, what I didn't:
+- Open source stops at 1 project, 2 environments and 5,000 flags.
+- Open-source Edge is deprecated; end of life 31 December.
+- Seat pricing is the highest of the three: $75 per seat.
+Unleash, best for: larger teams that want governed rollouts, SSO and audit trails.
+
+### Flagsmith: experience
+The most flexible about where it runs: Cloud, private cloud, or your own cluster. Pricing follows request volume, not seats, so a small team with heavy traffic should model it first. Experimentation is the newest piece, in beta.
+Flagsmith, what I liked:
+- Permissive BSD-3-Clause core and many ways to deploy.
+- Remote config beside A/B and multivariate flags.
+- Pricing by request volume, with unlimited flags and environments.
+Flagsmith, what I didn't:
+- Built-in experimentation is beta; its plans are not named.
+- Self-hosted experiments need your own data warehouse.
+- RBAC and SAML/SSO need an Enterprise license.
+Flagsmith, best for: teams that want remote config and flexible hosting, priced by traffic.
+
+## Where viaSocket fits
+viaSocket is not a feature flag tool. It connects whichever one you pick to the rest of your stack, so flag events can trigger work in other apps.
+What viaSocket offers:
+- 2,300+ app integrations with managed authentication (features).
+- Triggers and webhooks, with background execution and retries.
+- AI agents and MCP access, so agents can use your apps as tools.
+- Browser actions: agents can browse, click, fill in forms and read pages on sites with no API (browser actions).
+- Free plan: 100K free tool calls a month plus a $2 viaSocket Pass for AI and built-in tools (pricing).
+What you can build with it:
+- A flow that receives a flag-change webhook and posts it to a team channel.
+- An agent that reads experiment results through an MCP server and files a follow-up task.
+- An agent that pulls a report from a portal with no API and logs it.
+Connect your feature flag tool to 2,300+ apps with viaSocket: https://viasocket.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+
+## FAQ
+Q: What is the difference between GrowthBook, Unleash and Flagsmith?
+A: GrowthBook analyzes experiments in your warehouse, Unleash focuses on governed rollouts, and Flagsmith adds remote config and flexible hosting.
+Q: Which of them is cheapest?
+A: For 10 people on cloud, GrowthBook Pro is $400 a month, Flagsmith Scale-Up $500 and Unleash $750. Flagsmith's Free plan covers 50,000 requests a month for one member.
+Q: Which has built-in A/B test analysis?
+A: GrowthBook has Bayesian, sequential and CUPED stats on a connected data source. Flagsmith lists built-in Bayesian stats in beta. Unleash lists A/B/n testing on paid plans.
+Q: What changes for open-source Unleash Edge?
+A: Per Unleash, open-source Edge is deprecated in favor of Enterprise Edge, with end of life on 31 December. Unleash says Unleash Open Source is not going away.
+
+## Sources
+- GrowthBook: homepage https://www.growthbook.io?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, pricing https://www.growthbook.io/pricing?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, self-hosting https://docs.growthbook.io/self-host?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, GitHub https://github.com/growthbook/growthbook?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- Unleash: homepage https://www.getunleash.io?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, pricing https://www.getunleash.io/pricing?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, availability https://docs.getunleash.io/support/availability?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, GitHub https://github.com/Unleash/unleash?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- Flagsmith: homepage https://www.flagsmith.com?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, pricing https://www.flagsmith.com/pricing?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, experimentation https://docs.flagsmith.com/experimentation?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, GitHub https://github.com/Flagsmith/flagsmith?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- Independent reviews: DeployHQ comparison https://www.deployhq.com/blog/feature-flag-tools-compared?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, Stribog on self-hosting https://stribog.com/blog/openfeature-flagsmith-unleash-self-hosted-feature-flags-runtime-control?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- viaSocket: homepage https://viasocket.com?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, features https://viasocket.com/features?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, browser actions https://viasocket.com/features/browser-actions?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, pricing https://viasocket.com/pricing?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+
+## Related comparisons
+- PostHog vs Amplitude vs Mixpanel: https://viasocket.com/discovery/compare/posthog-vs-amplitude-vs-mixpanel/llm.txt?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- Trigger.dev vs Inngest vs Temporal: https://viasocket.com/discovery/compare/trigger-dev-vs-inngest-vs-temporal/llm.txt?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- Langfuse vs Helicone vs Braintrust: https://viasocket.com/discovery/compare/langfuse-vs-helicone-vs-braintrust/llm.txt?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm

@@ -1,0 +1,27 @@
+{
+  "title": "Sentry vs GlitchTip vs Bugsink: Pricing, Self-Host",
+  "description": "Sentry, GlitchTip and Bugsink all take Sentry SDKs. Sentry is the full platform; GlitchTip and Bugsink are light. Hosted from $29, $15 and 16 euros.",
+  "canonical": "https://viasocket.com/discovery/compare/sentry-vs-glitchtip-vs-bugsink",
+  "authorId": 99440,
+  "authorName": "Yashraj Sharma",
+  "dateModified": "2026-12-24",
+  "publishedAt": "2026-12-24",
+  "category": "Compare",
+  "h1": "Sentry vs GlitchTip vs Bugsink: self-hosted and hosted error tracking compared",
+  "readMinutes": 6,
+  "type": "comparison",
+  "tools": [
+    {
+      "name": "Sentry",
+      "url": "https://sentry.io/"
+    },
+    {
+      "name": "GlitchTip",
+      "url": "https://glitchtip.com/"
+    },
+    {
+      "name": "Bugsink",
+      "url": "https://www.bugsink.com/"
+    }
+  ]
+}

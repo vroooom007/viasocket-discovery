@@ -1,0 +1,333 @@
+{
+  "schema": "viasocket-discovery/compare/v1",
+  "slug": "sentry-vs-glitchtip-vs-bugsink",
+  "type": "comparison",
+  "title": "Sentry vs GlitchTip vs Bugsink: Pricing, Self-Host",
+  "canonical": "https://viasocket.com/discovery/compare/sentry-vs-glitchtip-vs-bugsink",
+  "llm_txt": "https://viasocket.com/discovery/compare/sentry-vs-glitchtip-vs-bugsink/llm.txt",
+  "author": {
+    "id": 99440,
+    "name": "Yashraj Sharma",
+    "url": "https://viasocket.com/discovery/user/99440"
+  },
+  "published_at": "2026-12-24",
+  "verified_at": "2026-12-24",
+  "short_answer": "Sentry, GlitchTip and Bugsink all accept Sentry's SDKs, so switching is a DSN change. Sentry is the full platform with tracing, replay and AI debugging; self-hosting it needs 16 GB of RAM. GlitchTip adds basic performance and uptime in a light install. Bugsink tracks errors only. Hosted plans start at $29, $15 and 16 euros.",
+  "tools": [
+    {
+      "id": "sentry",
+      "name": "Sentry",
+      "url": "https://sentry.io/",
+      "facts": {
+        "What it is": "Full application monitoring platform",
+        "Free plan": "Developer: 1 user, 5,000 errors",
+        "Paid from": "$29 a month (Team)",
+        "License": "FSL-1.1-Apache-2.0"
+      },
+      "best_for": "teams that want tracing, replay and AI debugging beside errors."
+    },
+    {
+      "id": "glitchtip",
+      "name": "GlitchTip",
+      "url": "https://glitchtip.com/",
+      "facts": {
+        "What it is": "Open-source errors, performance and uptime, Sentry SDK compatible",
+        "Free plan": "Hobby: 1,000 events a month",
+        "Paid from": "$15 a month (Small)",
+        "License": "MIT"
+      },
+      "best_for": "small teams that want a light, fully open-source Sentry stand-in."
+    },
+    {
+      "id": "bugsink",
+      "name": "Bugsink",
+      "url": "https://www.bugsink.com/",
+      "facts": {
+        "What it is": "Errors-only tracker, Sentry SDK compatible",
+        "Free plan": "15K events a month, 1 user",
+        "Paid from": "16 euros a month (75K events)",
+        "License": "PolyForm Shield 1.0.0"
+      },
+      "best_for": "teams that only want clear error reports on a tiny server."
+    }
+  ],
+  "features": [
+    {
+      "label": "Scope",
+      "values": {
+        "Sentry": "Errors, tracing, replay, profiling, logs",
+        "GlitchTip": "Errors, basic performance, logs",
+        "Bugsink": "Errors only"
+      }
+    },
+    {
+      "label": "Sentry SDKs",
+      "values": {
+        "Sentry": "Native",
+        "GlitchTip": "Compatible, per GlitchTip",
+        "Bugsink": "Compatible, per Bugsink"
+      }
+    },
+    {
+      "label": "License",
+      "values": {
+        "Sentry": "FSL-1.1-Apache-2.0",
+        "GlitchTip": "MIT",
+        "Bugsink": "PolyForm Shield 1.0.0"
+      }
+    },
+    {
+      "label": "Issue grouping",
+      "values": {
+        "Sentry": "Related errors in one issue",
+        "GlitchTip": "By message text; can split one bug",
+        "Bugsink": "Normalizes values like IDs"
+      }
+    },
+    {
+      "label": "Regression flag",
+      "values": {
+        "Sentry": "Marks Regressed",
+        "GlitchTip": "No label",
+        "Bugsink": "Recorded in History"
+      }
+    },
+    {
+      "label": "Session replay",
+      "values": {
+        "Sentry": "Yes",
+        "GlitchTip": "Not offered",
+        "Bugsink": "Not offered"
+      }
+    },
+    {
+      "label": "Uptime monitors",
+      "values": {
+        "Sentry": "Yes",
+        "GlitchTip": "Yes",
+        "Bugsink": "No"
+      }
+    },
+    {
+      "label": "AI help",
+      "values": {
+        "Sentry": "Seer root cause analysis",
+        "GlitchTip": "Copy-for-AI link",
+        "Bugsink": "API for AI coding agents, per Bugsink"
+      }
+    },
+    {
+      "label": "Self-host needs",
+      "values": {
+        "Sentry": "4 CPU, 16 GB RAM, 20 GB disk",
+        "GlitchTip": "512 MB RAM, PostgreSQL 14+",
+        "Bugsink": "One container; SQLite or PostgreSQL"
+      }
+    }
+  ],
+  "pricing": [
+    {
+      "label": "Free",
+      "values": {
+        "Sentry": "Developer: 1 user, 5,000 errors",
+        "GlitchTip": "Hobby: 1,000 events, 30-day retention",
+        "Bugsink": "Free: 15K events, 1 user"
+      }
+    },
+    {
+      "label": "Entry paid",
+      "values": {
+        "Sentry": "Team, $29 a month ($26 yearly); 50,000 errors",
+        "GlitchTip": "Small, $15 a month; 100K events",
+        "Bugsink": "16 euros a month; 75K events"
+      }
+    },
+    {
+      "label": "What drives the bill",
+      "values": {
+        "Sentry": "Errors from $0.000363 each; spans, replays, logs extra",
+        "GlitchTip": "Past the limit, ~10% of events dropped; blocked at 2x",
+        "Bugsink": "Tiers by events: 600K for 50 euros, 3M for 158"
+      }
+    },
+    {
+      "label": "50,000 errors a month",
+      "values": {
+        "Sentry": "$29 on Team, monthly",
+        "GlitchTip": "$15 on Small",
+        "Bugsink": "16 euros on the 75K tier"
+      }
+    },
+    {
+      "label": "Largest listed",
+      "values": {
+        "Sentry": "Business $89; Enterprise custom",
+        "GlitchTip": "Large, $250: 3M events; BAA on request",
+        "Bugsink": "568 euros: 15M events; more on request"
+      }
+    },
+    {
+      "label": "Self-host",
+      "values": {
+        "Sentry": "$0; no guaranteed support",
+        "GlitchTip": "$0, MIT",
+        "Bugsink": "$0; Premium Support 15 euros per user a month"
+      }
+    }
+  ],
+  "choose": [
+    "Choose Sentry if you need tracing, session replay or AI root cause analysis, and can pay per usage or run a 16 GB server.",
+    "Choose GlitchTip if you want MIT-licensed error tracking with uptime checks on a server of about 512 MB.",
+    "Choose Bugsink if you only need stack traces and alerts, and want one container on SQLite."
+  ],
+  "faq": [
+    {
+      "question": "What is the difference between Sentry, GlitchTip and Bugsink?",
+      "answer": "Sentry is a full monitoring platform. GlitchTip covers errors, basic performance, uptime and logs. Bugsink tracks errors only."
+    },
+    {
+      "question": "Can I use Sentry SDKs with GlitchTip or Bugsink?",
+      "answer": "Yes. Both say existing Sentry SDKs work after you change the DSN. Data the tracker does not support, such as replays, is not stored."
+    },
+    {
+      "question": "How much do they cost?",
+      "answer": "Sentry Team is $29 a month, GlitchTip Small is $15 and Bugsink starts at 16 euros. Each has a free plan: 5,000 errors on Sentry, 1,000 events on GlitchTip and 15K events on Bugsink."
+    },
+    {
+      "question": "Which is easiest to self-host?",
+      "answer": "Bugsink runs as one container on SQLite. GlitchTip needs PostgreSQL and recommends 512 MB of RAM. Sentry needs 4 CPU cores, 16 GB of RAM and 20 GB of disk."
+    },
+    {
+      "question": "Which licenses are they under?",
+      "answer": "Sentry uses FSL-1.1-Apache-2.0, GlitchTip is MIT, and Bugsink uses PolyForm Shield 1.0.0. Check each before reselling or hosting it for others."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Sentry",
+      "links": [
+        {
+          "title": "pricing",
+          "url": "https://sentry.io/pricing/"
+        },
+        {
+          "title": "self-hosted docs",
+          "url": "https://develop.sentry.dev/self-hosted/"
+        },
+        {
+          "title": "GitHub",
+          "url": "https://github.com/getsentry/sentry"
+        },
+        {
+          "title": "license",
+          "url": "https://github.com/getsentry/sentry/blob/master/LICENSE.md"
+        }
+      ]
+    },
+    {
+      "name": "GlitchTip",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://glitchtip.com"
+        },
+        {
+          "title": "pricing",
+          "url": "https://glitchtip.com/pricing"
+        },
+        {
+          "title": "install docs",
+          "url": "https://glitchtip.com/documentation/install"
+        },
+        {
+          "title": "GitLab",
+          "url": "https://gitlab.com/glitchtip/glitchtip-backend"
+        }
+      ]
+    },
+    {
+      "name": "Bugsink",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://www.bugsink.com"
+        },
+        {
+          "title": "installation",
+          "url": "https://www.bugsink.com/docs/installation/"
+        },
+        {
+          "title": "Sentry vs Bugsink",
+          "url": "https://www.bugsink.com/sentry-vs-bugsink/"
+        },
+        {
+          "title": "GitHub",
+          "url": "https://github.com/bugsink/bugsink"
+        }
+      ]
+    },
+    {
+      "name": "Independent",
+      "links": [
+        {
+          "title": "Better Stack, GlitchTip vs Bugsink",
+          "url": "https://betterstack.com/community/comparisons/glitchtip-vs-bugsink/"
+        },
+        {
+          "title": "Better Stack, Sentry vs GlitchTip",
+          "url": "https://betterstack.com/community/comparisons/sentry-vs-glitchtip/"
+        },
+        {
+          "title": "selfhosting.sh on dev.to",
+          "url": "https://dev.to/selfhostingsh/glitchtip-vs-sentry-206o"
+        },
+        {
+          "title": "Hacker News thread on Sentry",
+          "url": "https://news.ycombinator.com/item?id=43725815"
+        },
+        {
+          "title": "Hacker News thread on GlitchTip",
+          "url": "https://news.ycombinator.com/item?id=36008564"
+        }
+      ]
+    },
+    {
+      "name": "viaSocket",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://viasocket.com"
+        },
+        {
+          "title": "features",
+          "url": "https://viasocket.com/features"
+        },
+        {
+          "title": "browser actions",
+          "url": "https://viasocket.com/features/browser-actions"
+        },
+        {
+          "title": "pricing",
+          "url": "https://viasocket.com/pricing"
+        }
+      ]
+    }
+  ],
+  "viasocket": {
+    "intro": "viaSocket is not an error tracker. It sits around whichever one you pick, connecting alerts to your other apps and letting agents act in them and in the browser.",
+    "offers": [
+      "2,300+ app integrations with managed authentication (features).",
+      "Triggers and webhooks, with background execution and retries.",
+      "Custom API requests, for tools that have an HTTP API but no ready-made action.",
+      "AI agents and MCP access to your apps as tools.",
+      "Browser actions: agents can browse, click, fill in forms and read pages on sites with no API (browser actions).",
+      "Free plan: 100K free tool calls a month plus a $2 viaSocket Pass (pricing)."
+    ],
+    "build": [
+      "A flow that turns a tracker webhook alert into a ticket.",
+      "An agent that reads a stack trace through an HTTP API and posts a summary to a channel.",
+      "An agent that checks a vendor status page with no API in the browser when an alert fires."
+    ],
+    "url": "https://viasocket.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=data"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "title": "GrowthBook vs Unleash vs Flagsmith: Features and Pricing",
+  "description": "GrowthBook Pro is $40 a seat, Unleash $75 a seat, Flagsmith from $40 a month. Compare licenses, A/B testing, self-hosting and access control.",
+  "canonical": "https://viasocket.com/discovery/compare/growthbook-vs-unleash-vs-flagsmith",
+  "authorId": 95758,
+  "authorName": "Dhwanil Bhavsar",
+  "dateModified": "2026-12-24",
+  "publishedAt": "2026-12-24",
+  "category": "Compare",
+  "h1": "GrowthBook vs Unleash vs Flagsmith: open-source feature flags and experimentation compared",
+  "readMinutes": 6,
+  "type": "comparison",
+  "tools": [
+    {
+      "name": "GrowthBook",
+      "url": "https://www.growthbook.io/"
+    },
+    {
+      "name": "Unleash",
+      "url": "https://www.getunleash.io/"
+    },
+    {
+      "name": "Flagsmith",
+      "url": "https://www.flagsmith.com/"
+    }
+  ]
+}
