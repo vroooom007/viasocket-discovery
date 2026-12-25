@@ -1,0 +1,149 @@
+<p class="answer"><strong>Short answer:</strong> Qdrant vs Chroma vs LanceDB: choose Qdrant for a filtered, multi-tenant search server with a free 1 GB cloud node, LanceDB for an embedded library on object storage, and Chroma for a self-hosted open-source store, since Chroma Cloud has wound down. All three are Apache-2.0.</p>
+
+<h2 id="glance">At a glance</h2>
+<div class="glance">
+<div class="gc"><div class="hd"><img src="/discovery/compare-logos/qdrant.png" alt="Qdrant logo" width="36" height="36"><b>Qdrant</b></div>
+<div><div class="lab">What it is</div>Vector search server with HTTP and gRPC APIs</div>
+<div><div class="lab">Free plan</div>Cloud: 1 node, 0.5 vCPU, 1 GB RAM, 4 GB disk</div>
+<div><div class="lab">Paid from</div>Standard: usage-based, billed hourly</div>
+<div><div class="lab">License</div>Apache-2.0; 36.2k GitHub stars</div>
+<a class="btn" href="https://qdrant.tech/?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=glance" rel="noopener">Visit Qdrant</a></div>
+<div class="gc"><div class="hd"><img src="/discovery/compare-logos/chroma.png" alt="Chroma logo" width="36" height="36"><b>Chroma</b></div>
+<div><div class="lab">What it is</div>Open-source search database for AI, local or distributed</div>
+<div><div class="lab">Free plan</div>Open source only; Chroma Cloud wound down</div>
+<div><div class="lab">Paid from</div>No hosted plan</div>
+<div><div class="lab">License</div>Apache-2.0; 29.9k GitHub stars</div>
+<a class="btn" href="https://www.trychroma.com/?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=glance" rel="noopener">Visit Chroma</a></div>
+<div class="gc"><div class="hd"><img src="/discovery/compare-logos/lancedb.png" alt="LanceDB logo" width="36" height="36"><b>LanceDB</b></div>
+<div><div class="lab">What it is</div>Embedded retrieval library, with distributed Enterprise</div>
+<div><div class="lab">Free plan</div>Embedded library is free and open source</div>
+<div><div class="lab">Paid from</div>Enterprise: request a demo</div>
+<div><div class="lab">License</div>Apache-2.0; 12.1k GitHub stars</div>
+<a class="btn" href="https://lancedb.com/?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=glance" rel="noopener">Visit LanceDB</a></div>
+</div>
+
+<h2 id="features">Qdrant vs Chroma vs LanceDB features</h2>
+<div class="scroll"><table>
+<thead><tr><th>Feature</th><th><span><img src="/discovery/compare-logos/qdrant.png" alt="Qdrant logo" width="36" height="36"> Qdrant</span></th><th><span><img src="/discovery/compare-logos/chroma.png" alt="Chroma logo" width="36" height="36"> Chroma</span></th><th><span><img src="/discovery/compare-logos/lancedb.png" alt="LanceDB logo" width="36" height="36"> LanceDB</span></th></tr></thead>
+<tbody>
+<tr><td>License</td><td>Apache-2.0; Rust</td><td>Apache-2.0; Rust</td><td>Apache-2.0; Rust core</td></tr>
+<tr><td>Architecture</td><td>Server with HTTP and gRPC</td><td>Local single-node or distributed</td><td>Embedded; distributed in Enterprise</td></tr>
+<tr><td>Managed cloud</td><td>Yes, free tier plus Standard</td><td>Wound down; open source remains</td><td>Enterprise, request a demo</td></tr>
+<tr><td>Hybrid search</td><td>Dense plus BM25 and sparse</td><td>Dense, sparse and hybrid</td><td>Vector, full-text and hybrid</td></tr>
+<tr><td>Multi-tenancy</td><td>Payload partitioning, sharding, tiered</td><td>Not confirmed in the docs</td><td>Not covered in the docs</td></tr>
+<tr><td>MCP</td><td>Official mcp-server-qdrant</td><td>chroma-mcp, 12 tools</td><td>None found in official docs</td></tr>
+<tr><td>Compliance</td><td>SOC 2 Type 2; HIPAA listed</td><td>None shown</td><td>SOC 2 Type 2, HIPAA, GDPR</td></tr>
+</tbody></table></div>
+<p class="src">From the <a href="https://qdrant.tech/documentation/overview/?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=features" rel="nofollow noopener">Qdrant docs</a>, <a href="https://docs.trychroma.com/docs/overview/introduction?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=features" rel="nofollow noopener">Chroma docs</a> and <a href="https://docs.lancedb.com/?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=features" rel="nofollow noopener">LanceDB docs</a>, plus each GitHub repository. Scale and compliance entries are vendor claims.</p>
+
+<h2 id="pricing">Qdrant vs Chroma vs LanceDB pricing</h2>
+<p>Only Qdrant publishes a self-serve cloud tier. Chroma Cloud is closed and LanceDB sells Enterprise by demo.</p>
+<div class="scroll"><table>
+<thead><tr><th>Plan</th><th><span><img src="/discovery/compare-logos/qdrant.png" alt="Qdrant logo" width="36" height="36"> Qdrant</span></th><th><span><img src="/discovery/compare-logos/chroma.png" alt="Chroma logo" width="36" height="36"> Chroma</span></th><th><span><img src="/discovery/compare-logos/lancedb.png" alt="LanceDB logo" width="36" height="36"> LanceDB</span></th></tr></thead>
+<tbody>
+<tr><td>Free</td><td><b>Free cloud node:</b> 0.5 vCPU, 1 GB RAM, 4 GB disk, no HA</td><td><b>Open source:</b> $0 license; cloud closed</td><td><b>Embedded:</b> free and open source</td></tr>
+<tr><td>Entry paid</td><td><b>Standard:</b> usage-based, 99.5% SLA, HA, backups</td><td>None; no hosted plan</td><td><b>Enterprise:</b> request a demo</td></tr>
+<tr><td>Unit rates</td><td>vCPU, memory and disk billed hourly; rates in the calculator</td><td>None</td><td>None published</td></tr>
+<tr><td>Self-host</td><td><b>$0</b> license; your own servers</td><td><b>$0</b> license; your own servers</td><td><b>$0</b> library; object storage is yours</td></tr>
+<tr><td>Enterprise</td><td>Premium: minimum spend; Hybrid, Private Cloud on request</td><td>Not offered</td><td>Distributed Enterprise in your cloud or managed</td></tr>
+</tbody></table></div>
+<p class="src">From <a href="https://qdrant.tech/pricing/?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=pricing" rel="nofollow noopener">qdrant.tech/pricing</a>, the <a href="https://www.trychroma.com/pricing?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=pricing" rel="nofollow noopener">Chroma pricing page</a> and <a href="https://lancedb.com/pricing/?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=pricing" rel="nofollow noopener">lancedb.com/pricing</a>. No worked cost is shown because the vendors publish no comparable unit rates. Confirm plans on the vendor pages.</p>
+
+<h2 id="experience">Qdrant vs Chroma vs LanceDB: what they're like to use</h2>
+<p>What stood out to me is how differently the three are built. Qdrant is a database server, LanceDB is a library that lives in your process, and Chroma is now open source you run yourself. Reviewers add that Chroma and self-hosted Qdrant ship without authentication by default, so lock them down before exposing them.</p>
+
+<h3 style="display:flex;align-items:center;gap:12px"><img src="/discovery/compare-logos/qdrant.png" alt="Qdrant logo" width="36" height="36">Qdrant</h3>
+<p>Qdrant is the most production-shaped of the three: a server with filtering, sparse and dense search, and tenancy options built in. It also has the most ways to run: self-hosted, managed cloud, hybrid and private cloud.</p>
+<p><strong>What I liked</strong></p>
+<ul>
+<li>Payload indexes extend the HNSW graph, so filters run in one pass.</li>
+<li>Dense plus sparse and BM25 vectors for hybrid search.</li>
+<li>Official MCP server and SDKs for six languages.</li>
+</ul>
+<p><strong>What I didn't</strong></p>
+<ul>
+<li>No unit prices on the pricing page; rates sit in a calculator.</li>
+<li>A reviewer notes you must create payload indexes yourself.</li>
+<li>High availability is not in the open-source edition.</li>
+</ul>
+<p><strong>Best for:</strong> teams that need filtered, multi-tenant search on a real server.</p>
+
+<h3 style="display:flex;align-items:center;gap:12px"><img src="/discovery/compare-logos/chroma.png" alt="Chroma logo" width="36" height="36">Chroma</h3>
+<p>Chroma is known for being the quickest vector store to start with: run it locally and query. Its pricing page now carries a wind-down notice for Chroma Cloud, so what remains is the open-source database, either single-node or distributed.</p>
+<p><strong>What I liked</strong></p>
+<ul>
+<li>Apache-2.0 and quick to run locally.</li>
+<li>Dense, sparse and hybrid search, plus keyword and regex.</li>
+<li>chroma-mcp server with 12 tools.</li>
+</ul>
+<p><strong>What I didn't</strong></p>
+<ul>
+<li>Chroma Cloud has been wound down; only open-source Chroma remains.</li>
+<li>Local and distributed modes use different storage and may differ in features.</li>
+<li>A reviewer reports no sharding or replication on the single node.</li>
+</ul>
+<p><strong>Best for:</strong> prototypes and apps where you run the database yourself.</p>
+
+<h3 style="display:flex;align-items:center;gap:12px"><img src="/discovery/compare-logos/lancedb.png" alt="LanceDB logo" width="36" height="36">LanceDB</h3>
+<p>LanceDB runs inside your application like SQLite, with data on local disk or object storage. That makes it simple to start and cheap to run. The Enterprise product adds distributed search for large tables.</p>
+<p><strong>What I liked</strong></p>
+<ul>
+<li>No server to run: embed it and point it at object storage.</li>
+<li>Vector, full-text and hybrid search with SQL filters.</li>
+<li>SOC 2 Type 2, HIPAA and GDPR listed on its trust page.</li>
+</ul>
+<p><strong>What I didn't</strong></p>
+<ul>
+<li>Per its FAQ, many concurrent writers can cause failed writes.</li>
+<li>No public price list; Enterprise is by demo.</li>
+<li>No MCP server found in its official docs.</li>
+</ul>
+<p><strong>Best for:</strong> apps that want an embedded store on object storage.</p>
+
+<h2 id="choose">Which to choose</h2>
+<ul>
+<li><b>Choose Qdrant</b> if you need filtered, multi-tenant search and a managed cloud option.</li>
+<li><b>Choose Chroma</b> if you want a quick open-source store that you host yourself.</li>
+<li><b>Choose LanceDB</b> if you want an embedded store on object storage, with no server to run.</li>
+</ul>
+<p class="fit">All three run free locally, so index the same sample data in each.</p>
+
+<h2 id="viasocket">Where viaSocket fits</h2>
+<p>viaSocket is not a vector database. It connects the one you choose to your other apps, so data can flow in and results flow out.</p>
+<p><strong>What viaSocket offers</strong></p>
+<ul>
+<li><b>2,300+ app integrations</b> with managed authentication (<a href="https://viasocket.com/features?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=fits" rel="noopener">features</a>).</li>
+<li><b>Triggers and webhooks,</b> with background execution and retries.</li>
+<li><b>AI agents and MCP</b> access, so agents can use your apps as tools.</li>
+<li><b>Browser actions:</b> agents can browse, click, fill in forms and read pages on sites with no API (<a href="https://viasocket.com/features/browser-actions?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=fits" rel="noopener">browser actions</a>).</li>
+<li><b>Free plan:</b> 100K free tool calls a month plus a $2 viaSocket Pass (<a href="https://viasocket.com/pricing?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=fits" rel="noopener">pricing</a>).</li>
+</ul>
+<p><strong>What you can build with it</strong></p>
+<ul>
+<li>A flow that sends new help-center articles to your embedding step and index.</li>
+<li>A flow that posts a Slack alert when an indexing job fails.</li>
+<li>An agent that reads a portal with no API and adds the pages to your index.</li>
+</ul>
+<a class="btnp" href="https://viasocket.com/?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=fits">Connect your vector database to 2,300+ apps with viaSocket &rarr;</a>
+
+<h2 id="faq">FAQ</h2>
+<details><summary>What is the difference between Qdrant, Chroma and LanceDB?</summary><p>Qdrant is a vector search server, Chroma is an open-source database you host, and LanceDB is an embedded library with a distributed Enterprise tier.</p></details>
+<details><summary>Is Chroma Cloud still available?</summary><p>Chroma has wound down Chroma Cloud, per its pricing page. Open-source Chroma under Apache-2.0 is not affected.</p></details>
+<details><summary>Which has a free cloud tier?</summary><p>Qdrant: a single node with 0.5 vCPU, 1 GB RAM and 4 GB disk, with no high availability. LanceDB's embedded library is free, and its cloud is by demo.</p></details>
+<details><summary>Do they support MCP?</summary><p>Qdrant has an official MCP server, and Chroma has chroma-mcp with 12 tools. No MCP server turned up in LanceDB's official docs.</p></details>
+
+<h2>Sources</h2>
+<ul class="srcs">
+<li>Qdrant: <a href="https://qdrant.tech?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="nofollow noopener">homepage</a>, <a href="https://qdrant.tech/pricing/?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="nofollow noopener">pricing</a>, <a href="https://qdrant.tech/documentation/overview/?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="nofollow noopener">docs</a>, <a href="https://github.com/qdrant/qdrant?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="nofollow noopener">GitHub</a></li>
+<li>Chroma: <a href="https://www.trychroma.com/pricing?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="nofollow noopener">pricing notice</a>, <a href="https://docs.trychroma.com/docs/overview/introduction?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="nofollow noopener">docs</a>, <a href="https://github.com/chroma-core/chroma?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="nofollow noopener">GitHub</a>, <a href="https://github.com/chroma-core/chroma-mcp?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="nofollow noopener">chroma-mcp</a></li>
+<li>LanceDB: <a href="https://lancedb.com?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="nofollow noopener">homepage</a>, <a href="https://lancedb.com/pricing/?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="nofollow noopener">pricing</a>, <a href="https://docs.lancedb.com/?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="nofollow noopener">docs</a>, <a href="https://github.com/lancedb/lancedb?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="nofollow noopener">GitHub</a></li>
+<li>Independent reviews: <a href="https://markaicode.com/alternatives/chroma-alternatives/?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="nofollow noopener">Chroma alternatives</a>, <a href="https://markaicode.com/tutorial/lancedb-guide/?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="nofollow noopener">LanceDB guide</a></li>
+<li>viaSocket: <a href="https://viasocket.com?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="noopener">homepage</a>, <a href="https://viasocket.com/features?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="noopener">features</a>, <a href="https://viasocket.com/features/browser-actions?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="noopener">browser actions</a>, <a href="https://viasocket.com/pricing?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="noopener">pricing</a></li>
+</ul>
+
+<h2>More comparisons</h2>
+<div class="more">
+<a href="https://viasocket.com/discovery/compare/mem0-vs-zep-vs-letta?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=more">Mem0 vs Zep vs Letta<small>Compare</small></a>
+<a href="https://viasocket.com/discovery/compare/neon-vs-supabase-vs-planetscale?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=more">Neon vs Supabase vs PlanetScale<small>Compare</small></a>
+<a href="https://viasocket.com/discovery/compare/exa-vs-tavily-vs-firecrawl?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=more">Exa vs Tavily vs Firecrawl<small>Compare</small></a>
+</div>

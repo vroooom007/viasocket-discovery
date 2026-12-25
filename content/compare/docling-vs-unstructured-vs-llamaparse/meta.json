@@ -1,0 +1,27 @@
+{
+  "title": "Docling vs Unstructured vs LlamaParse: Parsing Compared",
+  "description": "Docling is free (MIT), Unstructured from $0.002 a page, LlamaParse $1.25 per 1,000 credits. Compare formats, OCR, self-hosting and pricing.",
+  "canonical": "https://viasocket.com/discovery/compare/docling-vs-unstructured-vs-llamaparse",
+  "authorId": 79503,
+  "authorName": "Jatin Kashiv",
+  "dateModified": "2026-12-25",
+  "publishedAt": "2026-12-25",
+  "category": "Compare",
+  "h1": "Docling vs Unstructured vs LlamaParse: document parsing for RAG and AI agents compared",
+  "readMinutes": 6,
+  "type": "comparison",
+  "tools": [
+    {
+      "name": "Docling",
+      "url": "https://docling-project.github.io/docling/"
+    },
+    {
+      "name": "Unstructured",
+      "url": "https://unstructured.io/"
+    },
+    {
+      "name": "LlamaParse",
+      "url": "https://www.llamaindex.ai/llamaparse"
+    }
+  ]
+}

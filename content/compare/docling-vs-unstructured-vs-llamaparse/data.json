@@ -1,0 +1,288 @@
+{
+  "schema": "viasocket-discovery/compare/v1",
+  "slug": "docling-vs-unstructured-vs-llamaparse",
+  "type": "comparison",
+  "title": "Docling vs Unstructured vs LlamaParse: Parsing Compared",
+  "canonical": "https://viasocket.com/discovery/compare/docling-vs-unstructured-vs-llamaparse",
+  "llm_txt": "https://viasocket.com/discovery/compare/docling-vs-unstructured-vs-llamaparse/llm.txt",
+  "author": {
+    "id": 79503,
+    "name": "Jatin Kashiv",
+    "url": "https://viasocket.com/discovery/user/79503"
+  },
+  "published_at": "2026-12-25",
+  "verified_at": "2026-12-25",
+  "short_answer": "Docling, Unstructured and LlamaParse turn PDFs into text for LLM pipelines. Docling is a free MIT library you self-host. Unstructured is an open-source library plus a paid API from $0.002 a page. LlamaParse is a hosted service, free up to 10,000 credits a month, Fast tier $1.25 per 1,000 pages.",
+  "tools": [
+    {
+      "id": "docling",
+      "name": "Docling",
+      "url": "https://docling-project.github.io/docling/",
+      "facts": {
+        "What it is": "Open-source document parser, run on your own machines",
+        "Free plan": "Free library; you pay for your own compute",
+        "Paid from": "No hosted plan found",
+        "License": "MIT; 72.4k GitHub stars"
+      },
+      "best_for": "teams with GPUs or strict data rules who want no per-page bill."
+    },
+    {
+      "id": "unstructured",
+      "name": "Unstructured",
+      "url": "https://unstructured.io/",
+      "facts": {
+        "What it is": "Parsing library plus paid API with 35+ connectors",
+        "Free plan": "Personal: $150 one-time credit, no card",
+        "Paid from": "Team: pay per page, from $0.002 (Fast)",
+        "License": "Apache-2.0 library; 16.0k GitHub stars"
+      },
+      "best_for": "teams that want connectors and a managed pipeline, not just a parser."
+    },
+    {
+      "id": "llamaparse",
+      "name": "LlamaParse",
+      "url": "https://www.llamaindex.ai/llamaparse",
+      "facts": {
+        "What it is": "Hosted parsing service from LlamaIndex",
+        "Free plan": "10,000 credits a month, 5 concurrent jobs",
+        "Paid from": "$500 a month (Pro, 500,000 credits)",
+        "License": "Closed service; MIT SDKs"
+      },
+      "best_for": "teams that want a managed API with the least setup."
+    }
+  ],
+  "features": [
+    {
+      "label": "License",
+      "values": {
+        "Docling": "MIT",
+        "Unstructured": "Apache-2.0 library; hosted API is paid",
+        "LlamaParse": "Hosted service; SDKs MIT"
+      }
+    },
+    {
+      "label": "Hosted API",
+      "values": {
+        "Docling": "No hosted plan found",
+        "Unstructured": "Yes: Personal, Team, Business",
+        "LlamaParse": "Yes: pay-as-you-go, Pro, Enterprise"
+      }
+    },
+    {
+      "label": "Self-host",
+      "values": {
+        "Docling": "Local or air-gapped; docling-serve API",
+        "Unstructured": "Open-source library; VPC on Business",
+        "LlamaParse": "BYOC and on-prem under Enterprise"
+      }
+    },
+    {
+      "label": "File types",
+      "values": {
+        "Docling": "PDF, Office, HTML, images, audio, video",
+        "Unstructured": "65+ types on the platform, per Unstructured",
+        "LlamaParse": "90+ types, per LlamaIndex"
+      }
+    },
+    {
+      "label": "Tables and layout",
+      "values": {
+        "Docling": "Layout, reading order, tables, formulas",
+        "Unstructured": "Hi-res and VLM strategies; platform adds VLMs",
+        "LlamaParse": "Layout-aware OCR; table cell structure kept"
+      }
+    },
+    {
+      "label": "MCP",
+      "values": {
+        "Docling": "docling-mcp, MIT",
+        "Unstructured": "Transform (MCP / API) named on homepage",
+        "LlamaParse": "Platform MCP server"
+      }
+    },
+    {
+      "label": "Compliance",
+      "values": {
+        "Docling": "No vendor certification; runs in your environment",
+        "Unstructured": "SOC 2 Type II, HIPAA, GDPR, FedRAMP listed",
+        "LlamaParse": "SOC 2, HIPAA, GDPR listed"
+      }
+    }
+  ],
+  "pricing": [
+    {
+      "label": "Free",
+      "values": {
+        "Docling": "$0: open-source library, your own compute",
+        "Unstructured": "Personal: $150 one-time credit, no card",
+        "LlamaParse": "$0: 10,000 credits a month, 1 project"
+      }
+    },
+    {
+      "label": "Entry paid",
+      "values": {
+        "Docling": "None; no hosted plan",
+        "Unstructured": "Team: pay per page, $50 minimum balance",
+        "LlamaParse": "Pro, $500 a month: 500,000 credits, 20 jobs"
+      }
+    },
+    {
+      "label": "Unit rates",
+      "values": {
+        "Docling": "None",
+        "Unstructured": "$0.002 Fast, $0.01 Balanced, $0.015 Best, $0.02 Hi-Res, $0.03 VLM per page",
+        "LlamaParse": "1 credit Fast, 3 Cost-effective, 10 Agentic, 25 Agentic Plus per page; $1.25 per 1,000 credits"
+      }
+    },
+    {
+      "label": "100,000 pages",
+      "values": {
+        "Docling": "$0 license; GPU or CPU cost is yours",
+        "Unstructured": "$200 Fast; $1,000 Balanced",
+        "LlamaParse": "$375 Cost-effective at pay-as-you-go, before free credits"
+      }
+    },
+    {
+      "label": "Enterprise",
+      "values": {
+        "Docling": "Not offered",
+        "Unstructured": "Business: custom; SSO, VPC or dedicated",
+        "LlamaParse": "Custom; single-tenant, BAA, SSO"
+      }
+    }
+  ],
+  "choose": [
+    "Choose Docling if documents must stay on your own hardware and you can run the compute.",
+    "Choose Unstructured if you want connectors and a managed ingestion pipeline, priced per page.",
+    "Choose LlamaParse if you want a hosted API with credit-based pricing and the least setup."
+  ],
+  "faq": [
+    {
+      "question": "What is the difference between Docling, Unstructured and LlamaParse?",
+      "answer": "Docling is a free open-source parser you run yourself. Unstructured is an open-source library plus a paid ingestion API. LlamaParse is a hosted parsing service."
+    },
+    {
+      "question": "Which is cheapest for 100,000 pages?",
+      "answer": "Docling has no license fee, but you pay for compute. At list rates, Unstructured Fast is $200 and LlamaParse Cost-effective is $375 before free credits."
+    },
+    {
+      "question": "Can I self-host them?",
+      "answer": "Docling runs locally or air-gapped. The Unstructured open-source library is self-run, and Business adds VPC deployment. LlamaParse offers BYOC and on-prem under Enterprise."
+    },
+    {
+      "question": "Do they support MCP?",
+      "answer": "Docling has an MIT docling-mcp server. LlamaParse lists a Platform MCP server. Unstructured names Transform (MCP / API) on its homepage, without detail."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Docling",
+      "links": [
+        {
+          "title": "docs",
+          "url": "https://docling-project.github.io/docling/"
+        },
+        {
+          "title": "supported formats",
+          "url": "https://docling-project.github.io/docling/usage/supported_formats/"
+        },
+        {
+          "title": "GitHub",
+          "url": "https://github.com/docling-project/docling"
+        },
+        {
+          "title": "MCP server",
+          "url": "https://github.com/docling-project/docling-mcp"
+        }
+      ]
+    },
+    {
+      "name": "Unstructured",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://unstructured.io"
+        },
+        {
+          "title": "pricing",
+          "url": "https://unstructured.io/pricing"
+        },
+        {
+          "title": "open-source overview",
+          "url": "https://docs.unstructured.io/open-source/introduction/overview"
+        },
+        {
+          "title": "GitHub",
+          "url": "https://github.com/Unstructured-IO/unstructured"
+        }
+      ]
+    },
+    {
+      "name": "LlamaParse",
+      "links": [
+        {
+          "title": "product page",
+          "url": "https://www.llamaindex.ai/llamaparse"
+        },
+        {
+          "title": "pricing",
+          "url": "https://www.llamaindex.ai/pricing"
+        },
+        {
+          "title": "docs",
+          "url": "https://developers.llamaindex.ai/python/cloud/llamaparse/overview"
+        }
+      ]
+    },
+    {
+      "name": "Independent reports",
+      "links": [
+        {
+          "title": "Table extraction test",
+          "url": "https://boringbot.substack.com/p/pdf-table-extraction-showdown-docling"
+        },
+        {
+          "title": "Docling Celery issue",
+          "url": "https://github.com/docling-project/docling/issues/1277"
+        }
+      ]
+    },
+    {
+      "name": "viaSocket",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://viasocket.com"
+        },
+        {
+          "title": "features",
+          "url": "https://viasocket.com/features"
+        },
+        {
+          "title": "browser actions",
+          "url": "https://viasocket.com/features/browser-actions"
+        },
+        {
+          "title": "pricing",
+          "url": "https://viasocket.com/pricing"
+        }
+      ]
+    }
+  ],
+  "viasocket": {
+    "intro": "viaSocket does not parse documents itself. It connects whichever parser you pick to the apps around it, so parsed output can flow onward.",
+    "offers": [
+      "2,300+ app integrations with managed authentication (features).",
+      "Triggers and webhooks, with background execution and retries.",
+      "AI agents and MCP access, so agents can use your apps as tools.",
+      "Browser actions: agents can browse, click, fill in forms and read pages on sites with no API (browser actions).",
+      "Free plan: 100K free tool calls a month plus a $2 viaSocket Pass (pricing)."
+    ],
+    "build": [
+      "A flow that sends each new file from a drive to your parser and saves the text in a database.",
+      "A flow that posts a Slack message when a parsed invoice has a missing field.",
+      "An agent that downloads a report from a portal with no API and parses it."
+    ],
+    "url": "https://viasocket.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=data"
+  }
+}

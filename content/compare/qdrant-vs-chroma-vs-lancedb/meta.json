@@ -1,0 +1,27 @@
+{
+  "title": "Qdrant vs Chroma vs LanceDB: Vector Databases Compared",
+  "description": "Chroma Cloud has closed. Qdrant has a free cloud node and LanceDB runs embedded. See which of the three fits your app.",
+  "canonical": "https://viasocket.com/discovery/compare/qdrant-vs-chroma-vs-lancedb",
+  "authorId": 92927,
+  "authorName": "Ragini Mahobiya",
+  "dateModified": "2026-12-25",
+  "publishedAt": "2026-12-25",
+  "category": "Compare",
+  "h1": "Qdrant vs Chroma vs LanceDB: open-source vector databases for AI apps compared",
+  "readMinutes": 5,
+  "type": "comparison",
+  "tools": [
+    {
+      "name": "Qdrant",
+      "url": "https://qdrant.tech/"
+    },
+    {
+      "name": "Chroma",
+      "url": "https://www.trychroma.com/"
+    },
+    {
+      "name": "LanceDB",
+      "url": "https://lancedb.com/"
+    }
+  ]
+}

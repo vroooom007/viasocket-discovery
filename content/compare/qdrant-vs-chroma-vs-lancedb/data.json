@@ -1,0 +1,292 @@
+{
+  "schema": "viasocket-discovery/compare/v1",
+  "slug": "qdrant-vs-chroma-vs-lancedb",
+  "type": "comparison",
+  "title": "Qdrant vs Chroma vs LanceDB: Vector Databases Compared",
+  "canonical": "https://viasocket.com/discovery/compare/qdrant-vs-chroma-vs-lancedb",
+  "llm_txt": "https://viasocket.com/discovery/compare/qdrant-vs-chroma-vs-lancedb/llm.txt",
+  "author": {
+    "id": 92927,
+    "name": "Ragini Mahobiya",
+    "url": "https://viasocket.com/discovery/user/92927"
+  },
+  "published_at": "2026-12-25",
+  "verified_at": "2026-12-25",
+  "short_answer": "Qdrant vs Chroma vs LanceDB: choose Qdrant for a filtered, multi-tenant search server with a free 1 GB cloud node, LanceDB for an embedded library on object storage, and Chroma for a self-hosted open-source store, since Chroma Cloud has wound down. All three are Apache-2.0.",
+  "tools": [
+    {
+      "id": "qdrant",
+      "name": "Qdrant",
+      "url": "https://qdrant.tech/",
+      "facts": {
+        "What it is": "Vector search server with HTTP and gRPC APIs",
+        "Free plan": "Cloud: 1 node, 0.5 vCPU, 1 GB RAM, 4 GB disk",
+        "Paid from": "Standard: usage-based, billed hourly",
+        "License": "Apache-2.0; 36.2k GitHub stars"
+      },
+      "best_for": "teams that need filtered, multi-tenant search on a real server."
+    },
+    {
+      "id": "chroma",
+      "name": "Chroma",
+      "url": "https://www.trychroma.com/",
+      "facts": {
+        "What it is": "Open-source search database for AI, local or distributed",
+        "Free plan": "Open source only; Chroma Cloud wound down",
+        "Paid from": "No hosted plan",
+        "License": "Apache-2.0; 29.9k GitHub stars"
+      },
+      "best_for": "prototypes and apps where you run the database yourself."
+    },
+    {
+      "id": "lancedb",
+      "name": "LanceDB",
+      "url": "https://lancedb.com/",
+      "facts": {
+        "What it is": "Embedded retrieval library, with distributed Enterprise",
+        "Free plan": "Embedded library is free and open source",
+        "Paid from": "Enterprise: request a demo",
+        "License": "Apache-2.0; 12.1k GitHub stars"
+      },
+      "best_for": "apps that want an embedded store on object storage."
+    }
+  ],
+  "features": [
+    {
+      "label": "License",
+      "values": {
+        "Qdrant": "Apache-2.0; Rust",
+        "Chroma": "Apache-2.0; Rust",
+        "LanceDB": "Apache-2.0; Rust core"
+      }
+    },
+    {
+      "label": "Architecture",
+      "values": {
+        "Qdrant": "Server with HTTP and gRPC",
+        "Chroma": "Local single-node or distributed",
+        "LanceDB": "Embedded; distributed in Enterprise"
+      }
+    },
+    {
+      "label": "Managed cloud",
+      "values": {
+        "Qdrant": "Yes, free tier plus Standard",
+        "Chroma": "Wound down; open source remains",
+        "LanceDB": "Enterprise, request a demo"
+      }
+    },
+    {
+      "label": "Hybrid search",
+      "values": {
+        "Qdrant": "Dense plus BM25 and sparse",
+        "Chroma": "Dense, sparse and hybrid",
+        "LanceDB": "Vector, full-text and hybrid"
+      }
+    },
+    {
+      "label": "Multi-tenancy",
+      "values": {
+        "Qdrant": "Payload partitioning, sharding, tiered",
+        "Chroma": "Not confirmed in the docs",
+        "LanceDB": "Not covered in the docs"
+      }
+    },
+    {
+      "label": "MCP",
+      "values": {
+        "Qdrant": "Official mcp-server-qdrant",
+        "Chroma": "chroma-mcp, 12 tools",
+        "LanceDB": "None found in official docs"
+      }
+    },
+    {
+      "label": "Compliance",
+      "values": {
+        "Qdrant": "SOC 2 Type 2; HIPAA listed",
+        "Chroma": "None shown",
+        "LanceDB": "SOC 2 Type 2, HIPAA, GDPR"
+      }
+    }
+  ],
+  "pricing": [
+    {
+      "label": "Free",
+      "values": {
+        "Qdrant": "Free cloud node: 0.5 vCPU, 1 GB RAM, 4 GB disk, no HA",
+        "Chroma": "Open source: $0 license; cloud closed",
+        "LanceDB": "Embedded: free and open source"
+      }
+    },
+    {
+      "label": "Entry paid",
+      "values": {
+        "Qdrant": "Standard: usage-based, 99.5% SLA, HA, backups",
+        "Chroma": "None; no hosted plan",
+        "LanceDB": "Enterprise: request a demo"
+      }
+    },
+    {
+      "label": "Unit rates",
+      "values": {
+        "Qdrant": "vCPU, memory and disk billed hourly; rates in the calculator",
+        "Chroma": "None",
+        "LanceDB": "None published"
+      }
+    },
+    {
+      "label": "Self-host",
+      "values": {
+        "Qdrant": "$0 license; your own servers",
+        "Chroma": "$0 license; your own servers",
+        "LanceDB": "$0 library; object storage is yours"
+      }
+    },
+    {
+      "label": "Enterprise",
+      "values": {
+        "Qdrant": "Premium: minimum spend; Hybrid, Private Cloud on request",
+        "Chroma": "Not offered",
+        "LanceDB": "Distributed Enterprise in your cloud or managed"
+      }
+    }
+  ],
+  "choose": [
+    "Choose Qdrant if you need filtered, multi-tenant search and a managed cloud option.",
+    "Choose Chroma if you want a quick open-source store that you host yourself.",
+    "Choose LanceDB if you want an embedded store on object storage, with no server to run."
+  ],
+  "faq": [
+    {
+      "question": "What is the difference between Qdrant, Chroma and LanceDB?",
+      "answer": "Qdrant is a vector search server, Chroma is an open-source database you host, and LanceDB is an embedded library with a distributed Enterprise tier."
+    },
+    {
+      "question": "Is Chroma Cloud still available?",
+      "answer": "Chroma has wound down Chroma Cloud, per its pricing page. Open-source Chroma under Apache-2.0 is not affected."
+    },
+    {
+      "question": "Which has a free cloud tier?",
+      "answer": "Qdrant: a single node with 0.5 vCPU, 1 GB RAM and 4 GB disk, with no high availability. LanceDB's embedded library is free, and its cloud is by demo."
+    },
+    {
+      "question": "Do they support MCP?",
+      "answer": "Qdrant has an official MCP server, and Chroma has chroma-mcp with 12 tools. No MCP server turned up in LanceDB's official docs."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Qdrant",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://qdrant.tech"
+        },
+        {
+          "title": "pricing",
+          "url": "https://qdrant.tech/pricing/"
+        },
+        {
+          "title": "docs",
+          "url": "https://qdrant.tech/documentation/overview/"
+        },
+        {
+          "title": "GitHub",
+          "url": "https://github.com/qdrant/qdrant"
+        }
+      ]
+    },
+    {
+      "name": "Chroma",
+      "links": [
+        {
+          "title": "pricing notice",
+          "url": "https://www.trychroma.com/pricing"
+        },
+        {
+          "title": "docs",
+          "url": "https://docs.trychroma.com/docs/overview/introduction"
+        },
+        {
+          "title": "GitHub",
+          "url": "https://github.com/chroma-core/chroma"
+        },
+        {
+          "title": "chroma-mcp",
+          "url": "https://github.com/chroma-core/chroma-mcp"
+        }
+      ]
+    },
+    {
+      "name": "LanceDB",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://lancedb.com"
+        },
+        {
+          "title": "pricing",
+          "url": "https://lancedb.com/pricing/"
+        },
+        {
+          "title": "docs",
+          "url": "https://docs.lancedb.com/"
+        },
+        {
+          "title": "GitHub",
+          "url": "https://github.com/lancedb/lancedb"
+        }
+      ]
+    },
+    {
+      "name": "Independent reviews",
+      "links": [
+        {
+          "title": "Chroma alternatives",
+          "url": "https://markaicode.com/alternatives/chroma-alternatives/"
+        },
+        {
+          "title": "LanceDB guide",
+          "url": "https://markaicode.com/tutorial/lancedb-guide/"
+        }
+      ]
+    },
+    {
+      "name": "viaSocket",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://viasocket.com"
+        },
+        {
+          "title": "features",
+          "url": "https://viasocket.com/features"
+        },
+        {
+          "title": "browser actions",
+          "url": "https://viasocket.com/features/browser-actions"
+        },
+        {
+          "title": "pricing",
+          "url": "https://viasocket.com/pricing"
+        }
+      ]
+    }
+  ],
+  "viasocket": {
+    "intro": "viaSocket is not a vector database. It connects the one you choose to your other apps, so data can flow in and results flow out.",
+    "offers": [
+      "2,300+ app integrations with managed authentication (features).",
+      "Triggers and webhooks, with background execution and retries.",
+      "AI agents and MCP access, so agents can use your apps as tools.",
+      "Browser actions: agents can browse, click, fill in forms and read pages on sites with no API (browser actions).",
+      "Free plan: 100K free tool calls a month plus a $2 viaSocket Pass (pricing)."
+    ],
+    "build": [
+      "A flow that sends new help-center articles to your embedding step and index.",
+      "A flow that posts a Slack alert when an indexing job fails.",
+      "An agent that reads a portal with no API and adds the pages to your index."
+    ],
+    "url": "https://viasocket.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=data"
+  }
+}
