@@ -1,6 +1,6 @@
 # Documentation maintenance
 
-The weekly docs run starts here. **Reviewed revision:** `0e9bccd` (main, 2026-12-13). The next run reviews `git log 0e9bccd..HEAD` plus the "Unfinished" list below.
+The weekly docs run starts here. **Reviewed revision:** `5e9ea06` (main, 2026-12-27). The next run reviews `git log 5e9ea06..HEAD` plus the "Unfinished" list below.
 
 ## Coverage map
 
@@ -48,3 +48,4 @@ Status: **verified** means checked against code or by running it. **partial** me
 
 - 2026-11-08 · First run at `7cab049`. Added AGENTS.md task map, `docs/architecture.md`, `docs/development.md`, `docs/security-and-operations.md`, and this file. Corrected README boilerplate and compare fields.
 - 2026-12-13 · Reviewed `7cab049..0e9bccd` (Next 15/Node 22 upgrade, guides, auth redirect, agent compare routes, DbDash paging). Added guides and DbDash paging to architecture.md and the AGENTS.md map. Other changes were already documented by their PRs.
+- 2026-12-27 · Reviewed `0e9bccd..5e9ea06`: two new compare pages (35 on disk, matches STATUS.md), Browser Use added to one compare page, and the previous docs run. No code, route or config change, so no guidance changed. Unfinished list carried over.
