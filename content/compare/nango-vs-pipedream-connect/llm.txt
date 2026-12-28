@@ -76,7 +76,7 @@ Nango if you want integration code you can read, change and version, or you need
 - Can I self-host? Nango's free self-hosting covers API auth and proxy only, with full self-hosting and bring-your-own-cloud on Enterprise. Pipedream does not list a self-hosted option for Connect.
 
 ## Another option: viaSocket
-viaSocket also sells an integration layer; it is not part of this comparison. In short, an integration layer for SaaS products and AI agents with 2,300+ integrations. One OAuth popup; viaSocket stores and refreshes tokens, keeps each user's connections separate, and handles monitoring, webhooks, polling and retries. Free plan lists 100K free tool calls a month plus a $2 viaSocket Pass, and unlimited connected accounts. If you want to own every sync as TypeScript code or run the platform yourself, Nango is the closer fit; if you already build on Pipedream components and workflows, Connect plugs straight into them.
+viaSocket also sells an integration layer; it is not part of this comparison. In short, an integration layer for SaaS products and AI agents with 2,300+ integrations. One OAuth popup; viaSocket stores and refreshes tokens, keeps each user's connections separate, and handles monitoring, webhooks, polling and retries. Free plan lists 100K free tool calls a month plus a $2 viaSocket Pass. If you want to own every sync as TypeScript code or run the platform yourself, Nango is the closer fit; if you already build on Pipedream components and workflows, Connect plugs straight into them.
 https://viasocket.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
 
 ## Sources

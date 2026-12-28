@@ -11,7 +11,7 @@
     "url": "https://viasocket.com/discovery/user/79503"
   },
   "published_at": "2026-11-02",
-  "verified_at": "2026-12-21",
+  "verified_at": "2026-12-28",
   "short_answer": "Mem0, Zep and Letta all give an AI agent memory, in different ways. Mem0 is a memory layer you add to an existing agent. Zep builds a graph that tracks how facts change over time. Letta is an agent runtime where the agent edits its own memory. Mem0 and Letta are Apache-2.0; Zep's open-source part is Graphiti.",
   "tools": [
     {
@@ -111,8 +111,8 @@
     {
       "label": "GitHub stars",
       "values": {
-        "Mem0": "70.8k",
-        "Zep": "33.7k (Graphiti)",
+        "Mem0": "71.1k",
+        "Zep": "34.0k (Graphiti)",
         "Letta": "25.8k"
       }
     }

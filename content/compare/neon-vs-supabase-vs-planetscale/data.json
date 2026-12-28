@@ -11,7 +11,7 @@
     "url": "https://viasocket.com/discovery/user/99440"
   },
   "published_at": "2026-11-25",
-  "verified_at": "2026-12-21",
+  "verified_at": "2026-12-28",
   "short_answer": "Neon vs Supabase vs PlanetScale comes down to scope and billing: Neon is usage-billed serverless Postgres with a free plan and scale to zero, Supabase bundles auth, storage and realtime from $25 per month, and PlanetScale starts at $15 per month with no free plan listed.",
   "tools": [
     {
@@ -95,9 +95,9 @@
     {
       "label": "Open source",
       "values": {
-        "Neon": "Apache-2.0, 23,537 stars",
-        "Supabase": "Apache-2.0, 116,248 stars",
-        "PlanetScale": "Vitess Apache-2.0, 21,456 stars"
+        "Neon": "Apache-2.0, 23,578 stars",
+        "Supabase": "Apache-2.0, 116,509 stars",
+        "PlanetScale": "Vitess Apache-2.0, 21,468 stars"
       }
     },
     {

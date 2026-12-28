@@ -11,8 +11,8 @@
     "url": "https://viasocket.com/discovery/user/95758"
   },
   "published_at": "2026-12-01",
-  "verified_at": "2026-12-21",
-  "short_answer": "Pomerado, ApiTap, unsurf and site2cli all turn a website into something an agent can call. Pomerado (MIT, 1.9k GitHub stars) has an AI agent build a login-aware MCP server from a plain-language task, with a Cloud plan at $0 or $50 a month. ApiTap, unsurf and site2cli are free open-source tools that capture a site's own API traffic.",
+  "verified_at": "2026-12-28",
+  "short_answer": "Pomerado, ApiTap, unsurf and site2cli all turn a website into something an agent can call. Pomerado (MIT, 2.0k GitHub stars) has an AI agent build a login-aware MCP server from a plain-language task, with a Cloud plan from $0 a month. ApiTap, unsurf and site2cli are free open-source tools that capture a site's own API traffic.",
   "tools": [
     {
       "id": "pomerado",
@@ -20,9 +20,9 @@
       "url": "https://pomerado.ai/",
       "facts": {
         "What it is": "Agent-built MCP servers for sites without APIs",
-        "Free plan": "Cloud: 100 tool calls a day",
-        "Paid from": "$50 a month (Premium)",
-        "License": "MIT; GitHub stars 1.9k"
+        "Free plan": "Cloud: 500 credits a month",
+        "Paid from": "$20 a month (Premium)",
+        "License": "MIT; GitHub stars 2.0k"
       },
       "best_for": "teams automating login-protected portals without writing scripts."
     },
@@ -58,7 +58,7 @@
         "What it is": "Python tool that discovers a site's API and writes clients",
         "Free plan": "Fully free; runs locally",
         "Paid from": "None listed",
-        "License": "MIT; GitHub stars 68"
+        "License": "MIT; GitHub stars 69"
       },
       "best_for": "Python users who want free discovery, clients and scraping."
     }
@@ -114,7 +114,7 @@
     {
       "label": "Free",
       "values": {
-        "Pomerado": "$0. Cloud: 100 tool calls a day, unlimited new integrations",
+        "Pomerado": "$0. Cloud: 500 credits a month, unlimited new integrations, 1 saved login per site",
         "ApiTap": "$0. Open source",
         "unsurf": "$0. Self-host; hosted price not listed",
         "site2cli": "$0. Runs locally"
@@ -123,16 +123,16 @@
     {
       "label": "Entry paid",
       "values": {
-        "Pomerado": "Premium, $50 a month. 1,000 calls a day, unlimited new integrations",
+        "Pomerado": "Premium, $20 a month. 2,000 credits a month; Team is $500 for 60,000 credits and 5 saved logins per site",
         "ApiTap": "None listed",
         "unsurf": "None listed",
         "site2cli": "None listed"
       }
     },
     {
-      "label": "Cost at 30,000 calls a month",
+      "label": "Cost at 2,000 signed-in reads a month",
       "values": {
-        "Pomerado": "$50 on Premium, about $0.0017 a call",
+        "Pomerado": "$20 on Premium, 1 credit a read, about $0.01 a read",
         "ApiTap": "$0 licence",
         "unsurf": "$0 licence",
         "site2cli": "$0 licence"
@@ -141,7 +141,7 @@
     {
       "label": "Enterprise",
       "values": {
-        "Pomerado": "Business: custom; unlimited accounts per site, audit logs, SLAs",
+        "Pomerado": "Custom: unlimited saved logins per site, audit logs, SLAs, 24/7 support",
         "ApiTap": "None listed",
         "unsurf": "None listed",
         "site2cli": "None listed"
@@ -149,7 +149,7 @@
     }
   ],
   "choose": [
-    "Choose Pomerado if the site has no API, sits behind a login with two-factor, and you want hosting and saved logins from a $0 or $50 plan.",
+    "Choose Pomerado if the site has no API, sits behind a login with two-factor, and you want hosting and saved logins from a $0 or $20 plan.",
     "Choose ApiTap if you want a free local tool with encrypted credentials and a replayability tier per endpoint.",
     "Choose unsurf if you build on Cloudflare and want scout, replay and heal.",
     "Choose site2cli if you use Python and want specs, generated clients and scraping in one free tool."

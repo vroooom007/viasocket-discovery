@@ -64,7 +64,7 @@ Check Huly's repository status before you build on it, and price the plan with t
 - Compliance | Linear: SOC 2 Type II, GDPR
 - Compliance | Plane: SOC 2, ISO 27001 per Plane
 - Compliance | Huly: None claimed
-From linear.app, Linear docs, plane.so, Plane developer docs, huly.io and the Huly platform README. Plane shows 62,328 stars on GitHub and Huly 28,096.
+From linear.app, Linear docs, plane.so, Plane developer docs, huly.io and the Huly platform README. Plane shows 64,747 stars on GitHub and Huly 28,394.
 
 ## Pricing
 Linear and Plane charge per seat. Huly's listed cloud tiers are per workspace, but its README says hosting has shut down. The 10-seat rows use list prices and yearly billing, with no AI credits or server costs.

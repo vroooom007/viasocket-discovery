@@ -49,9 +49,9 @@ Community editions are free to self-host in all three, so budget for the server 
 - License | n8n: Sustainable Use; .ee files licensed separately
 - License | Activepieces: MIT; ee folders licensed separately
 - License | Windmill: AGPLv3 and Apache 2.0; proprietary EE
-- GitHub stars | n8n: 215k
-- GitHub stars | Activepieces: 26.2k
-- GitHub stars | Windmill: 19.2k
+- GitHub stars | n8n: 216k
+- GitHub stars | Activepieces: 26.3k
+- GitHub stars | Windmill: 19.3k
 - Integrations | n8n: 3,000+ (n8n integrations page)
 - Integrations | Activepieces: 770+ pieces (per Activepieces)
 - Integrations | Windmill: Hub of scripts; REST and GraphQL
@@ -95,7 +95,7 @@ Currencies differ (€ and $), so check each pricing page before comparing. Pric
 By Yashraj Sharma. All three install with Docker and all three can host AI agents. What changes is who they are built for: n8n for the broadest audience, Activepieces for no-code teams, Windmill for engineers.
 
 ### n8n: experience
-The most widely used of the three, with about 215,000 GitHub stars. The editor is a node canvas where you can drop into JavaScript or Python when a node falls short, and the Docker quickstart is one command.
+The most widely used of the three, with about 216,000 GitHub stars. The editor is a node canvas where you can drop into JavaScript or Python when a node falls short, and the Docker quickstart is one command.
 n8n, what I liked:
 - Huge integration directory: n8n lists 3,000+ on its integrations page.
 - Code nodes with JavaScript, Python and npm packages.

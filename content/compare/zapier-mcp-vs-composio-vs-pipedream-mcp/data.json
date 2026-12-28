@@ -11,7 +11,7 @@
     "url": "https://viasocket.com/discovery/user/92927"
   },
   "published_at": "2026-11-02",
-  "verified_at": "2026-12-21",
+  "verified_at": "2026-12-28",
   "short_answer": "Zapier MCP, Composio and Pipedream MCP all let an AI agent call apps through MCP. Zapier suits non-developers and bills 1 task per successful call, waived during a limited free period. Composio is built for developers and bills per tool call, with 100,000 included on its free plan. Pipedream is developer-first and bills compute credits per call.",
   "tools": [
     {

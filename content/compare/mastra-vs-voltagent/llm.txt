@@ -21,7 +21,7 @@ Both are free, so build the same small agent in each before paying for any hoste
 - Official site: https://mastra.ai/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
 - What it is: TypeScript agent framework with Studio and a hosted platform
 - License: Apache 2.0 core
-- GitHub stars: 30.3k
+- GitHub stars: 30.4k
 - Hosted plan: Free; Starter $25; Team $250 a month
 - Best for: TypeScript teams that want one batteries-included toolkit.
 
@@ -36,8 +36,8 @@ Both are free, so build the same small agent in each before paying for any hoste
 ## Features
 - License | Mastra: Apache 2.0 core; ee/ source-available
 - License | VoltAgent: MIT
-- Adoption | Mastra: 30.3k stars; 15.5M monthly npm downloads
-- Adoption | VoltAgent: 11.2k stars; 161,000 monthly npm downloads
+- Adoption | Mastra: 30.4k stars; 15.7M monthly npm downloads
+- Adoption | VoltAgent: 11.2k stars; 175,000 monthly npm downloads
 - Workflows | Mastra: Steps chained with .then(); suspend and resume
 - Workflows | VoltAgent: Chain API with branches, parallel and race; suspend and resume
 - Memory | Mastra: History, working memory, semantic recall, observational memory
@@ -88,7 +88,7 @@ VoltAgent, what I liked:
 - MIT licensed end to end.
 - Supervisor and sub-agent teams built into the core.
 VoltAgent, what I didn't:
-- Smaller community: about 161,000 monthly npm downloads vs 15.5 million.
+- Smaller community: about 175,000 monthly npm downloads vs 15.7 million.
 - The free console plan allows 250 traces a month.
 - Docs are split across separate sites.
 VoltAgent, best for: teams that want a lighter MIT framework with traces beside the code.
@@ -117,7 +117,7 @@ A: VoltAgent is MIT. Mastra's core is Apache 2.0; code in its ee/ directories is
 Q: Do both support MCP?
 A: Yes, both as an MCP client and as an MCP server.
 Q: Which is more popular?
-A: Mastra: about 30.3k GitHub stars and 15.5 million monthly npm downloads. VoltAgent: about 11.2k stars and 161,000 downloads.
+A: Mastra: about 30.4k GitHub stars and 15.7 million monthly npm downloads. VoltAgent: about 11.2k stars and 175,000 downloads.
 
 ## Sources
 - Mastra: pricing https://mastra.ai/pricing?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, homepage https://mastra.ai?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, docs https://mastra.ai/docs?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, quickstart https://mastra.ai/docs/getting-started/start?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, GitHub https://github.com/mastra-ai/mastra?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, GitHub issues https://github.com/mastra-ai/mastra/issues?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm

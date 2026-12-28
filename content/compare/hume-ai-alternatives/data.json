@@ -11,7 +11,7 @@
     "url": "https://viasocket.com/discovery/user/92927"
   },
   "published_at": "2026-11-04",
-  "verified_at": "2026-12-21",
+  "verified_at": "2026-12-28",
   "short_answer": "Hume announced that its TTS and EVI APIs close 13 November, with account data deleted after. ElevenLabs, Cartesia and Deepgram are three common Hume AI alternatives. ElevenLabs covers 90+ languages at $0.08 an agent minute. Cartesia targets low-latency agents at $0.03 a minute. Deepgram pairs speech-to-text with TTS at $0.030 per 1,000 characters.",
   "tools": [
     {

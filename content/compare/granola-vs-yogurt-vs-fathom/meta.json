@@ -8,7 +8,7 @@
   "category": "Compare",
   "h1": "Granola vs Yogurt vs Fathom: AI meeting notes compared",
   "readMinutes": 5,
-  "dateModified": "2026-12-21",
+  "dateModified": "2026-12-28",
   "type": "comparison",
   "tools": [
     {
@@ -21,7 +21,7 @@
     },
     {
       "name": "Fathom",
-      "url": "https://fathom.video/"
+      "url": "https://fathom.ai/"
     }
   ]
 }

@@ -11,7 +11,7 @@
     "url": "https://viasocket.com/discovery/user/6485"
   },
   "published_at": "2026-11-10",
-  "verified_at": "2026-12-21",
+  "verified_at": "2026-12-28",
   "short_answer": "Twenty, Attio and folk are modern CRMs for teams leaving spreadsheets or Salesforce. Twenty is open source (AGPLv3) and self-hostable, with cloud from $9 a seat. Attio is a flexible, agent-driven CRM with a free plan for 3 seats. Folk bundles prospecting, enrichment and sequences, from $24 a member. For 5 seats a year: $540, $2,160 and $1,440.",
   "tools": [
     {
@@ -111,7 +111,7 @@
     {
       "label": "SSO",
       "values": {
-        "Twenty": "SAML/OIDC on Organization",
+        "Twenty": "SAML/OIDC on Enterprise",
         "Attio": "Ultra, or Pro with Governance add-on",
         "folk": "Google or email-link sign-in listed"
       }
@@ -169,7 +169,7 @@
     {
       "label": "Enterprise",
       "values": {
-        "Twenty": "From $50k a year; SCIM, single tenant",
+        "Twenty": "From $39 a user, yearly; SSO, SCIM, audit logs",
         "Attio": "Ultra from $1,000 a month, yearly; SSO, SCIM",
         "folk": "From $80 a member, yearly"
       }

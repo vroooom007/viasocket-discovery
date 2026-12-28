@@ -11,7 +11,7 @@
     "url": "https://viasocket.com/discovery/user/79503"
   },
   "published_at": "2026-11-26",
-  "verified_at": "2026-12-21",
+  "verified_at": "2026-12-28",
   "short_answer": "Bruno, Hoppscotch and Yaak are MIT-licensed API clients and Postman alternatives. Bruno is an offline desktop app that keeps collections as files in Git. Hoppscotch runs in the browser, desktop and CLI with a self-host option. Yaak is a desktop app, free for personal use, with a paid license for work.",
   "tools": [
     {
@@ -111,9 +111,9 @@
     {
       "label": "License",
       "values": {
-        "Bruno": "MIT, 48,941 stars",
-        "Hoppscotch": "MIT, 81,186 stars",
-        "Yaak": "MIT, 19,664 stars"
+        "Bruno": "MIT, 49,046 stars",
+        "Hoppscotch": "MIT, 81,232 stars",
+        "Yaak": "MIT, 19,702 stars"
       }
     }
   ],

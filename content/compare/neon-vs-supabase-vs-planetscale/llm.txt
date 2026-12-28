@@ -59,9 +59,9 @@ Start on a free plan where one exists, and move once your data size is known. Ru
 - MCP server | Neon: Hosted, OAuth or API key
 - MCP server | Supabase: Hosted, read-only mode
 - MCP server | PlanetScale: Hosted, OAuth or tokens
-- Open source | Neon: Apache-2.0, 23,537 stars
-- Open source | Supabase: Apache-2.0, 116,248 stars
-- Open source | PlanetScale: Vitess Apache-2.0, 21,456 stars
+- Open source | Neon: Apache-2.0, 23,578 stars
+- Open source | Supabase: Apache-2.0, 116,509 stars
+- Open source | PlanetScale: Vitess Apache-2.0, 21,468 stars
 - Self-host | Neon: Source on GitHub
 - Self-host | Supabase: Docker Compose, one project
 - Self-host | PlanetScale: Vitess is open source

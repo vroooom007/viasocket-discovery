@@ -11,7 +11,7 @@
     "url": "https://viasocket.com/discovery/user/6485"
   },
   "published_at": "2026-11-03",
-  "verified_at": "2026-12-21",
+  "verified_at": "2026-12-28",
   "short_answer": "E2B, Daytona and Modal run AI-generated code in isolated cloud sandboxes. E2B uses Firecracker microVMs and can be self-hosted. Daytona adds GPU, Windows and macOS sandboxes. Modal bundles sandboxes into its GPU cloud. A 2 vCPU, 4 GiB sandbox costs about $0.17 an hour on E2B or Daytona and $0.24 on Modal.",
   "tools": [
     {

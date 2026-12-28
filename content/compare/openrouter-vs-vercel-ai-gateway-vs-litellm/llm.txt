@@ -52,7 +52,7 @@ A gateway adds a hop and a dependency, so test latency and failure behaviour wit
 - OpenAI-compatible API | OpenRouter: Yes
 - OpenAI-compatible API | Vercel AI Gateway: Yes, plus Anthropic Messages
 - OpenAI-compatible API | LiteLLM: Yes, via proxy
-- Models or providers | OpenRouter: 700+ models, 100+ providers (per OpenRouter)
+- Models or providers | OpenRouter: 800+ models, 100+ providers (per OpenRouter)
 - Models or providers | Vercel AI Gateway: Large catalog; browse in dashboard
 - Models or providers | LiteLLM: 100+ providers
 - Fallbacks | OpenRouter: Automatic routing and fallbacks
@@ -66,7 +66,7 @@ A gateway adds a hop and a dependency, so test latency and failure behaviour wit
 - BYOK | LiteLLM: Yes; your keys by design
 - GitHub stars | OpenRouter: Closed source
 - GitHub stars | Vercel AI Gateway: Closed source
-- GitHub stars | LiteLLM: 65.4k
+- GitHub stars | LiteLLM: 66.3k
 From OpenRouter docs, Vercel AI Gateway docs, LiteLLM docs and GitHub.
 
 ## Pricing
@@ -94,7 +94,7 @@ By Dhwanil Bhavsar. All three get a first request working in minutes. The real c
 ### OpenRouter: experience
 The fastest way to try many models: one key, one credit balance, and an OpenAI-compatible endpoint you can point your existing SDK at.
 OpenRouter, what I liked:
-- One balance and one key for 700+ models from 100+ providers, per OpenRouter.
+- One balance and one key for 800+ models from 100+ providers, per OpenRouter.
 - Failed attempts are not charged for model tokens.
 - Bring your own key: first $25,000 a month of list-price inference has no fee.
 OpenRouter, what I didn't:

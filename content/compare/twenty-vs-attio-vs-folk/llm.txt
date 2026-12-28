@@ -64,7 +64,7 @@ Price the plan you will actually need: custom objects and API access move Attio 
 - Inbox sync | Twenty: Email and calendar
 - Inbox sync | Attio: Real-time email and contact sync
 - Inbox sync | folk: Email, calendar, WhatsApp
-- SSO | Twenty: SAML/OIDC on Organization
+- SSO | Twenty: SAML/OIDC on Enterprise
 - SSO | Attio: Ultra, or Pro with Governance add-on
 - SSO | folk: Google or email-link sign-in listed
 - Compliance | Twenty: DPA on all plans
@@ -89,7 +89,7 @@ All three charge per seat, with AI and enrichment metered by credits or monthly 
 - 5 seats a year, API and custom objects | Twenty: $540
 - 5 seats a year, API and custom objects | Attio: $4,992
 - 5 seats a year, API and custom objects | folk: $2,880
-- Enterprise | Twenty: From $50k a year; SCIM, single tenant
+- Enterprise | Twenty: From $39 a user, yearly; SSO, SCIM, audit logs
 - Enterprise | Attio: Ultra from $1,000 a month, yearly; SSO, SCIM
 - Enterprise | folk: From $80 a member, yearly
 Prices from twenty.com/pricing, attio.com/pricing and folk.app/pricing. 5 seats x 12 months: Twenty 5 x $9 = $540; Attio Plus ($40 including 1 seat + 4 x $35) = $180 a month = $2,160, Pro ($100 including 1 seat + 4 x $79) = $416 a month = $4,992; folk Standard 5 x $24 = $1,440, Premium 5 x $48 = $2,880. Self-hosted Twenty excludes your own server costs.
@@ -105,7 +105,7 @@ Twenty, what I liked:
 - REST and GraphQL APIs, webhooks and a native MCP server, per Twenty.
 Twenty, what I didn't:
 - No free cloud plan, only a 30-day trial.
-- SSO, audit logs and field-level permissions need Organization at $39.
+- SSO, SCIM and audit logs need Enterprise at $39.
 - Twenty's own docs say it suits teams that don't need hundreds of prebuilt integrations.
 Twenty, best for: technical teams that want to own their CRM data and build on it.
 

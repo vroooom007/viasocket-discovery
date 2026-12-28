@@ -11,8 +11,8 @@
     "url": "https://viasocket.com/discovery/user/22351"
   },
   "published_at": "2026-11-10",
-  "verified_at": "2026-12-21",
-  "short_answer": "Roo Code shut down on 15 May and its repo is archived. Zoo Code is a community fork that imports Roo settings and keeps its modes. Kilo Code has a step-by-step Roo migration guide and a $15 Teams plan. Cline, Roo's upstream and the largest project at 72.3k stars, is joining Replit; its Apache-2.0 code stays on GitHub.",
+  "verified_at": "2026-12-28",
+  "short_answer": "Roo Code shut down on 15 May and its repo is archived. Zoo Code is a community fork that imports Roo settings and keeps its modes. Kilo Code has a step-by-step Roo migration guide and a $15 Teams plan. Cline, Roo's upstream and the largest project at 72.4k stars, is joining Replit; its Apache-2.0 code stays on GitHub.",
   "tools": [
     {
       "id": "zoo-code",
@@ -112,7 +112,7 @@
       "label": "GitHub stars",
       "values": {
         "Zoo Code": "2.2k",
-        "Cline": "72.3k",
+        "Cline": "72.4k",
         "Kilo Code": "28.4k"
       }
     }

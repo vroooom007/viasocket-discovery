@@ -71,7 +71,7 @@ All three are free to try locally, so run the same small task in each before pay
 - License | Paradev: MIT
 - License | Vibe Kanban: Apache-2.0
 - Maintenance | Conductor: Joining Meta; still developed
-- Maintenance | Paradev: Release 2.0.21 in mid Dec
+- Maintenance | Paradev: Release 2.1.0 in late Dec
 - Maintenance | Vibe Kanban: Community maintained
 From Conductor docs, the Conductor announcement, the Paradev README, the Vibe Kanban docs and its GitHub repo.
 

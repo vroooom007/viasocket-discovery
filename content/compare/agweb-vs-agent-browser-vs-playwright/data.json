@@ -11,7 +11,7 @@
     "url": "https://viasocket.com/discovery/user/6485"
   },
   "published_at": "2026-11-17",
-  "verified_at": "2026-12-21",
+  "verified_at": "2026-12-28",
   "short_answer": "All three are free and open source and let a coding agent read a page as a tree and click by reference. agweb is a macOS app on WebKit that never steals focus. agent-browser is a Rust command line tool on Chrome. Playwright ships a CLI and an MCP server. The key difference is engine and platform.",
   "tools": [
     {
@@ -112,8 +112,8 @@
       "label": "GitHub stars",
       "values": {
         "agweb": "About 320",
-        "agent-browser": "About 56,600",
-        "Playwright CLI and MCP": "MCP 41,300; CLI 16,100"
+        "agent-browser": "About 56,900",
+        "Playwright CLI and MCP": "MCP 41,600; CLI 16,200"
       }
     }
   ],

@@ -11,7 +11,7 @@
     "url": "https://viasocket.com/discovery/user/92927"
   },
   "published_at": "2026-11-27",
-  "verified_at": "2026-12-21",
+  "verified_at": "2026-12-28",
   "short_answer": "Instant's team has joined OpenAI and Instant Cloud is shutting down. Convex is a hosted reactive TypeScript backend from $25 per developer. PowerSync syncs your own database into local SQLite for offline apps, from $49. Supabase is Postgres with Realtime, auth and storage, from $25. Pick by database, offline need and SQL.",
   "tools": [
     {

@@ -1,6 +1,6 @@
 # Browser Use vs Stagehand vs Skyvern: which AI browser agent framework
 
-> Browser Use, Stagehand and Skyvern let AI agents drive a real browser. Browser Use is an MIT Python agent with a cloud at $0.06 a browser hour. Stagehand is Browserbase's MIT SDK that adds AI steps to Playwright-style code. Skyvern is an AGPL agent that reads the screen, and its cloud bills $0.03 an action.
+> Browser Use, Stagehand and Skyvern let AI agents drive a real browser. Browser Use is an MIT Python agent with a cloud at $0.06 a browser hour. Stagehand is Browserbase's MIT SDK that adds AI steps to Playwright-style code. Skyvern is an AGPL agent that reads the screen, and its cloud bills $0.015 an action.
 
 - Type: comparison of 3 tools
 - Tools: Browser Use (https://browser-use.com/); Stagehand (https://www.stagehand.dev/); Skyvern (https://www.skyvern.com/)
@@ -54,7 +54,7 @@ Success rates vary a lot from site to site, so run your ten hardest real tasks o
 - Models | Skyvern: OpenAI, Anthropic, Gemini, Bedrock, Ollama, more
 - Cheaper repeat runs | Browser Use: Not listed
 - Cheaper repeat runs | Stagehand: Cache on Browserbase skips tokens
-- Cheaper repeat runs | Skyvern: Cached actions at half price
+- Cheaper repeat runs | Skyvern: Cached replays cost the same $0.015
 - CAPTCHA and proxies | Browser Use: Home-IP proxy at $5/GB, or off
 - CAPTCHA and proxies | Stagehand: CAPTCHA solving on paid Browserbase plans
 - CAPTCHA and proxies | Skyvern: Basic on Hobby; residential proxy from Pro
@@ -63,7 +63,7 @@ Success rates vary a lot from site to site, so run your ten hardest real tasks o
 - MCP server | Skyvern: Yes
 - GitHub stars | Browser Use: 124k
 - GitHub stars | Stagehand: 26.4k
-- GitHub stars | Skyvern: 23.7k
+- GitHub stars | Skyvern: 23.8k
 - Compliance | Browser Use: SOC 2 Type II, HIPAA (per Browser Use)
 - Compliance | Stagehand: SOC 2 per Browserbase; HIPAA on Scale
 - Compliance | Skyvern: SOC 2 Type II, HIPAA (per Skyvern)
@@ -79,17 +79,17 @@ All three libraries are free to run on your own machine; you pay for model token
 - Entry paid | Skyvern: Hobby, $29 a month, 30,000 credits
 - Browser hour | Browser Use: $0.06, plus proxy at $5/GB
 - Browser hour | Stagehand: $0.20 effective on Developer; $0.12 overage
-- Browser hour | Skyvern: $0.20 (200 credits)
+- Browser hour | Skyvern: $0.18 (180 credits)
 - Agent steps | Browser Use: Model tokens; plus 20% on your own key
 - Agent steps | Stagehand: Your model tokens at market price
-- Agent steps | Skyvern: $0.03 an action, $0.015 cached
+- Agent steps | Skyvern: $0.015 an action, cached replays too
 - 100 browser hours | Browser Use: $6, plus proxy and model
 - 100 browser hours | Stagehand: $20 on Developer, plus tokens
-- 100 browser hours | Skyvern: $20 in credits, inside Hobby ($29)
+- 100 browser hours | Skyvern: $18 in credits, inside Hobby ($29)
 - Enterprise | Browser Use: Custom, on-prem available
 - Enterprise | Stagehand: Scale: custom, HIPAA BAA, SSO
 - Enterprise | Skyvern: Custom: SOC 2 report, HIPAA
-Prices from browser-use.com/pricing, browserbase.com/pricing, skyvern.com/pricing and Skyvern billing docs. 100 hours: Browser Use 100 x $0.06; Browserbase Developer includes 100 hours; Skyvern 100 x 200 credits x $0.001.
+Prices from browser-use.com/pricing, browserbase.com/pricing, skyvern.com/pricing and Skyvern billing docs. 100 hours: Browser Use 100 x $0.06; Browserbase Developer includes 100 hours; Skyvern 100 x 180 credits x $0.001.
 
 ## Browser Use vs Stagehand vs Skyvern: what they're like to use
 By Dhwanil Bhavsar. All three put a language model in charge of a real browser. The difference is how each sees the page and how much control you keep: Browser Use and Stagehand work from the page structure, with Browser Use choosing each step and Stagehand following your script, while Skyvern reads screenshots to run whole workflows.
@@ -123,10 +123,10 @@ Skyvern reads the page from a screenshot, the way a person does, so it copes wit
 Skyvern, what I liked:
 - Handles forms and popups that shift from run to run.
 - CAPTCHA solving, proxies and 2FA handling built into the cloud.
-- Cached actions cost half, at $0.015 each.
+- Actions cost $0.015 each, cached replays included.
 Skyvern, what I didn't:
 - AGPL-3.0, and the cloud's anti-bot code is not in the repo.
-- Hobby's 30,000 credits cover about 1,000 actions.
+- Hobby's 30,000 credits cover about 2,000 actions.
 - No permanent free plan, only a 14-day trial.
 Skyvern, best for: operations teams automating forms and portals that change often, with less code.
 
@@ -149,7 +149,7 @@ A: Browser Use is an agent: you give it a goal and it decides each step. Stageha
 Q: Is Skyvern open source?
 A: Yes, under AGPL-3.0, and it self-hosts with pip or Docker Compose. Skyvern notes that its managed cloud's anti-bot measures are not in the open-source repo.
 Q: How much does an AI browser agent cost to run?
-A: Browser time is cheap: $0.06 an hour on Browser Use Cloud, $0.20 effective on Browserbase Developer and $0.20 on Skyvern. Model tokens, or Skyvern's $0.03 per action, usually drive the bill.
+A: Browser time is cheap: $0.06 an hour on Browser Use Cloud, $0.20 effective on Browserbase Developer and $0.18 on Skyvern. Model tokens, or Skyvern's $0.015 per action, usually drive the bill.
 Q: Do they work with Claude Code or Cursor through MCP?
 A: Stagehand does through Browserbase's hosted MCP server, and Skyvern supports MCP clients such as Claude Code and Cursor. Browser Use lists an MCP server on its site.
 Q: Can I run them without a cloud account?

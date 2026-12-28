@@ -65,8 +65,8 @@ If you need Chrome-only sites or the Chrome DevTools Protocol, skip the WebKit o
 - Cloud browsers | agent-browser: Browserbase, Kernel, more
 - Cloud browsers | Playwright CLI and MCP: Not stated in its README
 - GitHub stars | agweb: About 320
-- GitHub stars | agent-browser: About 56,600
-- GitHub stars | Playwright CLI and MCP: MCP 41,300; CLI 16,100
+- GitHub stars | agent-browser: About 56,900
+- GitHub stars | Playwright CLI and MCP: MCP 41,600; CLI 16,200
 From the agweb README, the agent-browser README, the Playwright MCP README and the Playwright CLI README. Stars read from the GitHub API: agweb 319, agent-browser 56,612, Playwright MCP 41,283, Playwright CLI 16,133.
 
 ## Pricing

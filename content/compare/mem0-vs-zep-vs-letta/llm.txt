@@ -64,8 +64,8 @@ Memory quality depends on your data, so run each against a sample of your real c
 - Enterprise extras | Mem0: SSO, audit logs, on-prem
 - Enterprise extras | Zep: SOC 2 Type II, HIPAA BAA, BYOC
 - Enterprise extras | Letta: RBAC, SAML/OIDC SSO
-- GitHub stars | Mem0: 70.8k
-- GitHub stars | Zep: 33.7k (Graphiti)
+- GitHub stars | Mem0: 71.1k
+- GitHub stars | Zep: 34.0k (Graphiti)
 - GitHub stars | Letta: 25.8k
 From Mem0 on GitHub, Graphiti on GitHub, Letta on GitHub, Mem0 pricing, Zep pricing and Letta pricing.
 
@@ -96,7 +96,7 @@ The lightest of the three to adopt. You keep your own agent and call a small API
 Mem0, what I liked:
 - A small API: a few calls cover most use cases.
 - Apache-2.0 SDK plus a Docker server you can self-host.
-- Largest community of the three, at 70.8k GitHub stars.
+- Largest community of the three, at 71.1k GitHub stars.
 Mem0, what I didn't:
 - Memories are vector embeddings, so they are hard to read or audit by eye.
 - No built-in forgetting or decay for stale facts.

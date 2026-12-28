@@ -11,7 +11,7 @@
     "url": "https://viasocket.com/discovery/user/79503"
   },
   "published_at": "2026-11-16",
-  "verified_at": "2026-12-21",
+  "verified_at": "2026-12-28",
   "short_answer": "Claude Managed Agents is Anthropic's hosted agent harness, billed at $0.08 per session-hour plus tokens. Omnara is an Apache 2.0 platform with an API for running agents on any model. Multica is a workspace that assigns issues to coding agents like Claude Code. Pick by whether you ship agents in a product or manage a coding team.",
   "tools": [
     {
@@ -97,7 +97,7 @@
       "values": {
         "Claude Managed Agents": "MCP servers supported",
         "Omnara": "MCP servers supported",
-        "Multica": "Not stated in its README"
+        "Multica": "Multica MCP server documented in its README"
       }
     },
     {
@@ -105,7 +105,7 @@
       "values": {
         "Claude Managed Agents": "Beta",
         "Omnara": "About 3,500 stars",
-        "Multica": "About 61,000 stars"
+        "Multica": "About 62,000 stars"
       }
     },
     {

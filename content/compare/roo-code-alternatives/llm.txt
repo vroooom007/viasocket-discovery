@@ -1,6 +1,6 @@
 # Roo Code alternatives: Zoo Code vs Cline vs Kilo Code
 
-> Roo Code shut down on 15 May and its repo is archived. Zoo Code is a community fork that imports Roo settings and keeps its modes. Kilo Code has a step-by-step Roo migration guide and a $15 Teams plan. Cline, Roo's upstream and the largest project at 72.3k stars, is joining Replit; its Apache-2.0 code stays on GitHub.
+> Roo Code shut down on 15 May and its repo is archived. Zoo Code is a community fork that imports Roo settings and keeps its modes. Kilo Code has a step-by-step Roo migration guide and a $15 Teams plan. Cline, Roo's upstream and the largest project at 72.4k stars, is joining Replit; its Apache-2.0 code stays on GitHub.
 
 - Type: alternatives of 3 tools
 - Tools: Zoo Code (https://www.zoocode.dev/); Cline (https://cline.bot/); Kilo Code (https://kilo.ai/)
@@ -65,7 +65,7 @@ Back up your .roomodes, rules and MCP config before you switch: every path above
 - Enterprise | Cline: Being moved off Cline's platform
 - Enterprise | Kilo Code: SSO, audit logs, SLA
 - GitHub stars | Zoo Code: 2.2k
-- GitHub stars | Cline: 72.3k
+- GitHub stars | Cline: 72.4k
 - GitHub stars | Kilo Code: 28.4k
 From zoocode.dev, the Zoo Code repo, cline.bot, Cline enterprise, kilo.ai, the Roo to Kilo migration guide, the archived Roo Code repo and each project's GitHub page. Stars as shown on GitHub.
 
@@ -106,7 +106,7 @@ Zoo Code, best for: Roo users who want their modes and workflow back with the le
 ### Cline: experience
 Cline is where Roo started, and it has by far the biggest community. Its Plan and Act modes are simpler than Roo's mode system, so expect to rebuild custom modes as rules or prompts. It runs in more editors than the others.
 Cline, what I liked:
-- The largest project here: 72.3k stars and frequent releases.
+- The largest project here: 72.4k stars and frequent releases.
 - VS Code, JetBrains, Cursor and Windsurf, plus a CLI and SDK.
 - The Apache-2.0 source stays on GitHub after the move to Replit.
 Cline, what I didn't:

@@ -46,7 +46,7 @@ Each has a free plan, so test on your own target sites first, especially captcha
 
 ## Features
 - Open source | Browserbase: Stagehand framework (MIT); browsers are managed
-- Open source | Steel: Steel Browser server (Apache-2.0, 8.1k stars)
+- Open source | Steel: Steel Browser server (Apache-2.0, 8.2k stars)
 - Open source | Hyperbrowser: HyperAgent library (AGPL v3)
 - Self-hosting | Browserbase: No; private cloud for large enterprise
 - Self-hosting | Steel: Yes, one Docker command
@@ -137,7 +137,7 @@ What viaSocket offers:
 - Managed auth: users connect apps through the app's own consent screen; tokens are stored and refreshed.
 - Agent tools and MCP: every action has an input schema, so an agent can call it as a tool.
 - Step-by-step monitoring: review each step the agent took in the browser.
-- Free plan: 100K free tool calls a month plus a $2 viaSocket Pass, unlimited connected accounts (pricing).
+- Free plan: 100K free tool calls a month plus a $2 viaSocket Pass (pricing).
 What you can build with it:
 - Pull reports or submit forms on supplier and government portals that have no API.
 - Research websites and save the results into a sheet or CRM.

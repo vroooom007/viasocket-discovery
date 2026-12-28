@@ -66,7 +66,7 @@ Send a day of real traffic first and check the bill against your own span sizes.
 - Self-host | Langfuse: Docker, Kubernetes, clouds
 - Self-host | Helicone: Docker; Helm via sales
 - Self-host | Braintrust: Hybrid data plane, Enterprise
-- GitHub stars | Langfuse: 38.9k
+- GitHub stars | Langfuse: 39.1k
 - GitHub stars | Helicone: 6.3k
 - GitHub stars | Braintrust: Closed source
 - Ownership | Langfuse: ClickHouse
@@ -104,7 +104,7 @@ Langfuse, what I liked:
 - Alerts can reach Slack or webhooks.
 Langfuse, what I didn't:
 - Self-hosting needs Postgres, ClickHouse, Redis and blob storage.
-- Scores and observations count as billable units, so eval work adds to the bill.
+- Traces, observations, scores and facet results all count as billable units, so eval work adds to the bill.
 - Some features need a license key, and ee/ folders use a separate license.
 Langfuse, best for: teams that want tracing and evals they can inspect, extend and run themselves.
 

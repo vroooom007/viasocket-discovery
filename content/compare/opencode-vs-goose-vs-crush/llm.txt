@@ -1,6 +1,6 @@
 # OpenCode vs goose vs Crush: which free coding agent CLI to use
 
-> OpenCode, goose and Crush are free agents that run on your machine with any model. OpenCode (MIT, 235k GitHub stars) is a coding agent for terminal, desktop and web. goose (Apache-2.0) adds general tasks and a desktop app. Crush (FSL license) is Charm's terminal coding agent. You pay only for model usage.
+> OpenCode, goose and Crush are free agents that run on your machine with any model. OpenCode (MIT, 237k GitHub stars) is a coding agent for terminal, desktop and web. goose (Apache-2.0) adds general tasks and a desktop app. Crush (FSL license) is Charm's terminal coding agent. You pay only for model usage.
 
 - Type: comparison of 3 tools
 - Tools: OpenCode (https://opencode.ai/); goose (https://github.com/aaif-goose/goose); Crush (https://github.com/charmbracelet/crush)
@@ -64,9 +64,9 @@ Model choice affects results more than the agent does, so try your usual model i
 - License | OpenCode: MIT
 - License | goose: Apache-2.0
 - License | Crush: FSL-1.1-MIT
-- GitHub stars | OpenCode: 234.9k
-- GitHub stars | goose: 58.0k
-- GitHub stars | Crush: 29.8k
+- GitHub stars | OpenCode: 237.0k
+- GitHub stars | goose: 58.3k
+- GitHub stars | Crush: 29.9k
 From OpenCode on GitHub, OpenCode providers docs, OpenCode MCP docs, goose on GitHub and Crush on GitHub.
 
 ## Pricing

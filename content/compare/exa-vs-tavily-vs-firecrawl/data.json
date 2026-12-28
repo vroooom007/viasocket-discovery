@@ -11,7 +11,7 @@
     "url": "https://viasocket.com/discovery/user/22351"
   },
   "published_at": "2026-11-03",
-  "verified_at": "2026-12-21",
+  "verified_at": "2026-12-28",
   "short_answer": "Exa, Tavily and Firecrawl give AI agents live web results. Exa is an AI search engine priced per request. Tavily bundles search, extract and research in credits. Firecrawl is an open-source scraping API that also searches. 10,000 searches cost about $70 on Exa, $80 on Tavily, or 20,000 credits inside Firecrawl's $99 plan.",
   "tools": [
     {
@@ -131,7 +131,7 @@
       "values": {
         "Exa": "Pay as you go, no minimum",
         "Tavily": "$0.008 a credit, or Project $30 for 4,000",
-        "Firecrawl": "Hobby, $19 a month, 5,000 credits"
+        "Firecrawl": "Hobby, $19 a month, 15,000 credits"
       }
     },
     {

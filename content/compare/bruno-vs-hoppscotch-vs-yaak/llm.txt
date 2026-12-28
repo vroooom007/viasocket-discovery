@@ -65,9 +65,9 @@ Import an existing collection into one of them and run a single real workflow be
 - SSO | Bruno: Enterprise, $18
 - SSO | Hoppscotch: Enterprise, $11
 - SSO | Yaak: Business, $149 per year
-- License | Bruno: MIT, 48,941 stars
-- License | Hoppscotch: MIT, 81,186 stars
-- License | Yaak: MIT, 19,664 stars
+- License | Bruno: MIT, 49,046 stars
+- License | Hoppscotch: MIT, 81,232 stars
+- License | Yaak: MIT, 19,702 stars
 From Bruno pricing and GitHub, Hoppscotch pricing and GitHub, and Yaak pricing and GitHub. Star counts are from the GitHub API.
 
 ## Pricing
@@ -128,7 +128,7 @@ Yaak, what I liked:
 Yaak, what I didn't:
 - Work use needs a paid license from day one.
 - Business is $149 per user per year, the highest here.
-- Smaller community than the other two, 19,664 stars.
+- Smaller community than the other two, 19,702 stars.
 Yaak, best for: solo developers who prefer a one-time purchase over a subscription.
 
 ## Where viaSocket fits

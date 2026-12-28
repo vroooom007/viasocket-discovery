@@ -76,7 +76,7 @@ Exa charges per request, Tavily per credit and Firecrawl in monthly credit plans
 - Free | Firecrawl: 1,000 credits a month, 2 concurrent
 - Entry paid | Exa: Pay as you go, no minimum
 - Entry paid | Tavily: $0.008 a credit, or Project $30 for 4,000
-- Entry paid | Firecrawl: Hobby, $19 a month, 5,000 credits
+- Entry paid | Firecrawl: Hobby, $19 a month, 15,000 credits
 - Search rate | Exa: $4 (Lite) to $7 (auto) per 1,000
 - Search rate | Tavily: 1 credit basic, 2 advanced
 - Search rate | Firecrawl: 2 credits per 10 results
@@ -121,7 +121,7 @@ Tavily, best for: teams that want search, extraction and research behind one sim
 ### Firecrawl: experience
 Firecrawl comes at search from the other side: its core is scraping, so it is strongest when you need the full, clean text of pages, not just links. You can run it yourself from a Docker Compose file, which none of the others offer.
 Firecrawl, what I liked:
-- Open source under AGPL-3.0, with 222k GitHub stars.
+- Open source under AGPL-3.0, with 225k GitHub stars.
 - Scraping is 1 credit a page, and big plans cut the unit cost sharply.
 - Crawl, Map, Monitor and Agent endpoints beyond search.
 Firecrawl, what I didn't:

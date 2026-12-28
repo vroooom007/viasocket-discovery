@@ -11,7 +11,7 @@
     "url": "https://viasocket.com/discovery/user/22351"
   },
   "published_at": "2026-10-30",
-  "verified_at": "2026-12-21",
+  "verified_at": "2026-12-28",
   "short_answer": "Mastra and VoltAgent are open-source TypeScript frameworks for building AI agents. Mastra (Apache 2.0) is the larger, batteries-included toolkit with its own Studio. VoltAgent (MIT) is lighter and pairs with the VoltOps console for traces and operations. Both frameworks are free and both support MCP; you pay only for the optional hosted platform.",
   "tools": [
     {
@@ -21,7 +21,7 @@
       "facts": {
         "What it is": "TypeScript agent framework with Studio and a hosted platform",
         "License": "Apache 2.0 core",
-        "GitHub stars": "30.3k",
+        "GitHub stars": "30.4k",
         "Hosted plan": "Free; Starter $25; Team $250 a month"
       },
       "best_for": "TypeScript teams that want one batteries-included toolkit."
@@ -50,8 +50,8 @@
     {
       "label": "Adoption",
       "values": {
-        "Mastra": "30.3k stars; 15.5M monthly npm downloads",
-        "VoltAgent": "11.2k stars; 161,000 monthly npm downloads"
+        "Mastra": "30.4k stars; 15.7M monthly npm downloads",
+        "VoltAgent": "11.2k stars; 175,000 monthly npm downloads"
       }
     },
     {
@@ -157,7 +157,7 @@
     },
     {
       "question": "Which is more popular?",
-      "answer": "Mastra: about 30.3k GitHub stars and 15.5 million monthly npm downloads. VoltAgent: about 11.2k stars and 161,000 downloads."
+      "answer": "Mastra: about 30.4k GitHub stars and 15.7 million monthly npm downloads. VoltAgent: about 11.2k stars and 175,000 downloads."
     }
   ],
   "sources": [

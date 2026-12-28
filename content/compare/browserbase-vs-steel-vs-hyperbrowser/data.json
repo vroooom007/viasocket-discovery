@@ -11,7 +11,7 @@
     "url": "https://viasocket.com/discovery/user/6485"
   },
   "published_at": "2026-10-30",
-  "verified_at": "2026-12-21",
+  "verified_at": "2026-12-28",
   "short_answer": "Browserbase, Steel and Hyperbrowser all run cloud browsers for AI agents. Browserbase is managed only and ships the Stagehand framework. Steel's browser server is open source and self-hostable. Hyperbrowser bundles browsers, a web data API and agent tooling on one credit balance. All three have a free plan.",
   "tools": [
     {
@@ -56,7 +56,7 @@
       "label": "Open source",
       "values": {
         "Browserbase": "Stagehand framework (MIT); browsers are managed",
-        "Steel": "Steel Browser server (Apache-2.0, 8.1k stars)",
+        "Steel": "Steel Browser server (Apache-2.0, 8.2k stars)",
         "Hyperbrowser": "HyperAgent library (AGPL v3)"
       }
     },
@@ -296,7 +296,7 @@
       "Managed auth: users connect apps through the app's own consent screen; tokens are stored and refreshed.",
       "Agent tools and MCP: every action has an input schema, so an agent can call it as a tool.",
       "Step-by-step monitoring: review each step the agent took in the browser.",
-      "Free plan: 100K free tool calls a month plus a $2 viaSocket Pass, unlimited connected accounts (pricing)."
+      "Free plan: 100K free tool calls a month plus a $2 viaSocket Pass (pricing)."
     ],
     "build": [
       "Pull reports or submit forms on supplier and government portals that have no API.",

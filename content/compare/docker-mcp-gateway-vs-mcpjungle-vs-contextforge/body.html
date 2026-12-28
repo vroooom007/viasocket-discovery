@@ -1,4 +1,4 @@
-<p class="answer"><strong>Short answer:</strong> Docker MCP Gateway, MCPJungle and ContextForge each put several MCP servers behind one endpoint, and all three are free open source. Docker MCP Gateway (MIT, 1.7k GitHub stars) runs each server in its own container. MCPJungle (MPL-2.0, 1.7k stars) is a lean shared endpoint. ContextForge (Apache-2.0, 5.0k stars) adds SSO, RBAC and federation.</p>
+<p class="answer"><strong>Short answer:</strong> Docker MCP Gateway, MCPJungle and ContextForge each put several MCP servers behind one endpoint, and all three are free open source. Docker MCP Gateway (MIT, 1.7k GitHub stars, repo now archived) runs each server in its own container. MCPJungle (MPL-2.0, 1.7k stars) is a lean shared endpoint. ContextForge (Apache-2.0, 5.1k stars) adds SSO, RBAC and federation.</p>
 
 <h2 id="alternatives">What is the difference between Docker MCP Gateway, MCPJungle and ContextForge?</h2>
 <p>All three put many MCP servers behind one endpoint. Docker MCP Gateway isolates each server in a container, MCPJungle keeps the setup small, and ContextForge covers the most identity and governance features.</p>
@@ -14,7 +14,7 @@
 <div><div class="lab">What it is</div>Docker CLI plugin that runs MCP servers in containers</div>
 <div><div class="lab">Free plan</div>Free; open source</div>
 <div><div class="lab">Paid from</div>Enterprise Gateway; price on request</div>
-<div><div class="lab">License</div>MIT; GitHub stars 1.7k</div>
+<div><div class="lab">License</div>MIT; GitHub stars 1.7k; repo archived</div>
 <a class="btn" href="https://github.com/docker/mcp-gateway?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=glance" rel="noopener">Visit Docker MCP Gateway</a></div>
 <div class="gc"><div class="hd"><img src="/discovery/compare-logos/mcpjungle.png" alt="MCPJungle logo" width="36" height="36"><b>MCPJungle</b></div>
 <div><div class="lab">What it is</div>Self-hosted gateway: all MCP servers behind one endpoint</div>
@@ -26,7 +26,7 @@
 <div><div class="lab">What it is</div>Registry and proxy federating MCP, A2A, REST and gRPC</div>
 <div><div class="lab">Free plan</div>Free; open source</div>
 <div><div class="lab">Paid from</div>None listed</div>
-<div><div class="lab">License</div>Apache-2.0; GitHub stars 5.0k</div>
+<div><div class="lab">License</div>Apache-2.0; GitHub stars 5.1k</div>
 <a class="btn" href="https://github.com/IBM/mcp-context-forge?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=glance" rel="noopener">Visit ContextForge</a></div>
 </div>
 
@@ -73,6 +73,7 @@
 <li>The free build has one shared token, no users or roles.</li>
 <li>Long tool lists can swell token use in the client.</li>
 <li>Outside Docker Desktop, secrets need flags or a <code>.env</code> file.</li>
+<li>The GitHub repo is archived and read-only, though the Docker docs still describe the gateway.</li>
 </ul>
 <p><strong>Best for:</strong> developers and small teams on Docker who want isolated local servers.</p>
 

@@ -66,8 +66,8 @@ Whichever you pick, start with one repository and a few well-scoped tasks before
 - SSO | OpenHands: SAML/SSO on Teams
 - SSO | OpenComputer: Not listed
 - License | Devin: Commercial product
-- License | OpenHands: MIT, 95,971 stars
-- License | OpenComputer: Apache-2.0, 2,122 stars
+- License | OpenHands: MIT, 96,542 stars
+- License | OpenComputer: Apache-2.0, 2,151 stars
 From Devin pricing and homepage, OpenHands pricing, Agent Canvas README and Cloud docs, and the OpenComputer site, llms.txt and docs. Star counts are from the GitHub API.
 
 ## Pricing
@@ -110,7 +110,7 @@ Devin, best for: teams that want a hosted agent with SSO and vendor support, and
 ### OpenHands: experience
 OpenHands is the most open of the three. Its Agent Canvas runs the OpenHands agent or other agents on your laptop, in Docker or on your own VMs.
 OpenHands, what I liked:
-- MIT license and a very large community, 95,971 stars.
+- MIT license and a very large community, 96,542 stars.
 - Runs Claude Code, Codex, Gemini CLI, Pi and OpenCode too.
 - You choose the model and keep the keys.
 OpenHands, what I didn't:
@@ -128,7 +128,7 @@ OpenComputer, what I liked:
 OpenComputer, what I didn't:
 - Slack is the main front door, so it fits Slack teams best.
 - New sessions start in a mode with no approval prompts.
-- A young project, with 2,122 GitHub stars.
+- A young project, with 2,151 GitHub stars.
 OpenComputer, best for: Slack-first teams that want fast pull requests and a self-hostable start.
 
 ## Where viaSocket fits

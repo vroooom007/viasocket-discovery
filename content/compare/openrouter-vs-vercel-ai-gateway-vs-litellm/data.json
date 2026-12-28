@@ -11,7 +11,7 @@
     "url": "https://viasocket.com/discovery/user/95758"
   },
   "published_at": "2026-10-31",
-  "verified_at": "2026-12-21",
+  "verified_at": "2026-12-28",
   "short_answer": "OpenRouter, Vercel AI Gateway and LiteLLM each put many LLM providers behind one OpenAI-compatible API. OpenRouter and Vercel are hosted; LiteLLM is an MIT-licensed gateway you run yourself. Fees differ: OpenRouter adds 5.5% when you buy credits, Vercel says it adds no markup on tokens, and self-hosted LiteLLM has no license fee.",
   "tools": [
     {
@@ -79,7 +79,7 @@
     {
       "label": "Models or providers",
       "values": {
-        "OpenRouter": "700+ models, 100+ providers (per OpenRouter)",
+        "OpenRouter": "800+ models, 100+ providers (per OpenRouter)",
         "Vercel AI Gateway": "Large catalog; browse in dashboard",
         "LiteLLM": "100+ providers"
       }
@@ -113,7 +113,7 @@
       "values": {
         "OpenRouter": "Closed source",
         "Vercel AI Gateway": "Closed source",
-        "LiteLLM": "65.4k"
+        "LiteLLM": "66.3k"
       }
     }
   ],

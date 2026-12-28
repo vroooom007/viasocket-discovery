@@ -11,7 +11,7 @@
     "url": "https://viasocket.com/discovery/user/99440"
   },
   "published_at": "2026-11-30",
-  "verified_at": "2026-12-21",
+  "verified_at": "2026-12-28",
   "short_answer": "Conductor, Paradev (formerly Superset) and Vibe Kanban each give every coding agent its own workspace so several can run at once. Conductor is a Mac app that is joining Meta. Paradev is an MIT-licensed desktop app with mobile and paid cloud plans. Vibe Kanban is an Apache-2.0 kanban board now community maintained.",
   "tools": [
     {
@@ -112,7 +112,7 @@
       "label": "Maintenance",
       "values": {
         "Conductor": "Joining Meta; still developed",
-        "Paradev": "Release 2.0.21 in mid Dec",
+        "Paradev": "Release 2.1.0 in late Dec",
         "Vibe Kanban": "Community maintained"
       }
     }

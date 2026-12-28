@@ -11,8 +11,8 @@
     "url": "https://viasocket.com/discovery/user/6485"
   },
   "published_at": "2026-12-02",
-  "verified_at": "2026-12-21",
-  "short_answer": "Onyx, Open WebUI and LibreChat are open-source AI chat apps you host yourself. Onyx adds search across 50+ company apps, is free to self-host and prices Enterprise by quote. Open WebUI (162k GitHub stars) has the lightest install and a branding clause above 50 users. LibreChat (MIT, 48.4k stars) focuses on many AI providers.",
+  "verified_at": "2026-12-28",
+  "short_answer": "Onyx, Open WebUI and LibreChat are open-source AI chat apps you host yourself. Onyx adds search across 50+ company apps, is free to self-host and prices Enterprise by quote. Open WebUI (162k GitHub stars) has the lightest install and a branding clause above 50 users. LibreChat (MIT, 48.7k stars) focuses on many AI providers.",
   "tools": [
     {
       "id": "onyx",
@@ -22,7 +22,7 @@
         "What it is": "AI chat plus search across connected company apps",
         "Free plan": "Community Edition free; Cloud 2-week trial",
         "Paid from": "Enterprise, custom pricing",
-        "License": "MIT core; GitHub stars 33.9k"
+        "License": "MIT core; GitHub stars 34.0k"
       },
       "best_for": "teams that want one place to ask questions across Slack, Drive and other apps."
     },
@@ -46,7 +46,7 @@
         "What it is": "Self-hosted chat UI that unifies many AI providers",
         "Free plan": "Free; public demo for evaluation",
         "Paid from": "None listed",
-        "License": "MIT; GitHub stars 48.4k"
+        "License": "MIT; GitHub stars 48.7k"
       },
       "best_for": "teams that mix several AI providers and want SAML or LDAP with an MIT license."
     }

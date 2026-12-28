@@ -11,8 +11,8 @@
     "url": "https://viasocket.com/discovery/user/99440"
   },
   "published_at": "2026-11-03",
-  "verified_at": "2026-12-21",
-  "short_answer": "OpenCode, goose and Crush are free agents that run on your machine with any model. OpenCode (MIT, 235k GitHub stars) is a coding agent for terminal, desktop and web. goose (Apache-2.0) adds general tasks and a desktop app. Crush (FSL license) is Charm's terminal coding agent. You pay only for model usage.",
+  "verified_at": "2026-12-28",
+  "short_answer": "OpenCode, goose and Crush are free agents that run on your machine with any model. OpenCode (MIT, 237k GitHub stars) is a coding agent for terminal, desktop and web. goose (Apache-2.0) adds general tasks and a desktop app. Crush (FSL license) is Charm's terminal coding agent. You pay only for model usage.",
   "tools": [
     {
       "id": "opencode",
@@ -111,9 +111,9 @@
     {
       "label": "GitHub stars",
       "values": {
-        "OpenCode": "234.9k",
-        "goose": "58.0k",
-        "Crush": "29.8k"
+        "OpenCode": "237.0k",
+        "goose": "58.3k",
+        "Crush": "29.9k"
       }
     }
   ],

@@ -19,7 +19,7 @@ Composio and Nango both connect AI agents to third-party apps, with auth and MCP
 - Triggers and webhooks: Composio trigger events, billed separately from tool calls. Nango webhooks and triggers that react to external events.
 - Data sync: Composio not listed. Nango scheduled, resumable syncs with checkpoints.
 - Developer interface: Composio Python and TypeScript SDKs, a REST API and a CLI. Nango TypeScript functions; setup calls shown with curl; agent example uses the Vercel AI SDK.
-- Licence: Composio SDK repository MIT (31.7k GitHub stars). Nango Elastic License, which is source-available; Nango's README calls it open source, its homepage says source-available (13.5k GitHub stars).
+- Licence: Composio SDK repository MIT (31.8k GitHub stars). Nango Elastic License, which is source-available; Nango's README calls it open source, its homepage says source-available (13.6k GitHub stars).
 - Self-hosting: Composio hosted by default; private VPC or self-hosted as an Enterprise arrangement (per Composio). Nango free self-hosting covers API auth and proxy only (https://nango.dev/docs/guides/platform/self-hosting?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm); full self-hosting and bring-your-own-cloud need Enterprise.
 - Security: Composio SOC 2 Type II (per Composio); SSO/SCIM and customer-managed keys on Enterprise. Nango SOC 2 Type II and HIPAA with a BAA (per Nango); RBAC, audit trail and encryption at rest and in transit.
 - Support: Composio portal on Hobby, portal and email on Pro, dedicated support and custom SLAs on Enterprise. Nango in-app chat; private Slack on the Growth add-on and Enterprise.
@@ -76,7 +76,7 @@ Best for: teams that want to own integration code, sync data on a schedule or ho
 Pick Composio if you want an agent working across many apps with managed auth and little code to maintain. Pick Nango if you need scheduled data syncs, want to read and change every integration, or have to host it yourself. Both have free plans, so try each on one real workflow before you commit.
 
 ## Where viaSocket fits
-viaSocket also sells an integration layer; it is not part of this comparison. It is an integration layer for SaaS products and AI agents with 2,300+ integrations. Your user connects through one OAuth popup, viaSocket stores and refreshes the tokens, keeps each user's connections separate, and handles monitoring, webhooks, polling and retries. Its free plan lists 100K free tool calls a month and unlimited connected accounts. It suits teams that want ready-made connections and managed auth in one place. If you want a hosted tool catalog built around agent sessions, Composio is the closer match; if you need to self-host or write every sync in code, Nango is.
+viaSocket also sells an integration layer; it is not part of this comparison. It is an integration layer for SaaS products and AI agents with 2,300+ integrations. Your user connects through one OAuth popup, viaSocket stores and refreshes the tokens, keeps each user's connections separate, and handles monitoring, webhooks, polling and retries. Its free plan lists 100K free tool calls a month plus a $2 viaSocket Pass. It suits teams that want ready-made connections and managed auth in one place. If you want a hosted tool catalog built around agent sessions, Composio is the closer match; if you need to self-host or write every sync in code, Nango is.
 https://viasocket.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
 
 ## FAQ

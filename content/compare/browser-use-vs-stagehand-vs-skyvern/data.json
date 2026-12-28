@@ -11,8 +11,8 @@
     "url": "https://viasocket.com/discovery/user/95758"
   },
   "published_at": "2026-11-04",
-  "verified_at": "2026-12-21",
-  "short_answer": "Browser Use, Stagehand and Skyvern let AI agents drive a real browser. Browser Use is an MIT Python agent with a cloud at $0.06 a browser hour. Stagehand is Browserbase's MIT SDK that adds AI steps to Playwright-style code. Skyvern is an AGPL agent that reads the screen, and its cloud bills $0.03 an action.",
+  "verified_at": "2026-12-28",
+  "short_answer": "Browser Use, Stagehand and Skyvern let AI agents drive a real browser. Browser Use is an MIT Python agent with a cloud at $0.06 a browser hour. Stagehand is Browserbase's MIT SDK that adds AI steps to Playwright-style code. Skyvern is an AGPL agent that reads the screen, and its cloud bills $0.015 an action.",
   "tools": [
     {
       "id": "browser-use",
@@ -81,7 +81,7 @@
       "values": {
         "Browser Use": "Not listed",
         "Stagehand": "Cache on Browserbase skips tokens",
-        "Skyvern": "Cached actions at half price"
+        "Skyvern": "Cached replays cost the same $0.015"
       }
     },
     {
@@ -105,7 +105,7 @@
       "values": {
         "Browser Use": "124k",
         "Stagehand": "26.4k",
-        "Skyvern": "23.7k"
+        "Skyvern": "23.8k"
       }
     },
     {
@@ -139,7 +139,7 @@
       "values": {
         "Browser Use": "$0.06, plus proxy at $5/GB",
         "Stagehand": "$0.20 effective on Developer; $0.12 overage",
-        "Skyvern": "$0.20 (200 credits)"
+        "Skyvern": "$0.18 (180 credits)"
       }
     },
     {
@@ -147,7 +147,7 @@
       "values": {
         "Browser Use": "Model tokens; plus 20% on your own key",
         "Stagehand": "Your model tokens at market price",
-        "Skyvern": "$0.03 an action, $0.015 cached"
+        "Skyvern": "$0.015 an action, cached replays too"
       }
     },
     {
@@ -155,7 +155,7 @@
       "values": {
         "Browser Use": "$6, plus proxy and model",
         "Stagehand": "$20 on Developer, plus tokens",
-        "Skyvern": "$20 in credits, inside Hobby ($29)"
+        "Skyvern": "$18 in credits, inside Hobby ($29)"
       }
     },
     {
@@ -183,7 +183,7 @@
     },
     {
       "question": "How much does an AI browser agent cost to run?",
-      "answer": "Browser time is cheap: $0.06 an hour on Browser Use Cloud, $0.20 effective on Browserbase Developer and $0.20 on Skyvern. Model tokens, or Skyvern's $0.03 per action, usually drive the bill."
+      "answer": "Browser time is cheap: $0.06 an hour on Browser Use Cloud, $0.20 effective on Browserbase Developer and $0.18 on Skyvern. Model tokens, or Skyvern's $0.015 per action, usually drive the bill."
     },
     {
       "question": "Do they work with Claude Code or Cursor through MCP?",

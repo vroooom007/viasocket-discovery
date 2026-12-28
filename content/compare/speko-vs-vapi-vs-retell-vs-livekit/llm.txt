@@ -143,7 +143,7 @@ Retell AI, best for: teams that want a dashboard-built phone agent with CRM link
 ### LiveKit: experience
 The code-first route: Python or Node.js agents, deployed to LiveKit Cloud or your own servers. Most control, most to build.
 LiveKit, what I liked:
-- Apache-2.0, with 15,912 stars on livekit/agents.
+- Apache-2.0, with 16,081 stars on livekit/agents.
 - Self-host or use LiveKit Cloud.
 - Scale plan reaches 600 concurrent sessions.
 LiveKit, what I didn't:

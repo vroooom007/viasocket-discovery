@@ -11,7 +11,7 @@
     "url": "https://viasocket.com/discovery/user/95758"
   },
   "published_at": "2026-11-11",
-  "verified_at": "2026-12-21",
+  "verified_at": "2026-12-28",
   "short_answer": "Langfuse is open-source tracing and evals, Helicone is an AI gateway with request logging, and Braintrust is a hosted evals platform. At 1M units a month Langfuse Core costs $101 and Braintrust Pro starts at $249; Helicone Pro starts at $79, usage rates unpublished. ClickHouse owns Langfuse; Helicone was acquired by Mintlify and its site now says it is part of Experiential Labs.",
   "tools": [
     {
@@ -111,7 +111,7 @@
     {
       "label": "GitHub stars",
       "values": {
-        "Langfuse": "38.9k",
+        "Langfuse": "39.1k",
         "Helicone": "6.3k",
         "Braintrust": "Closed source"
       }

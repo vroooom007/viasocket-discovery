@@ -11,7 +11,7 @@
     "url": "https://viasocket.com/discovery/user/99440"
   },
   "published_at": "2026-10-31",
-  "verified_at": "2026-12-21",
+  "verified_at": "2026-12-28",
   "short_answer": "n8n vs Activepieces vs Windmill comes down to license, style and billing unit. n8n is a visual builder under the fair-code Sustainable Use License, Activepieces is a visual builder with an MIT core, and Windmill is code-first. All three run on your own server. They bill by executions, credits and seats.",
   "tools": [
     {
@@ -71,9 +71,9 @@
     {
       "label": "GitHub stars",
       "values": {
-        "n8n": "215k",
-        "Activepieces": "26.2k",
-        "Windmill": "19.2k"
+        "n8n": "216k",
+        "Activepieces": "26.3k",
+        "Windmill": "19.3k"
       }
     },
     {

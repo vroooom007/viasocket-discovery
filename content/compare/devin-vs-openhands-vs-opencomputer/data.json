@@ -11,7 +11,7 @@
     "url": "https://viasocket.com/discovery/user/95758"
   },
   "published_at": "2026-11-26",
-  "verified_at": "2026-12-21",
+  "verified_at": "2026-12-28",
   "short_answer": "Devin is a managed coding agent with plans from $20 per month. OpenHands is an MIT-licensed agent you run yourself, with a $500 per month Teams plan. OpenComputer is an Apache-2.0 agent that lives in Slack, with one plan at $20 for the first month and $200 per month after. The main difference is who hosts it and where you talk to it.",
   "tools": [
     {
@@ -112,8 +112,8 @@
       "label": "License",
       "values": {
         "Devin": "Commercial product",
-        "OpenHands": "MIT, 95,971 stars",
-        "OpenComputer": "Apache-2.0, 2,122 stars"
+        "OpenHands": "MIT, 96,542 stars",
+        "OpenComputer": "Apache-2.0, 2,151 stars"
       }
     }
   ],

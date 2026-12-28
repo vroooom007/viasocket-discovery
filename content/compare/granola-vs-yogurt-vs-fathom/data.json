@@ -11,7 +11,7 @@
     "url": "https://viasocket.com/discovery/user/22351"
   },
   "published_at": "2026-11-17",
-  "verified_at": "2026-12-21",
+  "verified_at": "2026-12-28",
   "short_answer": "Granola is a bot-free notepad with a free Basic plan and paid plans from $14 per user per month. Yogurt is a free, MIT-licensed app that records and summarizes meetings on your own computer. Fathom has a free plan with unlimited recordings and team plans from $15 per user per month on annual billing.",
   "tools": [
     {
@@ -41,7 +41,7 @@
     {
       "id": "fathom",
       "name": "Fathom",
-      "url": "https://fathom.video/",
+      "url": "https://fathom.ai/",
       "facts": {
         "What it is": "AI note taker with a free plan and team tools",
         "Free plan": "Unlimited recordings and transcripts",
@@ -112,7 +112,7 @@
       "label": "Maturity",
       "values": {
         "Granola": "Commercial product",
-        "Yogurt": "About 5,100 stars",
+        "Yogurt": "About 5,400 stars",
         "Fathom": "Commercial product"
       }
     }
@@ -153,7 +153,7 @@
     {
       "label": "Top tier",
       "values": {
-        "Granola": "Enterprise $35 per user",
+        "Granola": "Enterprise from $35 per user",
         "Yogurt": "None",
         "Fathom": "Enterprise $35 per user, annual only"
       }
@@ -171,7 +171,7 @@
     },
     {
       "question": "How much does Granola cost?",
-      "answer": "Granola Basic is $0, Business is $14 per user per month and Enterprise is $35 per user per month, per its pricing page."
+      "answer": "Granola Basic is $0, Business is $14 per user per month and Enterprise is from $35 per user per month, per its pricing page."
     },
     {
       "question": "Does Yogurt send my meetings to the cloud?",
@@ -218,11 +218,11 @@
       "links": [
         {
           "title": "homepage",
-          "url": "https://fathom.video"
+          "url": "https://fathom.ai"
         },
         {
           "title": "pricing",
-          "url": "https://fathom.video/pricing"
+          "url": "https://fathom.ai/pricing"
         }
       ]
     },
