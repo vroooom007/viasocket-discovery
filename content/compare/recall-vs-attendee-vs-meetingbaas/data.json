@@ -1,0 +1,308 @@
+{
+  "schema": "viasocket-discovery/compare/v1",
+  "slug": "recall-vs-attendee-vs-meetingbaas",
+  "type": "comparison",
+  "title": "Recall.ai vs Attendee vs Meeting BaaS: Meeting Bot APIs",
+  "canonical": "https://viasocket.com/discovery/compare/recall-vs-attendee-vs-meetingbaas",
+  "llm_txt": "https://viasocket.com/discovery/compare/recall-vs-attendee-vs-meetingbaas/llm.txt",
+  "author": {
+    "id": 6485,
+    "name": "Vaishali Raghuvanshi",
+    "url": "https://viasocket.com/discovery/user/6485"
+  },
+  "published_at": "2026-12-28",
+  "verified_at": "2026-12-28",
+  "short_answer": "Recall.ai vs Attendee vs Meeting BaaS: Recall.ai is a hosted API covering six meeting platforms, with a desktop SDK for botless capture. Attendee is a self-hostable API under the Elastic License 2.0. Meeting BaaS is a hosted API for Zoom, Meet and Teams, priced in tokens. Recording lists at $0.50 per hour on Recall.ai and $0.35 to $0.50 on Attendee and Meeting BaaS.",
+  "tools": [
+    {
+      "id": "recall-ai",
+      "name": "Recall.ai",
+      "url": "https://www.recall.ai/",
+      "facts": {
+        "What it is": "Hosted API for meeting bots and recording",
+        "Free plan": "First 5 hours of recording free",
+        "Paid from": "$0.50/hr recording, $0.15/hr transcription",
+        "License": "Proprietary cloud service"
+      },
+      "best_for": "teams that need many platforms, compliance paperwork and vendor support."
+    },
+    {
+      "id": "attendee",
+      "name": "Attendee",
+      "url": "https://www.attendee.dev/",
+      "facts": {
+        "What it is": "API for meeting bots, hosted or self-hosted",
+        "Free plan": "First 5 hours free",
+        "Paid from": "$0.50/hr, down to $0.35/hr with volume",
+        "License": "Elastic License 2.0; 861 GitHub stars"
+      },
+      "best_for": "engineering teams that want to host the bots on their own cloud."
+    },
+    {
+      "id": "meeting-baas",
+      "name": "Meeting BaaS",
+      "url": "https://www.meetingbaas.com/",
+      "facts": {
+        "What it is": "Hosted meeting-bot API priced in tokens",
+        "Free plan": "8 hours of recording, 3-day retention",
+        "Paid from": "1 token/hr; a token costs $0.35 to $0.50",
+        "License": "Docs and sample repos MIT; core not confirmed"
+      },
+      "best_for": "builders who want pay-per-use tokens and MCP tooling."
+    }
+  ],
+  "features": [
+    {
+      "label": "Platforms",
+      "values": {
+        "Recall.ai": "Zoom, Meet, Teams, Webex, GoTo beta, Slack Huddles",
+        "Attendee": "Zoom, Meet, Teams, Webex",
+        "Meeting BaaS": "Zoom, Meet, Teams"
+      }
+    },
+    {
+      "label": "Hosting",
+      "values": {
+        "Recall.ai": "Hosted cloud only",
+        "Attendee": "Hosted or self-hosted",
+        "Meeting BaaS": "Hosted; self-host docs exist"
+      }
+    },
+    {
+      "label": "Real-time transcripts",
+      "values": {
+        "Recall.ai": "Yes",
+        "Attendee": "Yes",
+        "Meeting BaaS": "Yes, via WebSocket"
+      }
+    },
+    {
+      "label": "Speaking bot",
+      "values": {
+        "Recall.ai": "Yes, Meeting Agent API",
+        "Attendee": "Yes",
+        "Meeting BaaS": "Yes, 1.45 tokens/hr"
+      }
+    },
+    {
+      "label": "Botless recording",
+      "values": {
+        "Recall.ai": "Desktop and mobile SDKs",
+        "Attendee": "Not offered",
+        "Meeting BaaS": "Not offered"
+      }
+    },
+    {
+      "label": "MCP",
+      "values": {
+        "Recall.ai": "Hosted, debugging only",
+        "Attendee": "Community repo only",
+        "Meeting BaaS": "MCP servers, MIT"
+      }
+    },
+    {
+      "label": "Compliance",
+      "values": {
+        "Recall.ai": "SOC 2, ISO 27001, HIPAA, GDPR listed",
+        "Attendee": "None listed",
+        "Meeting BaaS": "GDPR; no SOC 2 listed"
+      }
+    },
+    {
+      "label": "Retention",
+      "values": {
+        "Recall.ai": "Configurable; zero retention option",
+        "Attendee": "Not stated",
+        "Meeting BaaS": "3 to 30 days by plan"
+      }
+    }
+  ],
+  "pricing": [
+    {
+      "label": "Free",
+      "values": {
+        "Recall.ai": "First 5 hours of recording",
+        "Attendee": "First 5 hours free",
+        "Meeting BaaS": "8 hours, 75 bots a day, 3-day retention"
+      }
+    },
+    {
+      "label": "Recording rate",
+      "values": {
+        "Recall.ai": "$0.50/hr pay as you go; $0.25/hr for approved startups",
+        "Attendee": "$0.50/hr, $0.35/hr at volume",
+        "Meeting BaaS": "1 token/hr; $0.35 to $0.50 per token"
+      }
+    },
+    {
+      "label": "Transcription",
+      "values": {
+        "Recall.ai": "$0.15/hr built in",
+        "Attendee": "Free captions, or your own provider key",
+        "Meeting BaaS": "+0.25 token/hr with Gladia"
+      }
+    },
+    {
+      "label": "100 hours a month",
+      "values": {
+        "Recall.ai": "$65 recording plus transcription",
+        "Attendee": "$50 with free captions; $35 at the volume floor",
+        "Meeting BaaS": "$43.75 to $62.50 for 125 tokens"
+      }
+    },
+    {
+      "label": "Enterprise",
+      "values": {
+        "Recall.ai": "Custom: SSO, BAA, uptime terms",
+        "Attendee": "Custom monthly, cloud or self-hosted",
+        "Meeting BaaS": "$99, $199, $299 monthly plans add bots per day"
+      }
+    }
+  ],
+  "choose": [
+    "Choose Recall.ai if you need Webex, Slack Huddles, desktop capture or compliance documents.",
+    "Choose Attendee if you want to run the bots in your own cloud under a source-available license.",
+    "Choose Meeting BaaS if you want prepaid token pricing and MCP servers on Zoom, Meet and Teams."
+  ],
+  "faq": [
+    {
+      "question": "What is a meeting bot API?",
+      "answer": "It lets code send a bot into a Zoom, Google Meet or Teams call to record audio and video, return transcripts and, in some products, speak."
+    },
+    {
+      "question": "Is Attendee open source?",
+      "answer": "Attendee describes itself as open source, but its license is the Elastic License 2.0. That is source-available and forbids offering it as a hosted service to others."
+    },
+    {
+      "question": "How much does an hour of recording cost?",
+      "answer": "Recall.ai charges $0.50 per hour plus $0.15 for transcription. Attendee charges $0.50, down to $0.35 at volume. Meeting BaaS charges 1 token per hour at $0.35 to $0.50 per token."
+    },
+    {
+      "question": "What is the cheapest meeting bot API?",
+      "answer": "At list rates for 100 hours a month with transcription, Meeting BaaS costs $43.75 to $62.50, Attendee $50 with free captions, and Recall.ai $65. Self-hosting costs are extra."
+    },
+    {
+      "question": "Which supports botless recording?",
+      "answer": "Recall.ai, through its Desktop SDK and Mobile Recording SDK. Neither Attendee nor Meeting BaaS lists a botless product."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Recall.ai",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://www.recall.ai"
+        },
+        {
+          "title": "pricing",
+          "url": "https://www.recall.ai/pricing"
+        },
+        {
+          "title": "docs",
+          "url": "https://docs.recall.ai/docs/meeting-platforms"
+        },
+        {
+          "title": "MCP",
+          "url": "https://docs.recall.ai/docs/mcp"
+        }
+      ]
+    },
+    {
+      "name": "Attendee",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://www.attendee.dev/"
+        },
+        {
+          "title": "pricing",
+          "url": "https://www.attendee.dev/pricing"
+        },
+        {
+          "title": "docs",
+          "url": "https://docs.attendee.dev/guides/basics/index.md"
+        },
+        {
+          "title": "GitHub",
+          "url": "https://github.com/attendee-labs/attendee"
+        }
+      ]
+    },
+    {
+      "name": "Meeting BaaS",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://www.meetingbaas.com/"
+        },
+        {
+          "title": "pricing",
+          "url": "https://www.meetingbaas.com/pricing"
+        },
+        {
+          "title": "docs",
+          "url": "https://docs.meetingbaas.com/"
+        },
+        {
+          "title": "GitHub",
+          "url": "https://github.com/Meeting-BaaS"
+        }
+      ]
+    },
+    {
+      "name": "Discussion",
+      "links": [
+        {
+          "title": "Launch HN: Recall.ai",
+          "url": "https://news.ycombinator.com/item?id=45199648"
+        },
+        {
+          "title": "Show HN: Attendee",
+          "url": "https://news.ycombinator.com/item?id=44225794"
+        },
+        {
+          "title": "Attendee issue 1081",
+          "url": "https://github.com/attendee-labs/attendee/issues/1081"
+        }
+      ]
+    },
+    {
+      "name": "viaSocket",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://viasocket.com"
+        },
+        {
+          "title": "features",
+          "url": "https://viasocket.com/features"
+        },
+        {
+          "title": "browser actions",
+          "url": "https://viasocket.com/features/browser-actions"
+        },
+        {
+          "title": "pricing",
+          "url": "https://viasocket.com/pricing"
+        }
+      ]
+    }
+  ],
+  "viasocket": {
+    "intro": "viaSocket is not a meeting-bot API. It connects the one you choose to your other apps, so transcripts and events can flow into the rest of your stack. For notetaker apps rather than APIs, see Granola vs Yogurt vs Fathom.",
+    "offers": [
+      "2,300+ app integrations with managed authentication (features).",
+      "Triggers and webhooks, with background execution and retries.",
+      "AI agents and MCP access, so agents can use your apps as tools.",
+      "Browser actions: agents can browse, click, fill in forms and read pages on sites with no API (browser actions).",
+      "Free plan: 100K free tool calls a month plus a $2 viaSocket Pass (pricing)."
+    ],
+    "build": [
+      "A flow that takes a finished transcript webhook and writes meeting notes to Notion.",
+      "A flow that creates CRM tasks from meeting action items.",
+      "An agent that reads a booking portal with no API and sends a bot to the call."
+    ],
+    "url": "https://viasocket.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=data"
+  }
+}

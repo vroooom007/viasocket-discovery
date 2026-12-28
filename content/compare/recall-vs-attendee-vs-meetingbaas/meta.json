@@ -1,0 +1,27 @@
+{
+  "title": "Recall.ai vs Attendee vs Meeting BaaS: Meeting Bot APIs",
+  "description": "Recall.ai covers the most platforms, Attendee is self-hostable under ELv2 and Meeting BaaS sells tokens. Compare price per hour.",
+  "canonical": "https://viasocket.com/discovery/compare/recall-vs-attendee-vs-meetingbaas",
+  "authorId": 6485,
+  "authorName": "Vaishali Raghuvanshi",
+  "dateModified": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "category": "Compare",
+  "h1": "Recall.ai vs Attendee vs Meeting BaaS: meeting bot APIs for AI agents compared",
+  "readMinutes": 6,
+  "type": "comparison",
+  "tools": [
+    {
+      "name": "Recall.ai",
+      "url": "https://www.recall.ai/"
+    },
+    {
+      "name": "Attendee",
+      "url": "https://www.attendee.dev/"
+    },
+    {
+      "name": "Meeting BaaS",
+      "url": "https://www.meetingbaas.com/"
+    }
+  ]
+}

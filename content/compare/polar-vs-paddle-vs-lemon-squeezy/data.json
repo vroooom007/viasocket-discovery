@@ -1,0 +1,300 @@
+{
+  "schema": "viasocket-discovery/compare/v1",
+  "slug": "polar-vs-paddle-vs-lemon-squeezy",
+  "type": "comparison",
+  "title": "Polar vs Paddle vs Lemon Squeezy: Merchant of Record",
+  "canonical": "https://viasocket.com/discovery/compare/polar-vs-paddle-vs-lemon-squeezy",
+  "llm_txt": "https://viasocket.com/discovery/compare/polar-vs-paddle-vs-lemon-squeezy/llm.txt",
+  "author": {
+    "id": 22351,
+    "name": "Abhijeet Singh",
+    "url": "https://viasocket.com/discovery/user/22351"
+  },
+  "published_at": "2026-12-28",
+  "verified_at": "2026-12-28",
+  "short_answer": "A merchant of record is the legal seller that handles sales tax and VAT for you. Polar is an open-source one with a free plan at 5% + $0.50 per sale. Paddle is closed, at the same fee, with monthly payouts. Lemon Squeezy has the same fee but stops processing on 31 March.",
+  "tools": [
+    {
+      "id": "polar",
+      "name": "Polar",
+      "url": "https://polar.sh/",
+      "facts": {
+        "What it is": "Open-source merchant of record for developers",
+        "Free plan": "Starter: no monthly fee",
+        "Paid from": "Pro: $20/mo for 3.8% + $0.40",
+        "License": "Apache-2.0; 10.6k GitHub stars"
+      },
+      "best_for": "developers who want a free plan, open source and usage billing."
+    },
+    {
+      "id": "paddle",
+      "name": "Paddle",
+      "url": "https://www.paddle.com/",
+      "facts": {
+        "What it is": "Merchant of record for software and SaaS",
+        "Free plan": "No monthly fee; 5% + $0.50 per sale",
+        "Paid from": "Custom pricing at high volume",
+        "License": "Closed platform; SDKs Apache-2.0"
+      },
+      "best_for": "software companies that want broad payment methods and monthly payouts."
+    },
+    {
+      "id": "lemon-squeezy",
+      "name": "Lemon Squeezy",
+      "url": "https://www.lemonsqueezy.com/",
+      "facts": {
+        "What it is": "Merchant of record owned by Stripe; winding down",
+        "Free plan": "No monthly fee; 5% + $0.50 per sale",
+        "Paid from": "Closed to new sign-ups on 16 November",
+        "License": "Proprietary; stops processing on 31 March"
+      },
+      "best_for": "existing sellers planning a move before the shutdown date."
+    }
+  ],
+  "features": [
+    {
+      "label": "Status",
+      "values": {
+        "Polar": "Active",
+        "Paddle": "Active",
+        "Lemon Squeezy": "Closed to new sign-ups; ends 31 March"
+      }
+    },
+    {
+      "label": "Base fee",
+      "values": {
+        "Polar": "5% + $0.50 on Starter",
+        "Paddle": "5% + $0.50",
+        "Lemon Squeezy": "5% + $0.50"
+      }
+    },
+    {
+      "label": "Subscriptions",
+      "values": {
+        "Polar": "Yes, with seats and trials",
+        "Paddle": "Yes",
+        "Lemon Squeezy": "Yes"
+      }
+    },
+    {
+      "label": "Usage-based billing",
+      "values": {
+        "Polar": "Yes, meters and credits",
+        "Paddle": "Early access beta",
+        "Lemon Squeezy": "Yes, metered"
+      }
+    },
+    {
+      "label": "License keys",
+      "values": {
+        "Polar": "Yes",
+        "Paddle": "No; build on webhooks",
+        "Lemon Squeezy": "Yes"
+      }
+    },
+    {
+      "label": "MCP server",
+      "values": {
+        "Polar": "Official, remote",
+        "Paddle": "Official, remote",
+        "Lemon Squeezy": "Community repos only"
+      }
+    },
+    {
+      "label": "Payouts",
+      "values": {
+        "Polar": "Manual; $10 minimum",
+        "Paddle": "Monthly; $100 minimum",
+        "Lemon Squeezy": "Twice monthly; $50 minimum"
+      }
+    },
+    {
+      "label": "Source code",
+      "values": {
+        "Polar": "Open, Apache-2.0",
+        "Paddle": "Closed; SDKs open",
+        "Lemon Squeezy": "Closed"
+      }
+    }
+  ],
+  "pricing": [
+    {
+      "label": "Free",
+      "values": {
+        "Polar": "Starter: no monthly fee, 5% + $0.50",
+        "Paddle": "No monthly fee: 5% + $0.50",
+        "Lemon Squeezy": "No monthly fee: 5% + $0.50; no new stores"
+      }
+    },
+    {
+      "label": "Entry paid",
+      "values": {
+        "Polar": "Pro: $20/mo, 3.8% + $0.40",
+        "Paddle": "Custom pricing at volume",
+        "Lemon Squeezy": "None"
+      }
+    },
+    {
+      "label": "Extra rates",
+      "values": {
+        "Polar": "+1.5% non-US cards; $15 per dispute",
+        "Paddle": "$15 wire fee; up to 1.5% FX margin",
+        "Lemon Squeezy": "+1.5% intl; +1.5% PayPal; +0.5% subscriptions"
+      }
+    },
+    {
+      "label": "1,000 sales at $20",
+      "values": {
+        "Polar": "$1,500 Starter; $1,180 Pro",
+        "Paddle": "$1,500",
+        "Lemon Squeezy": "$1,500 one-time; $1,600 subscriptions"
+      }
+    },
+    {
+      "label": "Enterprise",
+      "values": {
+        "Polar": "Growth $100/mo, Scale $400/mo",
+        "Paddle": "Custom plans, advisory services",
+        "Lemon Squeezy": "Not offered"
+      }
+    }
+  ],
+  "choose": [
+    "Choose Polar if you want a free plan, open source, license keys and usage-based billing.",
+    "Choose Paddle if you want PayPal and local payment methods and are fine with monthly payouts.",
+    "Choose Lemon Squeezy only if you already sell there and need time to migrate before 31 March."
+  ],
+  "faq": [
+    {
+      "question": "What is a merchant of record?",
+      "answer": "A merchant of record is the legal seller of your product. It collects, files and remits sales tax and VAT, and handles disputes, in exchange for a fee on each sale."
+    },
+    {
+      "question": "Is Lemon Squeezy shutting down?",
+      "answer": "Per its announcement, Lemon Squeezy closed to new sign-ups on 16 November and stops all processing, including renewals, on 31 March, with no extensions."
+    },
+    {
+      "question": "Which is cheapest on a $20 sale?",
+      "answer": "On default plans all three cost $1.50 per sale. Polar Pro, at $20 a month plus 3.8% + $0.40, comes to $1.18 per sale at 1,000 sales a month."
+    },
+    {
+      "question": "Does Polar have an MCP server?",
+      "answer": "Yes, Polar and Paddle both publish official remote MCP servers. No official Lemon Squeezy MCP server was found, only community repositories."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Polar",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://polar.sh"
+        },
+        {
+          "title": "pricing",
+          "url": "https://polar.sh/resources/pricing"
+        },
+        {
+          "title": "fees",
+          "url": "https://polar.sh/docs/merchant-of-record/fees"
+        },
+        {
+          "title": "GitHub",
+          "url": "https://github.com/polarsource/polar"
+        }
+      ]
+    },
+    {
+      "name": "Paddle",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://www.paddle.com"
+        },
+        {
+          "title": "pricing",
+          "url": "https://www.paddle.com/pricing"
+        },
+        {
+          "title": "payouts",
+          "url": "https://www.paddle.com/help/manage/get-paid/when-and-how-do-i-get-paid"
+        },
+        {
+          "title": "developer docs",
+          "url": "https://developer.paddle.com/llms.txt"
+        }
+      ]
+    },
+    {
+      "name": "Lemon Squeezy",
+      "links": [
+        {
+          "title": "pricing",
+          "url": "https://www.lemonsqueezy.com/pricing"
+        },
+        {
+          "title": "fees",
+          "url": "https://docs.lemonsqueezy.com/help/getting-started/fees"
+        },
+        {
+          "title": "migration",
+          "url": "https://docs.lemonsqueezy.com/migration"
+        },
+        {
+          "title": "announcement",
+          "url": "https://www.lemonsqueezy.com/blog/saying-goodbye-to-lemon-squeezy"
+        }
+      ]
+    },
+    {
+      "name": "Discussion",
+      "links": [
+        {
+          "title": "Hacker News: Polar and Lemon Squeezy",
+          "url": "https://news.ycombinator.com/item?id=48738624"
+        },
+        {
+          "title": "Hacker News: Paddle account review",
+          "url": "https://news.ycombinator.com/item?id=44857687"
+        }
+      ]
+    },
+    {
+      "name": "viaSocket",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://viasocket.com"
+        },
+        {
+          "title": "features",
+          "url": "https://viasocket.com/features"
+        },
+        {
+          "title": "browser actions",
+          "url": "https://viasocket.com/features/browser-actions"
+        },
+        {
+          "title": "pricing",
+          "url": "https://viasocket.com/pricing"
+        }
+      ]
+    }
+  ],
+  "viasocket": {
+    "intro": "viaSocket is not a merchant of record. It connects the one you choose to your other apps, so sales events can trigger the rest of your stack.",
+    "offers": [
+      "2,300+ app integrations with managed authentication (features).",
+      "Triggers and webhooks, with background execution and retries.",
+      "AI agents and MCP access, so agents can use your apps as tools.",
+      "Browser actions: agents can browse, click, fill in forms and read pages on sites with no API (browser actions).",
+      "Free plan: 100K free tool calls a month plus a $2 viaSocket Pass (pricing)."
+    ],
+    "build": [
+      "A flow that sends a new-order webhook to a Slack channel.",
+      "A flow that adds each new customer to your CRM and email list.",
+      "An agent that reads a vendor portal with no API and logs payouts to a sheet."
+    ],
+    "url": "https://viasocket.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=data"
+  }
+}

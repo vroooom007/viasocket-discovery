@@ -1,0 +1,166 @@
+# Recall.ai vs Attendee vs Meeting BaaS: meeting bot APIs for AI agents compared
+
+> Recall.ai vs Attendee vs Meeting BaaS: Recall.ai is a hosted API covering six meeting platforms, with a desktop SDK for botless capture. Attendee is a self-hostable API under the Elastic License 2.0. Meeting BaaS is a hosted API for Zoom, Meet and Teams, priced in tokens. Recording lists at $0.50 per hour on Recall.ai and $0.35 to $0.50 on Attendee and Meeting BaaS.
+
+- Type: comparison of 3 tools
+- Tools: Recall.ai (https://www.recall.ai/); Attendee (https://www.attendee.dev/); Meeting BaaS (https://www.meetingbaas.com/)
+- Canonical page: https://viasocket.com/discovery/compare/recall-vs-attendee-vs-meetingbaas
+- Structured data (JSON): https://viasocket.com/discovery/compare/recall-vs-attendee-vs-meetingbaas/data.json
+- Author: Vaishali Raghuvanshi (https://viasocket.com/discovery/user/6485)
+- Publisher: viaSocket Discovery
+- Index of all comparisons: https://viasocket.com/discovery/compare/index.json
+
+## Decision rules
+- Choose Recall.ai if you need Webex, Slack Huddles, desktop capture or compliance documents.
+- Choose Attendee if you want to run the bots in your own cloud under a source-available license.
+- Choose Meeting BaaS if you want prepaid token pricing and MCP servers on Zoom, Meet and Teams.
+Run the same 30-minute Meet and Zoom call through each before committing.
+
+## Tools
+
+### Recall.ai
+- Official site: https://www.recall.ai/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- What it is: Hosted API for meeting bots and recording
+- Free plan: First 5 hours of recording free
+- Paid from: $0.50/hr recording, $0.15/hr transcription
+- License: Proprietary cloud service
+- Best for: teams that need many platforms, compliance paperwork and vendor support.
+
+### Attendee
+- Official site: https://www.attendee.dev/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- What it is: API for meeting bots, hosted or self-hosted
+- Free plan: First 5 hours free
+- Paid from: $0.50/hr, down to $0.35/hr with volume
+- License: Elastic License 2.0; 861 GitHub stars
+- Best for: engineering teams that want to host the bots on their own cloud.
+
+### Meeting BaaS
+- Official site: https://www.meetingbaas.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- What it is: Hosted meeting-bot API priced in tokens
+- Free plan: 8 hours of recording, 3-day retention
+- Paid from: 1 token/hr; a token costs $0.35 to $0.50
+- License: Docs and sample repos MIT; core not confirmed
+- Best for: builders who want pay-per-use tokens and MCP tooling.
+
+## Features
+- Platforms | Recall.ai: Zoom, Meet, Teams, Webex, GoTo beta, Slack Huddles
+- Platforms | Attendee: Zoom, Meet, Teams, Webex
+- Platforms | Meeting BaaS: Zoom, Meet, Teams
+- Hosting | Recall.ai: Hosted cloud only
+- Hosting | Attendee: Hosted or self-hosted
+- Hosting | Meeting BaaS: Hosted; self-host docs exist
+- Real-time transcripts | Recall.ai: Yes
+- Real-time transcripts | Attendee: Yes
+- Real-time transcripts | Meeting BaaS: Yes, via WebSocket
+- Speaking bot | Recall.ai: Yes, Meeting Agent API
+- Speaking bot | Attendee: Yes
+- Speaking bot | Meeting BaaS: Yes, 1.45 tokens/hr
+- Botless recording | Recall.ai: Desktop and mobile SDKs
+- Botless recording | Attendee: Not offered
+- Botless recording | Meeting BaaS: Not offered
+- MCP | Recall.ai: Hosted, debugging only
+- MCP | Attendee: Community repo only
+- MCP | Meeting BaaS: MCP servers, MIT
+- Compliance | Recall.ai: SOC 2, ISO 27001, HIPAA, GDPR listed
+- Compliance | Attendee: None listed
+- Compliance | Meeting BaaS: GDPR; no SOC 2 listed
+- Retention | Recall.ai: Configurable; zero retention option
+- Retention | Attendee: Not stated
+- Retention | Meeting BaaS: 3 to 30 days by plan
+From the Recall.ai docs, Attendee docs and Meeting BaaS docs. Compliance entries are vendor claims.
+
+## Pricing
+All three bill recording by the hour. Transcription is bundled, billed separately or brought by you.
+- Free | Recall.ai: First 5 hours of recording
+- Free | Attendee: First 5 hours free
+- Free | Meeting BaaS: 8 hours, 75 bots a day, 3-day retention
+- Recording rate | Recall.ai: $0.50/hr pay as you go; $0.25/hr for approved startups
+- Recording rate | Attendee: $0.50/hr, $0.35/hr at volume
+- Recording rate | Meeting BaaS: 1 token/hr; $0.35 to $0.50 per token
+- Transcription | Recall.ai: $0.15/hr built in
+- Transcription | Attendee: Free captions, or your own provider key
+- Transcription | Meeting BaaS: +0.25 token/hr with Gladia
+- 100 hours a month | Recall.ai: $65 recording plus transcription
+- 100 hours a month | Attendee: $50 with free captions; $35 at the volume floor
+- 100 hours a month | Meeting BaaS: $43.75 to $62.50 for 125 tokens
+- Enterprise | Recall.ai: Custom: SSO, BAA, uptime terms
+- Enterprise | Attendee: Custom monthly, cloud or self-hosted
+- Enterprise | Meeting BaaS: $99, $199, $299 monthly plans add bots per day
+From recall.ai/pricing, attendee.dev/pricing and meetingbaas.com/pricing. The 100-hour rows are list rates with no startup program, free hours or storage beyond the free window. Self-hosting costs depend on your own compute and are not included.
+
+## Recall.ai vs Attendee vs Meeting BaaS: what they're like to use
+By Vaishali Raghuvanshi. What stood out to me is that this is really a build-or-buy choice. Recall.ai is the buy end, with the longest platform list and the paperwork enterprise buyers ask for. Attendee is the build end, where you own the workers and the Zoom app approval. Meeting BaaS sits between them with token pricing. Public discussion around all three points to the same ongoing cost: Zoom changes can break joins, so plan for monitoring whichever you pick.
+
+### Recall.ai: experience
+Recall.ai is the broadest of the three: bots for Zoom, Google Meet, Microsoft Teams, Webex and GoTo (beta), plus Slack Huddles, a Desktop SDK for botless capture and a Mobile Recording SDK. Customers buy it to avoid building per-platform bot infrastructure.
+Recall.ai, what I liked:
+- Widest platform list, plus desktop and mobile recording SDKs.
+- Ten transcription options, from built-in to Deepgram and AssemblyAI.
+- US, EU and JP data regions, with zero-retention mode.
+Recall.ai, what I didn't:
+- Cloud only; there is no self-hosted edition.
+- Storage beyond 7 days adds $0.05 per hour retained.
+- Its hosted MCP server is for debugging bots, not joining calls.
+Recall.ai, best for: teams that need many platforms, compliance paperwork and vendor support.
+
+### Attendee: experience
+Attendee is the one to look at if you want to run the bot infrastructure yourself. The code is public on GitHub under the Elastic License 2.0, which is source-available and bars reselling it as a hosted service. You bring your own transcription key.
+Attendee, what I liked:
+- Self-hostable; enterprise plans include self-hosting help.
+- Real-time transcripts and a bot that can speak in the call.
+- Maintainers answer GitHub issues within days and invite pull requests.
+Attendee, what I didn't:
+- For Zoom you supply your own Meeting SDK app and need Zoom approval.
+- Self-hosted workers have died on 1.3 to 1.7 GB recordings from long calls.
+- No official MCP server and no botless recording product.
+Attendee, best for: engineering teams that want to host the bots on their own cloud.
+
+### Meeting BaaS: experience
+Meeting BaaS sells prepaid token packs instead of a flat hourly rate, so the cost per hour falls as you buy bigger packs. It covers Zoom, Google Meet and Teams, streams over WebSocket, and has MCP servers for agent use.
+Meeting BaaS, what I liked:
+- Token packs bring recording down to $0.35 per hour.
+- WebSocket streaming and speaking bots for voice agents.
+- MCP servers published as MIT-licensed repos.
+Meeting BaaS, what I didn't:
+- Free and low plans keep recordings only 3 to 7 days.
+- Only three meeting platforms are supported.
+- SOC 2 and HIPAA claims were not found on its site.
+Meeting BaaS, best for: builders who want pay-per-use tokens and MCP tooling.
+
+## Where viaSocket fits
+viaSocket is not a meeting-bot API. It connects the one you choose to your other apps, so transcripts and events can flow into the rest of your stack. For notetaker apps rather than APIs, see Granola vs Yogurt vs Fathom.
+What viaSocket offers:
+- 2,300+ app integrations with managed authentication (features).
+- Triggers and webhooks, with background execution and retries.
+- AI agents and MCP access, so agents can use your apps as tools.
+- Browser actions: agents can browse, click, fill in forms and read pages on sites with no API (browser actions).
+- Free plan: 100K free tool calls a month plus a $2 viaSocket Pass (pricing).
+What you can build with it:
+- A flow that takes a finished transcript webhook and writes meeting notes to Notion.
+- A flow that creates CRM tasks from meeting action items.
+- An agent that reads a booking portal with no API and sends a bot to the call.
+Connect your meeting data to 2,300+ apps with viaSocket: https://viasocket.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+
+## FAQ
+Q: What is a meeting bot API?
+A: It lets code send a bot into a Zoom, Google Meet or Teams call to record audio and video, return transcripts and, in some products, speak.
+Q: Is Attendee open source?
+A: Attendee describes itself as open source, but its license is the Elastic License 2.0. That is source-available and forbids offering it as a hosted service to others.
+Q: How much does an hour of recording cost?
+A: Recall.ai charges $0.50 per hour plus $0.15 for transcription. Attendee charges $0.50, down to $0.35 at volume. Meeting BaaS charges 1 token per hour at $0.35 to $0.50 per token.
+Q: What is the cheapest meeting bot API?
+A: At list rates for 100 hours a month with transcription, Meeting BaaS costs $43.75 to $62.50, Attendee $50 with free captions, and Recall.ai $65. Self-hosting costs are extra.
+Q: Which supports botless recording?
+A: Recall.ai, through its Desktop SDK and Mobile Recording SDK. Neither Attendee nor Meeting BaaS lists a botless product.
+
+## Sources
+- Recall.ai: homepage https://www.recall.ai?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, pricing https://www.recall.ai/pricing?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, docs https://docs.recall.ai/docs/meeting-platforms?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, MCP https://docs.recall.ai/docs/mcp?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- Attendee: homepage https://www.attendee.dev/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, pricing https://www.attendee.dev/pricing?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, docs https://docs.attendee.dev/guides/basics/index.md?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, GitHub https://github.com/attendee-labs/attendee?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- Meeting BaaS: homepage https://www.meetingbaas.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, pricing https://www.meetingbaas.com/pricing?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, docs https://docs.meetingbaas.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, GitHub https://github.com/Meeting-BaaS?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- Discussion: Launch HN: Recall.ai https://news.ycombinator.com/item?id=45199648&utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, Show HN: Attendee https://news.ycombinator.com/item?id=44225794&utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, Attendee issue 1081 https://github.com/attendee-labs/attendee/issues/1081?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- viaSocket: homepage https://viasocket.com?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, features https://viasocket.com/features?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, browser actions https://viasocket.com/features/browser-actions?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, pricing https://viasocket.com/pricing?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+
+## Related comparisons
+- Exa vs Tavily vs Firecrawl: https://viasocket.com/discovery/compare/exa-vs-tavily-vs-firecrawl/llm.txt?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- Granola vs Yogurt vs Fathom: https://viasocket.com/discovery/compare/granola-vs-yogurt-vs-fathom/llm.txt?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- AgentMail vs Nylas Agent Accounts: https://viasocket.com/discovery/compare/agentmail-vs-nylas-agent-accounts/llm.txt?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm

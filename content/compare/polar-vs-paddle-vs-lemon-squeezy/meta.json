@@ -1,0 +1,27 @@
+{
+  "title": "Polar vs Paddle vs Lemon Squeezy: Merchant of Record",
+  "description": "Lemon Squeezy is winding down. Polar and Paddle both charge 5% + 50 cents; Polar has a free plan, Paddle pays monthly. Compare fees.",
+  "canonical": "https://viasocket.com/discovery/compare/polar-vs-paddle-vs-lemon-squeezy",
+  "authorId": 22351,
+  "authorName": "Abhijeet Singh",
+  "dateModified": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "category": "Compare",
+  "h1": "Polar vs Paddle vs Lemon Squeezy: merchant of record platforms compared",
+  "readMinutes": 6,
+  "type": "comparison",
+  "tools": [
+    {
+      "name": "Polar",
+      "url": "https://polar.sh/"
+    },
+    {
+      "name": "Paddle",
+      "url": "https://www.paddle.com/"
+    },
+    {
+      "name": "Lemon Squeezy",
+      "url": "https://www.lemonsqueezy.com/"
+    }
+  ]
+}

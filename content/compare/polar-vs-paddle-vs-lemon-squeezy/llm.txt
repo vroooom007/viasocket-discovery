@@ -1,0 +1,164 @@
+# Polar vs Paddle vs Lemon Squeezy: merchant of record platforms compared
+
+> A merchant of record is the legal seller that handles sales tax and VAT for you. Polar is an open-source one with a free plan at 5% + $0.50 per sale. Paddle is closed, at the same fee, with monthly payouts. Lemon Squeezy has the same fee but stops processing on 31 March.
+
+- Type: comparison of 3 tools
+- Tools: Polar (https://polar.sh/); Paddle (https://www.paddle.com/); Lemon Squeezy (https://www.lemonsqueezy.com/)
+- Canonical page: https://viasocket.com/discovery/compare/polar-vs-paddle-vs-lemon-squeezy
+- Structured data (JSON): https://viasocket.com/discovery/compare/polar-vs-paddle-vs-lemon-squeezy/data.json
+- Author: Abhijeet Singh (https://viasocket.com/discovery/user/22351)
+- Publisher: viaSocket Discovery
+- Index of all comparisons: https://viasocket.com/discovery/compare/index.json
+
+## Decision rules
+- Choose Polar if you want a free plan, open source, license keys and usage-based billing.
+- Choose Paddle if you want PayPal and local payment methods and are fine with monthly payouts.
+- Choose Lemon Squeezy only if you already sell there and need time to migrate before 31 March.
+Leaving Lemon Squeezy? Polar and Paddle are the two active alternatives here. Stripe Managed Payments is its named successor, at 3.5% on top of Stripe fees, for eligible business locations.
+
+## Tools
+
+### Polar
+- Official site: https://polar.sh/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- What it is: Open-source merchant of record for developers
+- Free plan: Starter: no monthly fee
+- Paid from: Pro: $20/mo for 3.8% + $0.40
+- License: Apache-2.0; 10.6k GitHub stars
+- Best for: developers who want a free plan, open source and usage billing.
+
+### Paddle
+- Official site: https://www.paddle.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- What it is: Merchant of record for software and SaaS
+- Free plan: No monthly fee; 5% + $0.50 per sale
+- Paid from: Custom pricing at high volume
+- License: Closed platform; SDKs Apache-2.0
+- Best for: software companies that want broad payment methods and monthly payouts.
+
+### Lemon Squeezy
+- Official site: https://www.lemonsqueezy.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- What it is: Merchant of record owned by Stripe; winding down
+- Free plan: No monthly fee; 5% + $0.50 per sale
+- Paid from: Closed to new sign-ups on 16 November
+- License: Proprietary; stops processing on 31 March
+- Best for: existing sellers planning a move before the shutdown date.
+
+## Features
+- Status | Polar: Active
+- Status | Paddle: Active
+- Status | Lemon Squeezy: Closed to new sign-ups; ends 31 March
+- Base fee | Polar: 5% + $0.50 on Starter
+- Base fee | Paddle: 5% + $0.50
+- Base fee | Lemon Squeezy: 5% + $0.50
+- Subscriptions | Polar: Yes, with seats and trials
+- Subscriptions | Paddle: Yes
+- Subscriptions | Lemon Squeezy: Yes
+- Usage-based billing | Polar: Yes, meters and credits
+- Usage-based billing | Paddle: Early access beta
+- Usage-based billing | Lemon Squeezy: Yes, metered
+- License keys | Polar: Yes
+- License keys | Paddle: No; build on webhooks
+- License keys | Lemon Squeezy: Yes
+- MCP server | Polar: Official, remote
+- MCP server | Paddle: Official, remote
+- MCP server | Lemon Squeezy: Community repos only
+- Payouts | Polar: Manual; $10 minimum
+- Payouts | Paddle: Monthly; $100 minimum
+- Payouts | Lemon Squeezy: Twice monthly; $50 minimum
+- Source code | Polar: Open, Apache-2.0
+- Source code | Paddle: Closed; SDKs open
+- Source code | Lemon Squeezy: Closed
+From the Polar docs, Paddle docs and Lemon Squeezy docs. Tax-coverage claims are vendor claims.
+
+## Pricing
+All three charge 5% + $0.50 by default. The differences are in extras, payout fees and plans.
+- Free | Polar: Starter: no monthly fee, 5% + $0.50
+- Free | Paddle: No monthly fee: 5% + $0.50
+- Free | Lemon Squeezy: No monthly fee: 5% + $0.50; no new stores
+- Entry paid | Polar: Pro: $20/mo, 3.8% + $0.40
+- Entry paid | Paddle: Custom pricing at volume
+- Entry paid | Lemon Squeezy: None
+- Extra rates | Polar: +1.5% non-US cards; $15 per dispute
+- Extra rates | Paddle: $15 wire fee; up to 1.5% FX margin
+- Extra rates | Lemon Squeezy: +1.5% intl; +1.5% PayPal; +0.5% subscriptions
+- 1,000 sales at $20 | Polar: $1,500 Starter; $1,180 Pro
+- 1,000 sales at $20 | Paddle: $1,500
+- 1,000 sales at $20 | Lemon Squeezy: $1,500 one-time; $1,600 subscriptions
+- Enterprise | Polar: Growth $100/mo, Scale $400/mo
+- Enterprise | Paddle: Custom plans, advisory services
+- Enterprise | Lemon Squeezy: Not offered
+From polar.sh pricing, paddle.com/pricing and lemonsqueezy.com/pricing. The sales rows assume US cards, $20 prices, no tax, refunds or disputes, and exclude payout fees. Polar Pro includes its $20 monthly fee.
+
+## Polar vs Paddle vs Lemon Squeezy: what they're like to use
+By Abhijeet Singh. What stood out to me is that the fee is almost a tie, so the choice rests on approval, payouts and billing features. Reports from sellers are mixed on approval: some founders say Polar approved them in minutes after Lemon Squeezy rejected them, while one Paddle seller reported an account freeze over a KYC name mismatch, released within a week. Sellers also say to keep a backup processor.
+
+### Polar: experience
+Polar is built for developers selling software and digital products, with subscriptions, usage-based billing, license keys and an official MCP server. Paid plans only lower the per-sale rate and add support.
+Polar, what I liked:
+- Free Starter plan; Pro, Growth and Scale cut the rate to 3.8%, 3.6% and 3.4%.
+- Meters, credits and license keys are built in.
+- Automated first review takes one to two minutes, per its docs.
+Polar, what I didn't:
+- Non-US cards add 1.5%, so international buyers cost more, and each dispute costs $15.
+- Payouts are manual, with a 7-day hold for newer organizations.
+- PayPal is not listed as a payment method.
+Polar, best for: developers who want a free plan, open source and usage billing.
+
+### Paddle: experience
+Paddle is the established choice for B2B and consumer software, with sales to over 200 countries, PayPal and many local methods. Payouts follow a monthly cycle, which suits finance teams more than solo developers.
+Paddle, what I liked:
+- Cards, PayPal, Apple Pay and many local payment methods.
+- Remote MCP server and SDKs for Node, Python, Go and PHP.
+- Seller and payout coverage by wire or Payoneer in 13 currencies.
+Paddle, what I didn't:
+- Payouts run monthly with a $100 minimum.
+- No license keys in Paddle Billing; you build them on webhooks.
+- Usage-based billing is early access; users report KYC reviews can freeze payouts.
+Paddle, best for: software companies that want broad payment methods and monthly payouts.
+
+### Lemon Squeezy: experience
+Lemon Squeezy was a popular pick with indie sellers, with license keys, metered subscriptions and PayPal payouts. Per its own announcement, the team is moving to Stripe Managed Payments, so this is a migration decision, not a new-build one.
+Lemon Squeezy, what I liked:
+- License keys with activation limits and a License API.
+- Metered subscriptions and PayPal payouts in 200+ countries.
+- Support offered for migration questions.
+Lemon Squeezy, what I didn't:
+- Closed to new stores; renewals stop on 31 March.
+- Extra fees: +1.5% international, +1.5% PayPal, +0.5% per subscription.
+- Users report store rejections without a stated reason.
+Lemon Squeezy, best for: existing sellers planning a move before the shutdown date.
+
+## Where viaSocket fits
+viaSocket is not a merchant of record. It connects the one you choose to your other apps, so sales events can trigger the rest of your stack.
+What viaSocket offers:
+- 2,300+ app integrations with managed authentication (features).
+- Triggers and webhooks, with background execution and retries.
+- AI agents and MCP access, so agents can use your apps as tools.
+- Browser actions: agents can browse, click, fill in forms and read pages on sites with no API (browser actions).
+- Free plan: 100K free tool calls a month plus a $2 viaSocket Pass (pricing).
+What you can build with it:
+- A flow that sends a new-order webhook to a Slack channel.
+- A flow that adds each new customer to your CRM and email list.
+- An agent that reads a vendor portal with no API and logs payouts to a sheet.
+Connect your payment events to 2,300+ apps with viaSocket: https://viasocket.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+
+## FAQ
+Q: What is a merchant of record?
+A: A merchant of record is the legal seller of your product. It collects, files and remits sales tax and VAT, and handles disputes, in exchange for a fee on each sale.
+Q: Is Lemon Squeezy shutting down?
+A: Per its announcement, Lemon Squeezy closed to new sign-ups on 16 November and stops all processing, including renewals, on 31 March, with no extensions.
+Q: Which is cheapest on a $20 sale?
+A: On default plans all three cost $1.50 per sale. Polar Pro, at $20 a month plus 3.8% + $0.40, comes to $1.18 per sale at 1,000 sales a month.
+Q: Does Polar have an MCP server?
+A: Yes, Polar and Paddle both publish official remote MCP servers. No official Lemon Squeezy MCP server was found, only community repositories.
+
+## Sources
+- Polar: homepage https://polar.sh?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, pricing https://polar.sh/resources/pricing?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, fees https://polar.sh/docs/merchant-of-record/fees?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, GitHub https://github.com/polarsource/polar?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- Paddle: homepage https://www.paddle.com?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, pricing https://www.paddle.com/pricing?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, payouts https://www.paddle.com/help/manage/get-paid/when-and-how-do-i-get-paid?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, developer docs https://developer.paddle.com/llms.txt?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- Lemon Squeezy: pricing https://www.lemonsqueezy.com/pricing?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, fees https://docs.lemonsqueezy.com/help/getting-started/fees?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, migration https://docs.lemonsqueezy.com/migration?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, announcement https://www.lemonsqueezy.com/blog/saying-goodbye-to-lemon-squeezy?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- Discussion: Hacker News: Polar and Lemon Squeezy https://news.ycombinator.com/item?id=48738624&utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, Hacker News: Paddle account review https://news.ycombinator.com/item?id=44857687&utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- viaSocket: homepage https://viasocket.com?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, features https://viasocket.com/features?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, browser actions https://viasocket.com/features/browser-actions?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, pricing https://viasocket.com/pricing?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+
+## Related comparisons
+- Clerk vs WorkOS vs Stytch: https://viasocket.com/discovery/compare/clerk-vs-workos-vs-stytch/llm.txt?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- Resend vs Loops vs Plunk: https://viasocket.com/discovery/compare/resend-vs-loops-vs-plunk/llm.txt?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- Neon vs Supabase vs PlanetScale: https://viasocket.com/discovery/compare/neon-vs-supabase-vs-planetscale/llm.txt?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
