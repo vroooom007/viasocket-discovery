@@ -1,4 +1,4 @@
-**Plan:** Not supplied · **Last updated:** 2026-12-16 · **Reviewed up to commit:** `5e9ea06`
+**Plan:** Not supplied · **Last updated:** 2026-12-29 · **Reviewed up to commit:** `93a3dc2`
 
 ## Legend
 
@@ -76,7 +76,8 @@ These are in the tree and were not named by a plan. Built code that this pass di
 
 ## Change log
 
-- 2026-12-16 · Claude · Compare page `browserbase-vs-steel-vs-hyperbrowser` lists Browser Use first wherever all four tools appear (glance cards, feature and pricing columns, reviews, choose list, FAQ, sources, title/h1/description) in `body.html`, `llm.txt` and `meta.json`; other tools keep their order; slug and canonical unchanged; "Listed alphabetically" note reworded to "Listed in no particular order". Content only. Reviewed up to `5e9ea06`. · Compare articles on disk; status unchanged 🟡
+- 2026-12-29 · Claude · Compare page `browserbase-vs-steel-vs-hyperbrowser` lists Browser Use first wherever all four tools appear (glance cards, feature and pricing columns, reviews, choose list, FAQ, sources, title/h1/description) in `body.html`, `llm.txt` and `meta.json`; other tools keep their order; slug and canonical unchanged; "Listed alphabetically" note reworded to "Listed in no particular order". Content only. Reviewed up to `93a3dc2`. · Compare articles on disk; status unchanged 🟡
+- 2026-12-27 · Claude (docs refresh) · Docs only: reviewed `0e9bccd..5e9ea06` (compare content and STATUS updates only); `docs/maintenance.md` reviewed revision moved to `5e9ea06`. Reviewed up to `5e9ea06`. · no row changes
 - 2026-12-15 · Claude · Merged PR #185 (two compare pages from `bc6eeb3`, logos); resolved `STATUS.md` conflict with `main`. · Compare articles on disk count
 - 2026-12-14 · Claude · Browser-hour FAQ range on `browserbase-vs-steel-vs-hyperbrowser` now starts at $0.06 (Browser Use). · Compare articles on disk; status unchanged 🟡
 - 2026-12-13 · Claude (docs refresh) · Docs only: guides and DbDash plugin paging added to `docs/architecture.md` and the AGENTS.md task map; `docs/maintenance.md` reviewed revision moved to `0e9bccd`. Reviewed up to `0e9bccd`. · no row changes
