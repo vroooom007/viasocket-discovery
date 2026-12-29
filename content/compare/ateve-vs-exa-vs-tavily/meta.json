@@ -1,0 +1,27 @@
+{
+  "title": "Ateve vs Exa vs Tavily: Search APIs for AI Agents",
+  "description": "Ateve, Exa and Tavily all sell search APIs for agents. Ateve lists $0.005 a search, Exa $4 to $7 per 1k, Tavily $0.008 a credit. Compare limits and fit.",
+  "canonical": "https://viasocket.com/discovery/compare/ateve-vs-exa-vs-tavily",
+  "authorId": 99440,
+  "authorName": "Yashraj Sharma",
+  "dateModified": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "category": "Compare",
+  "h1": "Ateve vs Exa vs Tavily: search APIs for AI agents compared",
+  "readMinutes": 6,
+  "type": "comparison",
+  "tools": [
+    {
+      "name": "Ateve",
+      "url": "https://ateve.ai/"
+    },
+    {
+      "name": "Exa",
+      "url": "https://exa.ai/"
+    },
+    {
+      "name": "Tavily",
+      "url": "https://www.tavily.com/"
+    }
+  ]
+}

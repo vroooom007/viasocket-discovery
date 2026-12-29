@@ -1,0 +1,27 @@
+{
+  "title": "OpenQodex vs CodeRabbit vs Qodo: AI Code Review",
+  "description": "OpenQodex is open source and free locally; CodeRabbit bills $1 to $3 a review; Qodo Pro is $30 a month with no free tier. Compare pricing and fit.",
+  "canonical": "https://viasocket.com/discovery/compare/openqodex-vs-coderabbit-vs-qodo",
+  "authorId": 95758,
+  "authorName": "Dhwanil Bhavsar",
+  "dateModified": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "category": "Compare",
+  "h1": "OpenQodex vs CodeRabbit vs Qodo: AI code review tools compared",
+  "readMinutes": 5,
+  "type": "comparison",
+  "tools": [
+    {
+      "name": "OpenQodex",
+      "url": "https://openqodex.com/"
+    },
+    {
+      "name": "CodeRabbit",
+      "url": "https://www.coderabbit.ai/"
+    },
+    {
+      "name": "Qodo",
+      "url": "https://www.qodo.ai/"
+    }
+  ]
+}

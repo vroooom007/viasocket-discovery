@@ -1,0 +1,165 @@
+# Ateve vs Exa vs Tavily: search APIs for AI agents compared
+
+> All three give agents web search and page content over an API, an SDK and a remote MCP server. Ateve is the newest and lists $0.005 per search plus 1,000 free searches a day. Exa lists $4 to $7 per 1,000 searches and a monthly $10 credit. Tavily bills credits, $0.008 each pay as you go, and joined Nebius.
+
+- Type: comparison of 3 tools
+- Tools: Ateve (https://ateve.ai/); Exa (https://exa.ai/); Tavily (https://www.tavily.com/)
+- Canonical page: https://viasocket.com/discovery/compare/ateve-vs-exa-vs-tavily
+- Structured data (JSON): https://viasocket.com/discovery/compare/ateve-vs-exa-vs-tavily/data.json
+- Author: Yashraj Sharma (https://viasocket.com/discovery/user/99440)
+- Publisher: viaSocket Discovery
+- Index of all comparisons: https://viasocket.com/discovery/compare/index.json
+
+## Decision rules
+- Choose Ateve if you want the lowest listed per-search rate and a 1,000 searches a day free allowance, and can accept a very new vendor.
+- Choose Exa if you need several search depths, contents and answers, EU hosting or HIPAA.
+- Choose Tavily if you want search, crawl and research on one credit plan with 1,000 RPM or more.
+Not sure yet? Try each free tier with the same 50 queries and compare the results and the latency you see before you commit.
+
+## Tools
+
+### Ateve
+- Official site: https://ateve.ai/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- What it is: Search, fetch and decision APIs for agents
+- Free plan: 1,000 searches and 1,000 fetches a day
+- Paid from: Pro: $20/mo for 5,000 searches
+- License: Hosted API; SDKs for Python, Node.js, Java
+- Best for: teams that want cheap, simple search and fetch under one key.
+
+### Exa
+- Official site: https://exa.ai/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- What it is: Neural search and contents API for AI apps
+- Free plan: Starter: $10 credit every month
+- Paid from: Developer: prepaid credits, no minimum
+- License: Hosted API; MCP server is open source
+- Best for: teams that need search depth, structured results and enterprise controls.
+
+### Tavily
+- Official site: https://www.tavily.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- What it is: Search, extract, crawl and research API
+- Free plan: Researcher: 1,000 credits a month
+- Paid from: Project: $30/mo for 4,000 credits
+- License: Hosted API; SDKs public on GitHub
+- Best for: teams that want a familiar API with search, crawl and research in one plan.
+
+## Features
+- Core products | Ateve: Search, Fetch, Decisions
+- Core products | Exa: Search, Contents, Answer, Agent
+- Core products | Tavily: Search, Extract, Map, Crawl, Research
+- Free usage | Ateve: 1,000 searches and 1,000 fetches a day
+- Free usage | Exa: $10 credit a month
+- Free usage | Tavily: 1,000 credits a month
+- Rate limit, free tier | Ateve: 50 RPM dev key
+- Rate limit, free tier | Exa: 10 QPS on search
+- Rate limit, free tier | Tavily: 100 RPM
+- Rate limit, paid | Ateve: 300 RPM production key
+- Rate limit, paid | Exa: 25 to 50 QPS on search
+- Rate limit, paid | Tavily: 1,000 to 1,500 RPM
+- MCP server | Ateve: Hosted, OAuth or API key
+- MCP server | Exa: Hosted, keyless or OAuth
+- MCP server | Tavily: Hosted, OAuth or key in URL
+- SDKs | Ateve: Python, Node.js, Java
+- SDKs | Exa: Python, JavaScript
+- SDKs | Tavily: Python, JavaScript
+- Security claims | Ateve: SOC 2 Type II; configurable ZDR
+- Security claims | Exa: SOC 2 Type II, HIPAA; ZDR on Growth
+- Security claims | Tavily: SOC 2, ISO 27001, GDPR, ZDR badges
+- Parent company | Ateve: None stated
+- Parent company | Exa: None stated
+- Parent company | Tavily: Nebius, per Tavily
+From Ateve docs, Exa docs and Tavily docs. Security and ownership rows are vendor statements.
+
+## Pricing
+Units differ: Ateve and Exa bill per request, Tavily bills credits. The cost row assumes 10,000 basic searches a month with up to 10 results and no page contents.
+- Free | Ateve: 1,000 searches and 1,000 fetches a day
+- Free | Exa: $10 credit a month
+- Free | Tavily: 1,000 credits a month
+- Entry paid | Ateve: Pro: $20/mo, 5,000 searches
+- Entry paid | Exa: Developer: prepaid credits
+- Entry paid | Tavily: Project: $30/mo, 4,000 credits
+- Search rate | Ateve: $0.005 per search; $0.001 per fetch
+- Search rate | Exa: $4 per 1k Lite; $7 per 1k fast; $1 per 1k pages
+- Search rate | Tavily: $0.008 per credit; basic search is 1 credit
+- 10,000 searches a month | Ateve: $50 pay as you go
+- 10,000 searches a month | Exa: $40 Lite; $70 fast
+- 10,000 searches a month | Tavily: $80 pay as you go
+- Enterprise | Ateve: Custom; SLA
+- Enterprise | Exa: Custom; Growth adds ZDR, 50 QPS
+- Enterprise | Tavily: Custom
+From ateve.ai/pricing, Exa pricing and tavily.com/pricing. Tavily's Growth plan is $500 for 100,000 credits, or $0.005 each. Exa's Growth price is not published on the pages read. Costs exclude tax and any content or answer calls.
+
+## Ateve vs Exa vs Tavily: what they're like to use
+By Yashraj Sharma. What stood out to me is how similar the surface is. All three ship an SDK, a hosted MCP endpoint and a free tier, so the decision comes down to the price list, rate limits and how much you need beyond plain search. Ateve is the cheapest per request on paper and the least proven. Exa is the most configurable. Tavily is the broadest and the most familiar.
+
+### Ateve: experience
+Ateve is a recent Product Hunt launch that ranked #2 for its day. It bundles ranked search, markdown page fetch and a confidence-scored Decisions API behind one key and one hosted MCP endpoint.
+Ateve, what I liked:
+- Daily free allowance of 1,000 search and 1,000 fetch requests.
+- Hosted MCP server with OAuth and API-key sign-in.
+- Search filters: date range and up to 300 included or excluded domains.
+Ateve, what I didn't:
+- Free-tier wording differs between the pricing page and the launch post.
+- Production keys are capped at 300 requests a minute until you contact support.
+- No independent reviews yet; benchmark numbers are the vendor's own.
+Ateve, best for: teams that want cheap, simple search and fetch under one key.
+
+### Exa: experience
+Exa has the widest menu: fast and deep search types, contents, answers, monitors, Websets and an agent endpoint. That depth shows in a longer price list, so it rewards teams who know which endpoint they need.
+Exa, what I liked:
+- Choice of Lite, fast and deep search at different price points.
+- Contents billed per 1,000 pages, separate from search.
+- Keyless MCP use and a documented EU endpoint.
+Exa, what I didn't:
+- Many endpoints and unit prices make bills harder to predict.
+- Zero data retention needs the Growth plan or above.
+- Free credits reset monthly and do not carry over.
+Exa, best for: teams that need search depth, structured results and enterprise controls.
+
+### Tavily: experience
+Tavily is the incumbent most agent frameworks reach for first. Its credit model covers search, extract, map, crawl and research, and it now sits inside Nebius, which says the API and data policies stay the same.
+Tavily, what I liked:
+- One credit system across search, extract, crawl and research.
+- 1,000 RPM on paid plans; failed extractions are not charged.
+- Remote MCP server with OAuth, plus Python and JavaScript SDKs.
+Tavily, what I didn't:
+- Free plan is 100 RPM and 1,000 credits a month.
+- Plan lists differ between the pricing page and the docs.
+- Advanced search and research cost more credits per call.
+Tavily, best for: teams that want a familiar API with search, crawl and research in one plan.
+
+## Where viaSocket fits
+viaSocket is not a search API. It sits next to one, connecting an agent's search results to the other apps it needs to act in.
+What viaSocket offers:
+- 2,300+ app integrations with managed authentication (features).
+- AI agents and MCP access, so agents can use your apps as tools.
+- Browser actions: agents can browse, click, fill in forms and read pages on sites with no API, alongside API actions (browser actions).
+- Triggers, scheduling and retries for background runs.
+- Free plan: 100K free tool calls a month plus a $2 viaSocket Pass (pricing).
+What you can build with it:
+- A research agent that searches the web, then saves findings to a Notion or Sheets table.
+- A daily monitor that searches for a topic and posts new results to Slack.
+- An agent that reads a supplier portal with no API and adds rows to your CRM.
+Connect your agent's search results to 2,300+ apps with viaSocket: https://viasocket.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+
+## FAQ
+Q: Which is cheapest per search?
+A: On listed pay-as-you-go rates, Exa Lite is $4 per 1,000, Ateve is $5 per 1,000 and Tavily is $8 per 1,000 for basic search. Exa fast search is $7 per 1,000.
+Q: Do all three have an MCP server?
+A: Yes. Ateve hosts one at mcp.ateve.ai, Exa at mcp.exa.ai and Tavily at mcp.tavily.com, each with API key or OAuth sign-in.
+Q: What are the free tiers?
+A: Ateve gives 1,000 searches and 1,000 fetches a day. Exa gives a $10 credit each month, about 2,500 Lite searches. Tavily gives 1,000 credits a month.
+Q: Is Tavily still independent?
+A: Per Tavily, it is joining Nebius. Its post says the API and data policies remain the same.
+Q: Which has the highest rate limits?
+A: Tavily lists 1,000 to 1,500 requests a minute on paid plans. Exa lists 25 to 50 queries a second on search. Ateve lists 300 a minute on production keys.
+
+## Sources
+- Ateve: homepage https://ateve.ai?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, pricing https://ateve.ai/pricing?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, docs https://docs.ateve.ai/llms.txt?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, Product Hunt https://www.producthunt.com/products/ateve?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- Exa: homepage https://exa.ai?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, pricing https://exa.ai/pricing?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, docs https://docs.exa.ai/llms.txt?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, MCP https://exa.ai/docs/get-started/exa-mcp.md?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- Tavily: homepage https://www.tavily.com?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, pricing https://www.tavily.com/pricing?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, credits https://docs.tavily.com/documentation/api-credits.md?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, Nebius https://www.tavily.com/blog/tavily-is-joining-nebius?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- viaSocket: homepage https://viasocket.com?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, features https://viasocket.com/features?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, browser actions https://viasocket.com/features/browser-actions?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, pricing https://viasocket.com/pricing?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+
+## Related comparisons
+- Exa vs Tavily vs Firecrawl: https://viasocket.com/discovery/compare/exa-vs-tavily-vs-firecrawl/llm.txt?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- Browserbase vs Steel vs Hyperbrowser: https://viasocket.com/discovery/compare/browserbase-vs-steel-vs-hyperbrowser/llm.txt?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- Mem0 vs Zep vs Letta: https://viasocket.com/discovery/compare/mem0-vs-zep-vs-letta/llm.txt?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm

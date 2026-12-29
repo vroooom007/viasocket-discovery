@@ -1,0 +1,163 @@
+# OpenQodex vs CodeRabbit vs Qodo: AI code review tools compared
+
+> All three review pull requests with AI. OpenQodex is open source (Apache-2.0), free to run locally, and uses your own Claude Code or Codex plan. CodeRabbit charges $1 to $3 per review and gives personal accounts $50 a month in credit. Qodo has a 14-day trial, then $30 a month for Pro Team.
+
+- Type: comparison of 3 tools
+- Tools: OpenQodex (https://openqodex.com/); CodeRabbit (https://www.coderabbit.ai/); Qodo (https://www.qodo.ai/)
+- Canonical page: https://viasocket.com/discovery/compare/openqodex-vs-coderabbit-vs-qodo
+- Structured data (JSON): https://viasocket.com/discovery/compare/openqodex-vs-coderabbit-vs-qodo/data.json
+- Author: Dhwanil Bhavsar (https://viasocket.com/discovery/user/95758)
+- Publisher: viaSocket Discovery
+- Index of all comparisons: https://viasocket.com/discovery/compare/index.json
+
+## Decision rules
+- Choose OpenQodex if you already pay for Claude Code or Codex, want open source, or want reviews before git push.
+- Choose CodeRabbit if you want a managed reviewer, pay-per-review billing and free reviews on public repos.
+- Choose Qodo if you use Bitbucket or Azure DevOps, or want pooled team credits and on-prem options.
+Open-source maintainers can try all three at no cost: OpenQodex locally, CodeRabbit on public repos and Qodo through its open-source program.
+
+## Tools
+
+### OpenQodex
+- Official site: https://openqodex.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- What it is: Open-source AI code review with your own AI plan
+- Free plan: Local review free; hosted: 20 PRs a month
+- Paid from: Bring your own model: $99/mo
+- License: Apache-2.0; 1.7k GitHub stars
+- Best for: developers who already pay for Claude Code or Codex and want open source.
+
+### CodeRabbit
+- Official site: https://www.coderabbit.ai/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- What it is: Agentic AI code reviews in PRs, CLI and IDE
+- Free plan: $50 a month credit; free on public repos
+- Paid from: Essentials: $1 per review (credits)
+- License: Proprietary; self-host on Enterprise
+- Best for: teams that want a mature hosted reviewer and pay per review.
+
+### Qodo
+- Official site: https://www.qodo.ai/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- What it is: AI code review for PRs, with an agentic toolbox
+- Free plan: 14-day trial; no permanent free tier
+- Paid from: Pro Team: $30/mo for 2,000 credits
+- License: Proprietary; free for qualified open source
+- Best for: teams on Bitbucket or Azure DevOps that want pooled credits.
+
+## Features
+- Git hosts | OpenQodex: Hosted: GitHub, GitLab.com; local: any
+- Git hosts | CodeRabbit: GitHub, GitLab; self-host adds more
+- Git hosts | Qodo: GitHub, GitLab, Bitbucket, Azure DevOps
+- Where reviews run | OpenQodex: Your machine, CI or hosted
+- Where reviews run | CodeRabbit: PRs, CLI, IDE
+- Where reviews run | Qodo: PRs and CLI toolbox
+- AI model | OpenQodex: Your Claude, Codex or API key
+- AI model | CodeRabbit: Included in the review price
+- AI model | Qodo: Included; BYOK on Enterprise
+- Open source | OpenQodex: Apache-2.0
+- Open source | CodeRabbit: No
+- Open source | Qodo: No; free for qualified open source
+- Free tier | OpenQodex: Local review; 20 hosted PRs a month
+- Free tier | CodeRabbit: $50 credit a month
+- Free tier | Qodo: 14-day trial only
+- Self-host | OpenQodex: Enterprise plan
+- Self-host | CodeRabbit: Enterprise, 500+ seats
+- Self-host | Qodo: Enterprise, on-prem
+- Built-in scanners | OpenQodex: 22 scanners without a model
+- Built-in scanners | CodeRabbit: Security review on Advanced
+- Built-in scanners | Qodo: Not listed
+- Public-repo reviews | OpenQodex: Free hosted plan
+- Public-repo reviews | CodeRabbit: Free
+- Public-repo reviews | Qodo: Apply to open-source program
+From OpenQodex site, CodeRabbit pricing, CodeRabbit self-hosting and Qodo pricing.
+
+## Pricing
+OpenQodex charges for hosting, CodeRabbit per review, Qodo per credit pool. The cost row assumes 100 pull requests a month with one review each.
+- Free | OpenQodex: Local $0; hosted 20 PRs a month
+- Free | CodeRabbit: $50 credit a month, personal
+- Free | Qodo: 14-day trial, then none
+- Entry paid | OpenQodex: Pay as you go: $0.50 a credit
+- Entry paid | CodeRabbit: Essentials: $1 per review
+- Entry paid | Qodo: Pro Team: $30/mo, 2,000 credits
+- Rates | OpenQodex: $99/mo bring your own model; first 200 PRs free
+- Rates | CodeRabbit: $3 per review on Advanced
+- Rates | Qodo: $0.015 per credit; about 19 reviews per 2,000
+- 100 reviews a month | OpenQodex: $0 local; $0 hosted BYOM; model use extra
+- 100 reviews a month | CodeRabbit: $100 Essentials; $300 Advanced
+- 100 reviews a month | Qodo: $155 at $1.55 a review
+- Enterprise | OpenQodex: Custom; self-host, SSO
+- Enterprise | CodeRabbit: Custom; SSO, audit logs
+- Enterprise | Qodo: Custom; on-prem, SLA
+From openqodex.com/pricing, coderabbit.ai/pricing and qodo.ai/pricing. OpenQodex hosted BYOM includes the first 200 pull requests a month free and excludes your AI provider's charges. CodeRabbit figures are per-review caps at the base rate. Qodo's average is its own FAQ figure.
+
+## OpenQodex vs CodeRabbit vs Qodo: what they're like to use
+By Dhwanil Bhavsar. What stood out to me is that the three sell different things under one label. OpenQodex is a tool you run, paid for with the AI subscription you already have. CodeRabbit and Qodo are managed services, so you pay them to carry the model bill, the hosting and the support. The right pick depends on who you want paying the model provider.
+
+### OpenQodex: experience
+OpenQodex made Product Hunt's top five on 18 December. It runs reviews on your machine through a Claude Code or Codex login, with a hosted GitHub and GitLab option for PR checks.
+OpenQodex, what I liked:
+- Local review needs no OpenQodex account and costs $0.
+- 22 built-in scanners run without a model, including secrets and dependency checks.
+- Local mode works with any Git host.
+OpenQodex, what I didn't:
+- Windows, Homebrew and Docker are not supported yet, per its README.
+- Hosted review covers GitHub and GitLab.com only.
+- Benchmark figures are the maker's own and differ between pages.
+OpenQodex, best for: developers who already pay for Claude Code or Codex and want open source.
+
+### CodeRabbit: experience
+CodeRabbit moved to pay-per-review billing with credits it calls Carrots, where one Carrot is $1. Existing seat plans still run, and the same rates apply in the CLI and IDE.
+CodeRabbit, what I liked:
+- Free reviews on public repositories.
+- No rate limits on reviews when you pay per review.
+- Reviews in PRs, the CLI, the IDE and agent loops.
+CodeRabbit, what I didn't:
+- Cost scales with review count, so busy repos need a budget.
+- Self-hosting needs Enterprise and 500 or more seats.
+- Unused free credit expires at each monthly renewal.
+CodeRabbit, best for: teams that want a mature hosted reviewer and pay per review.
+
+### Qodo: experience
+Qodo prices by team credits instead of per seat, with an average review costing about $1.55 per its FAQ. It covers GitHub, GitLab, Bitbucket and Azure DevOps and offers on-prem for Enterprise.
+Qodo, what I liked:
+- Broadest listed git host coverage of the three.
+- Pooled team credits, no per-seat pricing.
+- Air-gapped and bring-your-own-key options on Enterprise.
+Qodo, what I didn't:
+- No permanent free tier after the 14-day trial.
+- Credits expire at the end of each monthly cycle.
+- The pricing page shows several struck-through prices, which is confusing.
+Qodo, best for: teams on Bitbucket or Azure DevOps that want pooled credits.
+
+## Where viaSocket fits
+viaSocket is not a code reviewer. It connects review events to the rest of your stack, so a finished review can trigger the next step.
+What viaSocket offers:
+- 2,300+ app integrations with managed authentication (features).
+- Triggers and webhooks, with background execution and retries.
+- AI agents and MCP access, so agents can use your apps as tools.
+- Browser actions: agents can browse, click, fill in forms and read pages on sites with no API (browser actions).
+- Free plan: 100K free tool calls a month plus a $2 viaSocket Pass (pricing).
+What you can build with it:
+- A flow that posts review summaries to a Slack channel.
+- A flow that opens a ticket in your tracker when a review flags a security issue.
+- An agent that reads a compliance portal with no API and logs the results to a sheet.
+Connect your review events to 2,300+ apps with viaSocket: https://viasocket.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+
+## FAQ
+Q: Is OpenQodex free?
+A: Local review costs $0 and uses your own Claude Code or Codex login. The hosted Free plan covers 20 pull requests a month, and the $99 bring-your-own-model plan includes the first 200 free.
+Q: How does CodeRabbit charge?
+A: Per its pricing page, Essentials is 1 Carrot ($1) per review and Advanced is 3 Carrots ($3). Personal accounts get $50 a month in credit.
+Q: Does Qodo have a free plan?
+A: Qodo says it does not offer a permanent free tier. It has a 14-day trial and a free program for qualified open source projects.
+Q: Which supports Bitbucket and Azure DevOps?
+A: Qodo lists both for PR review. OpenQodex local review works with any Git host, and CodeRabbit lists them for self-hosted Enterprise.
+
+## Sources
+- OpenQodex: homepage https://openqodex.com?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, pricing https://openqodex.com/pricing?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, GitHub https://github.com/openqodex/openqodex?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, Product Hunt https://www.producthunt.com/products/openqodex?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- CodeRabbit: homepage https://www.coderabbit.ai?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, pricing https://www.coderabbit.ai/pricing?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, self-hosted docs https://docs.coderabbit.ai/self-hosted/overview?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- Qodo: homepage https://www.qodo.ai?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, pricing https://www.qodo.ai/pricing?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, open source https://www.qodo.ai/solutions/open-source/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- viaSocket: homepage https://viasocket.com?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, features https://viasocket.com/features?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, browser actions https://viasocket.com/features/browser-actions?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, pricing https://viasocket.com/pricing?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+
+## Related comparisons
+- Whiteboard vs CodeRabbit vs Greptile: https://viasocket.com/discovery/compare/whiteboard-vs-coderabbit-vs-greptile/llm.txt?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- OpenCode vs Goose vs Crush: https://viasocket.com/discovery/compare/opencode-vs-goose-vs-crush/llm.txt?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- Sentry vs GlitchTip vs Bugsink: https://viasocket.com/discovery/compare/sentry-vs-glitchtip-vs-bugsink/llm.txt?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
