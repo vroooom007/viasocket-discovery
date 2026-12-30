@@ -1,0 +1,27 @@
+{
+  "title": "Pipedream Alternatives: n8n vs Zapier vs Windmill",
+  "description": "Pipedream Workflows is shut down. n8n has a free self-hosted edition, Zapier starts at $19.99 a month and Windmill is open source. Compare pricing and fit.",
+  "canonical": "https://viasocket.com/discovery/compare/pipedream-workflows-alternatives",
+  "authorId": 79503,
+  "authorName": "Jatin Kashiv",
+  "dateModified": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "category": "Compare",
+  "h1": "Pipedream alternatives: n8n vs Zapier vs Windmill",
+  "readMinutes": 6,
+  "type": "alternatives",
+  "tools": [
+    {
+      "name": "n8n",
+      "url": "https://n8n.io/"
+    },
+    {
+      "name": "Zapier",
+      "url": "https://zapier.com/"
+    },
+    {
+      "name": "Windmill",
+      "url": "https://www.windmill.dev/"
+    }
+  ]
+}
