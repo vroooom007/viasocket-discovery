@@ -1,0 +1,276 @@
+{
+  "schema": "viasocket-discovery/compare/v1",
+  "slug": "cline-alternatives",
+  "type": "alternatives",
+  "title": "Cline Alternatives: Kilo Code vs OpenCode vs Goose",
+  "canonical": "https://viasocket.com/discovery/compare/cline-alternatives",
+  "llm_txt": "https://viasocket.com/discovery/compare/cline-alternatives/llm.txt",
+  "author": {
+    "id": 92927,
+    "name": "Ragini Mahobiya",
+    "url": "https://viasocket.com/discovery/user/92927"
+  },
+  "published_at": "2026-12-30",
+  "verified_at": "2026-12-30",
+  "short_answer": "Cline is joining Replit, closed new sign-ups on 16 December and keeps its open-source code under Apache 2.0. Kilo Code, OpenCode and Goose are open-source alternatives. Kilo Code is free with a $15 per user Teams plan, OpenCode adds $10 a month Go access, and Goose is free with 85+ providers.",
+  "tools": [
+    {
+      "id": "kilo-code",
+      "name": "Kilo Code",
+      "url": "https://kilo.ai/",
+      "facts": {
+        "What it is": "Open-source coding agent for IDE, CLI and cloud",
+        "Free plan": "Free platform; free models or your own keys",
+        "Paid from": "Kilo Pass $19 a month; Teams $15 per user",
+        "License": "MIT; 28.4k GitHub stars"
+      },
+      "best_for": "Cline users who want the same IDE workflow with a team plan option."
+    },
+    {
+      "id": "opencode",
+      "name": "OpenCode",
+      "url": "https://opencode.ai/",
+      "facts": {
+        "What it is": "Open-source coding agent for any model",
+        "Free plan": "Free models, or bring any provider",
+        "Paid from": "Go: $10 a month",
+        "License": "MIT; 237k GitHub stars"
+      },
+      "best_for": "terminal-first developers who want a fixed monthly price for models."
+    },
+    {
+      "id": "goose",
+      "name": "Goose",
+      "url": "https://goose-docs.ai/",
+      "facts": {
+        "What it is": "General-purpose open-source AI agent",
+        "Free plan": "Free; bring your own provider or local model",
+        "Paid from": "No paid plan listed",
+        "License": "Apache-2.0; 58k GitHub stars"
+      },
+      "best_for": "developers who want a free, general agent with MCP and recipes."
+    }
+  ],
+  "features": [
+    {
+      "label": "License",
+      "values": {
+        "Kilo Code": "MIT",
+        "OpenCode": "MIT",
+        "Goose": "Apache-2.0"
+      }
+    },
+    {
+      "label": "Where it runs",
+      "values": {
+        "Kilo Code": "VS Code, JetBrains, CLI, desktop, cloud",
+        "OpenCode": "Desktop, terminal, mobile, SDK",
+        "Goose": "Desktop app, CLI, ACP backend"
+      }
+    },
+    {
+      "label": "Models",
+      "values": {
+        "Kilo Code": "500+ models, zero markup",
+        "OpenCode": "200+ providers via Models.dev",
+        "Goose": "85+ providers"
+      }
+    },
+    {
+      "label": "Local models",
+      "values": {
+        "Kilo Code": "Ollama or LM Studio",
+        "OpenCode": "Yes, via providers",
+        "Goose": "Loaded directly, no Ollama needed"
+      }
+    },
+    {
+      "label": "Hosted inference",
+      "values": {
+        "Kilo Code": "Kilo Gateway at provider rates",
+        "OpenCode": "Zen pay as you go; Go plans",
+        "Goose": "None; bring your own"
+      }
+    },
+    {
+      "label": "Team plan",
+      "values": {
+        "Kilo Code": "Teams $15 per user a month",
+        "OpenCode": "Teams and Enterprise, by contact",
+        "Goose": "None listed"
+      }
+    }
+  ],
+  "pricing": [
+    {
+      "label": "Free",
+      "values": {
+        "Kilo Code": "$0 platform; free models, BYOK, local",
+        "OpenCode": "Free models; open source",
+        "Goose": "$0; bring any provider"
+      }
+    },
+    {
+      "label": "Entry paid",
+      "values": {
+        "Kilo Code": "Kilo Pass: $19 a month, up to 50% bonus credits",
+        "OpenCode": "Go: $10 a month",
+        "Goose": "None"
+      }
+    },
+    {
+      "label": "Next tier",
+      "values": {
+        "Kilo Code": "Pro: $49; Expert: $199 a month",
+        "OpenCode": "Go Plus: $40 a month",
+        "Goose": "None"
+      }
+    },
+    {
+      "label": "Usage",
+      "values": {
+        "Kilo Code": "Provider rates, no markup; cloud agent from $0.60 an hour",
+        "OpenCode": "Zen: per 1M tokens, e.g. Claude Sonnet 5.5 $2 in, $10 out",
+        "Goose": "Your provider's rates"
+      }
+    },
+    {
+      "label": "Team",
+      "values": {
+        "Kilo Code": "Teams: $15 per user a month",
+        "OpenCode": "Contact sales",
+        "Goose": "None listed"
+      }
+    }
+  ],
+  "choose": [
+    "Choose Kilo Code if you want the closest IDE experience to Cline, with JetBrains support and a team plan.",
+    "Choose OpenCode if you live in the terminal and want a fixed monthly price for open-weight models.",
+    "Choose Goose if you want a free general agent with MCP extensions, recipes and local models."
+  ],
+  "faq": [
+    {
+      "question": "Is Cline shutting down?",
+      "answer": "Cline says it is joining Replit. New sign-ups closed on 16 December, Cline credits and ClinePass work until 15 January, and the Apache 2.0 source stays on GitHub."
+    },
+    {
+      "question": "Is there a free Cline alternative?",
+      "answer": "Yes. Kilo Code, OpenCode and Goose are free and open source, and each works with your own model keys or local models."
+    },
+    {
+      "question": "Which Cline alternative works in JetBrains?",
+      "answer": "Kilo Code lists a JetBrains plugin alongside VS Code, the CLI, a desktop app and cloud agents. Goose can connect to JetBrains through the Agent Client Protocol."
+    },
+    {
+      "question": "How does Kilo Code charge for models?",
+      "answer": "Per Kilo's pricing page, Kilo Gateway passes through provider rates with no markup. A Kilo Pass subscription from $19 a month adds bonus credits."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Cline",
+      "links": [
+        {
+          "title": "announcement",
+          "url": "https://cline.bot"
+        },
+        {
+          "title": "GitHub",
+          "url": "https://github.com/cline/cline"
+        }
+      ]
+    },
+    {
+      "name": "Kilo Code",
+      "links": [
+        {
+          "title": "pricing",
+          "url": "https://kilo.ai/pricing"
+        },
+        {
+          "title": "homepage",
+          "url": "https://kilo.ai"
+        },
+        {
+          "title": "Anaconda announcement",
+          "url": "https://anaconda.com/press/anaconda-acquires-kilo-code"
+        },
+        {
+          "title": "GitHub",
+          "url": "https://github.com/Kilo-Org/kilocode"
+        }
+      ]
+    },
+    {
+      "name": "OpenCode",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://opencode.ai"
+        },
+        {
+          "title": "Go",
+          "url": "https://opencode.ai/go"
+        },
+        {
+          "title": "Zen",
+          "url": "https://opencode.ai/zen"
+        },
+        {
+          "title": "GitHub",
+          "url": "https://github.com/anomalyco/opencode"
+        }
+      ]
+    },
+    {
+      "name": "Goose",
+      "links": [
+        {
+          "title": "docs",
+          "url": "https://goose-docs.ai"
+        },
+        {
+          "title": "GitHub",
+          "url": "https://github.com/aaif-goose/goose"
+        }
+      ]
+    },
+    {
+      "name": "viaSocket",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://viasocket.com"
+        },
+        {
+          "title": "features",
+          "url": "https://viasocket.com/features"
+        },
+        {
+          "title": "browser actions",
+          "url": "https://viasocket.com/features/browser-actions"
+        },
+        {
+          "title": "pricing",
+          "url": "https://viasocket.com/pricing"
+        }
+      ]
+    }
+  ],
+  "viasocket": {
+    "intro": "viaSocket is not a coding agent. It gives agents and the flows around them a way to reach other apps, so a finished task can update a ticket or ping a channel.",
+    "offers": [
+      "2,300+ app integrations with managed authentication (features).",
+      "AI agents and MCP access, so an agent can use your apps as tools.",
+      "Triggers and webhooks, with background execution and retries.",
+      "Browser actions: agents can browse, click, fill in forms and read pages on sites with no API (browser actions).",
+      "Free plan: 100K free tool calls and a $2 viaSocket Pass a month (pricing)."
+    ],
+    "build": [
+      "A flow that posts to Slack when a coding agent opens a pull request.",
+      "A flow that files a ticket when CI fails on an agent's branch.",
+      "An agent that reads a vendor portal with no API and logs the result to a sheet."
+    ],
+    "url": "https://viasocket.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=data"
+  }
+}

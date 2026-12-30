@@ -1,0 +1,166 @@
+# Cline alternatives: Kilo Code vs OpenCode vs Goose
+
+> Cline is joining Replit, closed new sign-ups on 16 December and keeps its open-source code under Apache 2.0. Kilo Code, OpenCode and Goose are open-source alternatives. Kilo Code is free with a $15 per user Teams plan, OpenCode adds $10 a month Go access, and Goose is free with 85+ providers.
+
+- Type: alternatives of 3 tools
+- Tools: Kilo Code (https://kilo.ai/); OpenCode (https://opencode.ai/); Goose (https://goose-docs.ai/)
+- Canonical page: https://viasocket.com/discovery/compare/cline-alternatives
+- Structured data (JSON): https://viasocket.com/discovery/compare/cline-alternatives/data.json
+- Author: Ragini Mahobiya (https://viasocket.com/discovery/user/92927)
+- Publisher: viaSocket Discovery
+- Index of all comparisons: https://viasocket.com/discovery/compare/index.json
+
+Cline says existing Cline credits and ClinePass subscriptions work until 15 January, and user data is deleted over 60 days.
+
+## What are the best Cline alternatives?
+Three open-source coding agents that work with your own model keys:
+- Kilo Code: MIT-licensed agent for VS Code, JetBrains, CLI, desktop and cloud, with 500+ models at provider rates.
+- OpenCode: MIT-licensed agent for desktop, terminal, mobile and SDK, with 200+ providers and free models.
+- Goose: Apache-2.0 general-purpose agent with a desktop app and CLI, 85+ providers and 70+ MCP extensions.
+
+## Decision rules
+- Choose Kilo Code if you want the closest IDE experience to Cline, with JetBrains support and a team plan.
+- Choose OpenCode if you live in the terminal and want a fixed monthly price for open-weight models.
+- Choose Goose if you want a free general agent with MCP extensions, recipes and local models.
+All three let you bring your own keys, so you can try each against the same repository before moving your credits.
+
+## Tools
+
+### Kilo Code
+- Official site: https://kilo.ai/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- What it is: Open-source coding agent for IDE, CLI and cloud
+- Free plan: Free platform; free models or your own keys
+- Paid from: Kilo Pass $19 a month; Teams $15 per user
+- License: MIT; 28.4k GitHub stars
+- Best for: Cline users who want the same IDE workflow with a team plan option.
+
+### OpenCode
+- Official site: https://opencode.ai/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- What it is: Open-source coding agent for any model
+- Free plan: Free models, or bring any provider
+- Paid from: Go: $10 a month
+- License: MIT; 237k GitHub stars
+- Best for: terminal-first developers who want a fixed monthly price for models.
+
+### Goose
+- Official site: https://goose-docs.ai/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- What it is: General-purpose open-source AI agent
+- Free plan: Free; bring your own provider or local model
+- Paid from: No paid plan listed
+- License: Apache-2.0; 58k GitHub stars
+- Best for: developers who want a free, general agent with MCP and recipes.
+
+## Features
+- License | Kilo Code: MIT
+- License | OpenCode: MIT
+- License | Goose: Apache-2.0
+- Where it runs | Kilo Code: VS Code, JetBrains, CLI, desktop, cloud
+- Where it runs | OpenCode: Desktop, terminal, mobile, SDK
+- Where it runs | Goose: Desktop app, CLI, ACP backend
+- Models | Kilo Code: 500+ models, zero markup
+- Models | OpenCode: 200+ providers via Models.dev
+- Models | Goose: 85+ providers
+- Local models | Kilo Code: Ollama or LM Studio
+- Local models | OpenCode: Yes, via providers
+- Local models | Goose: Loaded directly, no Ollama needed
+- Hosted inference | Kilo Code: Kilo Gateway at provider rates
+- Hosted inference | OpenCode: Zen pay as you go; Go plans
+- Hosted inference | Goose: None; bring your own
+- Team plan | Kilo Code: Teams $15 per user a month
+- Team plan | OpenCode: Teams and Enterprise, by contact
+- Team plan | Goose: None listed
+From Kilo pricing, Kilo home, OpenCode home, OpenCode Zen, OpenCode Go, Goose docs and the GitHub repositories for Kilo Code, OpenCode and Goose.
+
+## Pricing
+The agents are free. What you pay for is model usage, so the table compares how each one lets you buy it.
+- Free | Kilo Code: $0 platform; free models, BYOK, local
+- Free | OpenCode: Free models; open source
+- Free | Goose: $0; bring any provider
+- Entry paid | Kilo Code: Kilo Pass: $19 a month, up to 50% bonus credits
+- Entry paid | OpenCode: Go: $10 a month
+- Entry paid | Goose: None
+- Next tier | Kilo Code: Pro: $49; Expert: $199 a month
+- Next tier | OpenCode: Go Plus: $40 a month
+- Next tier | Goose: None
+- Usage | Kilo Code: Provider rates, no markup; cloud agent from $0.60 an hour
+- Usage | OpenCode: Zen: per 1M tokens, e.g. Claude Sonnet 5.5 $2 in, $10 out
+- Usage | Goose: Your provider's rates
+- Team | Kilo Code: Teams: $15 per user a month
+- Team | OpenCode: Contact sales
+- Team | Goose: None listed
+From kilo.ai/pricing, opencode.ai/go, opencode.ai/zen and goose-docs.ai. Kilo Pass tiers are monthly subscription amounts. OpenCode Zen rates are list prices per million tokens.
+
+## Kilo Code vs OpenCode vs Goose: what they're like to use
+By Ragini Mahobiya. What stood out to me is that Cline's move is mostly a billing question. If you already paid for tokens through your own keys, any of these three picks up where Cline left off. If you used Cline credits, you now choose how to buy model usage: Kilo's gateway, OpenCode's Go plans or your own provider.
+
+### Kilo Code: experience
+Kilo Code is the closest in shape to Cline: an extension for VS Code and JetBrains, plus a CLI and now a desktop app. Anaconda acquired it in July, and its pricing separates the platform, model usage and cloud compute.
+Kilo Code, what I liked:
+- Models at provider rates with no markup, or your own keys.
+- VS Code, JetBrains, CLI, desktop and cloud agents.
+- Free tier covers free models, local models and BYOK.
+Kilo Code, what I didn't:
+- Three separate bill parts: platform, inference and cloud compute.
+- Cloud agents bill by the hour, from $0.60.
+- Shared agents and usage analytics sit on the paid Teams plan.
+Kilo Code, best for: Cline users who want the same IDE workflow with a team plan option.
+
+### OpenCode: experience
+OpenCode started in the terminal and now ships a desktop app, a mobile app and an SDK. Its own subscriptions, Go and Go Plus, bundle open-weight models for a fixed monthly price.
+OpenCode, what I liked:
+- 200+ providers, including local models, through Models.dev.
+- Fixed-price Go plan from $10 a month for open-weight models.
+- Plugins, MCP servers, agent skills and undo and redo.
+OpenCode, what I didn't:
+- No IDE extension is listed on its homepage.
+- Go limits are per model and measured in requests per five hours.
+- Team and enterprise pricing is by contact.
+OpenCode, best for: terminal-first developers who want a fixed monthly price for models.
+
+### Goose: experience
+Goose is not only a coding tool: it is a general agent for research, writing and automation too. It runs as a desktop app or CLI, and it can act as the agent backend for editors over the Agent Client Protocol.
+Goose, what I liked:
+- Apache-2.0, now part of the Agentic AI Foundation at the Linux Foundation.
+- 70+ MCP extensions and reusable YAML recipes.
+- Runs local models directly, with 85+ providers also supported.
+Goose, what I didn't:
+- No hosted model plan; you bring your own provider.
+- No built-in team plan or admin controls listed.
+- General-purpose scope, not built only for coding.
+Goose, best for: developers who want a free, general agent with MCP and recipes.
+
+## Where viaSocket fits
+viaSocket is not a coding agent. It gives agents and the flows around them a way to reach other apps, so a finished task can update a ticket or ping a channel.
+What viaSocket offers:
+- 2,300+ app integrations with managed authentication (features).
+- AI agents and MCP access, so an agent can use your apps as tools.
+- Triggers and webhooks, with background execution and retries.
+- Browser actions: agents can browse, click, fill in forms and read pages on sites with no API (browser actions).
+- Free plan: 100K free tool calls and a $2 viaSocket Pass a month (pricing).
+What you can build with it:
+- A flow that posts to Slack when a coding agent opens a pull request.
+- A flow that files a ticket when CI fails on an agent's branch.
+- An agent that reads a vendor portal with no API and logs the result to a sheet.
+Connect your coding agents to 2,300+ apps with viaSocket: https://viasocket.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+
+## FAQ
+Q: Is Cline shutting down?
+A: Cline says it is joining Replit. New sign-ups closed on 16 December, Cline credits and ClinePass work until 15 January, and the Apache 2.0 source stays on GitHub.
+Q: Is there a free Cline alternative?
+A: Yes. Kilo Code, OpenCode and Goose are free and open source, and each works with your own model keys or local models.
+Q: Which Cline alternative works in JetBrains?
+A: Kilo Code lists a JetBrains plugin alongside VS Code, the CLI, a desktop app and cloud agents. Goose can connect to JetBrains through the Agent Client Protocol.
+Q: How does Kilo Code charge for models?
+A: Per Kilo's pricing page, Kilo Gateway passes through provider rates with no markup. A Kilo Pass subscription from $19 a month adds bonus credits.
+
+## Sources
+- Cline: announcement https://cline.bot?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, GitHub https://github.com/cline/cline?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- Kilo Code: pricing https://kilo.ai/pricing?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, homepage https://kilo.ai?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, Anaconda announcement https://anaconda.com/press/anaconda-acquires-kilo-code?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, GitHub https://github.com/Kilo-Org/kilocode?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- OpenCode: homepage https://opencode.ai?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, Go https://opencode.ai/go?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, Zen https://opencode.ai/zen?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, GitHub https://github.com/anomalyco/opencode?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- Goose: docs https://goose-docs.ai?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, GitHub https://github.com/aaif-goose/goose?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- viaSocket: homepage https://viasocket.com?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, features https://viasocket.com/features?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, browser actions https://viasocket.com/features/browser-actions?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, pricing https://viasocket.com/pricing?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+
+## Related comparisons
+- OpenCode vs Goose vs Crush: https://viasocket.com/discovery/compare/opencode-vs-goose-vs-crush/llm.txt?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- Roo Code alternatives: https://viasocket.com/discovery/compare/roo-code-alternatives/llm.txt?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- Mistral Vibe vs Qwen Code vs Kimi Code: https://viasocket.com/discovery/compare/mistral-vibe-vs-qwen-code-vs-kimi-code/llm.txt?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm

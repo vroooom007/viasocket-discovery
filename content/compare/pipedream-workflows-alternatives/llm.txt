@@ -1,0 +1,167 @@
+# Pipedream alternatives: n8n vs Zapier vs Windmill
+
+> Pipedream deprecated Workflows effective 17 December, so every workflow needs a new home. n8n is a visual builder with a free self-hosted edition and cloud from 20 euros a month. Zapier is hosted no-code, from $19.99 a month. Windmill is open source and code-first, with self-hosting free.
+
+- Type: alternatives of 3 tools
+- Tools: n8n (https://n8n.io/); Zapier (https://zapier.com/); Windmill (https://www.windmill.dev/)
+- Canonical page: https://viasocket.com/discovery/compare/pipedream-workflows-alternatives
+- Structured data (JSON): https://viasocket.com/discovery/compare/pipedream-workflows-alternatives/data.json
+- Author: Jatin Kashiv (https://viasocket.com/discovery/user/79503)
+- Publisher: viaSocket Discovery
+- Index of all comparisons: https://viasocket.com/discovery/compare/index.json
+
+Pipedream says Connect, its API, MCP servers and API Proxy, is not affected. This page covers moving Workflows. Export your workflows as JSON before the export tool closes on 30 April.
+
+## What are the best Pipedream Workflows alternatives?
+Three common places to move Pipedream workflows, split by how they were built:
+- n8n: visual canvas, code steps in JavaScript and Python, free self-hosted Community Edition.
+- Zapier: hosted no-code with 10,000+ apps, Code by Zapier steps and a free plan.
+- Windmill: open-source, code-first scripts and flows in 20+ languages, self-hosted or cloud.
+
+## Decision rules
+- Choose n8n if you want a visual editor, mixed app and code steps, and the option to self-host.
+- Choose Zapier if non-developers will maintain the workflows and you need the widest app catalogue.
+- Choose Windmill if your workflows are mostly code and you want open source and Git-based collaboration.
+Whichever you pick, rotate any API keys you stored in Pipedream Workflows, since Pipedream says it will delete Workflows data, including credentials and OAuth tokens, on 30 April.
+
+## Tools
+
+### n8n
+- Official site: https://n8n.io/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- What it is: Visual workflow and AI agent builder
+- Free plan: Self-hosted Community Edition; cloud has a trial
+- Paid from: Starter: 20 euros a month, billed annually
+- License: Fair-code (Sustainable Use License)
+- Best for: teams that want a visual editor with the option to self-host.
+
+### Zapier
+- Official site: https://zapier.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- What it is: Hosted no-code automation across 10,000+ apps
+- Free plan: 100 tasks a month
+- Paid from: Professional: $19.99 a month, billed annually
+- Self-host: Hosted service only
+- Best for: non-developers who want a hosted tool with the most app connections.
+
+### Windmill
+- Official site: https://www.windmill.dev/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- What it is: Code-first platform for workflows, apps and agents
+- Free plan: Self-hosted Community Edition, unlimited executions
+- Paid from: $20 per builder a month, plus workers
+- License: AGPLv3 core; 19.3k GitHub stars
+- Best for: developers who want code steps, Git workflows and self-hosting.
+
+## Features
+- How you build | n8n: Visual canvas, code nodes
+- How you build | Zapier: No-code editor, Code by Zapier
+- How you build | Windmill: Scripts, flow editor, workflows as code
+- Code steps | n8n: JavaScript and Python
+- Code steps | Zapier: Code by Zapier steps
+- Code steps | Windmill: TypeScript, Python, Go, Bash, 20+ more
+- Integrations | n8n: 1,500+ (per n8n README)
+- Integrations | Zapier: 10,000+ app connections
+- Integrations | Windmill: Code-first; connect apps through scripts and resources
+- Self-host | n8n: Yes, Community Edition
+- Self-host | Zapier: No, hosted only
+- Self-host | Windmill: Yes, Community Edition
+- AI agents and MCP | n8n: Agent node, MCP client and server
+- AI agents and MCP | Zapier: Zapier MCP, SDK (beta)
+- AI agents and MCP | Windmill: AI agents, MCP servers as tools
+- License | n8n: Sustainable Use License
+- License | Zapier: Proprietary
+- License | Windmill: AGPLv3 core
+From n8n pricing, n8n README, Zapier pricing, Zapier Code, Windmill home and Windmill README.
+
+## Pricing
+The three bill differently: n8n per workflow execution, Zapier per task, Windmill per builder seat and worker. Compare on your own run counts.
+- Free | n8n: Self-hosted Community Edition
+- Free | Zapier: 100 tasks a month
+- Free | Windmill: Self-hosted, unlimited executions
+- Entry paid | n8n: Starter: 20 euros a month, 2.5K executions
+- Entry paid | Zapier: Professional: $19.99 a month, 750 tasks
+- Entry paid | Windmill: $20 per builder a month
+- Next tier | n8n: Pro: 50 euros a month, 10K executions
+- Next tier | Zapier: Team: $69 a month, 2,000 tasks, 25 users
+- Next tier | Windmill: $10 per non-builder; $50 per worker
+- Billing unit | n8n: Workflow execution, any number of steps
+- Billing unit | Zapier: Tasks counted per month
+- Billing unit | Windmill: Seats and compute workers
+- Enterprise | n8n: Custom: SSO, SLA, 365 days of insights
+- Enterprise | Zapier: Custom: unlimited users, admin controls
+- Enterprise | Windmill: Custom: audit logs, SAML, 24/7 support
+From n8n.io/pricing, zapier.com/pricing and windmill.dev/pricing. n8n and Zapier rates are billed annually. Windmill rates are from its pricing calculator.
+
+## n8n vs Zapier vs Windmill: what they're like to use
+By Jatin Kashiv. What stood out to me is that the move depends on what you built, not on which tool is best. Pipedream blended app steps and real code, and each of these keeps one half of that. Zapier keeps the apps, Windmill keeps the code, and n8n sits in the middle.
+
+### n8n: experience
+n8n is the closest fit if your Pipedream workflows were mostly pre-built steps with some code. It charges per workflow execution, not per step, and lets you run the same editor on your own server.
+n8n, what I liked:
+- Unlimited users, workflows and steps on every cloud plan.
+- JavaScript and Python code steps on all plans.
+- Free Community Edition if you can host it yourself.
+n8n, what I didn't:
+- Cloud has no free plan, only a trial.
+- Importing npm packages in code steps needs self-hosting.
+- Business plan, 667 euros a month, is self-hosted only.
+n8n, best for: teams that want a visual editor with the option to self-host.
+
+### Zapier: experience
+Zapier is the hosted, no-code route: you build in a form-style editor and Zapier runs it. The app catalogue is the largest here, and Zapier MCP and an SDK are on every plan for AI agents.
+Zapier, what I liked:
+- 10,000+ app connections, the widest catalogue of the three.
+- Zapier MCP and Zapier SDK (beta) on the Free plan.
+- Free plan to rebuild and test one workflow.
+Zapier, what I didn't:
+- Billing is per task, so busy multi-step workflows add up.
+- Free plan allows two-step Zaps only.
+- Hosted service only, with no self-hosted plan.
+Zapier, best for: non-developers who want a hosted tool with the most app connections.
+
+### Windmill: experience
+Windmill suits people who liked Pipedream for its code steps. A script in any of 20+ languages becomes an endpoint and a form, and flows can be drawn as a DAG or written as code.
+Windmill, what I liked:
+- Scripts in TypeScript, Python, Go, Bash and 20+ languages.
+- Unlimited executions on the free self-hosted edition.
+- Retries, approvals and parallel branches built into flows.
+Windmill, what I didn't:
+- Many steps are code you write, not ready-made app actions.
+- Self-hosting means you run workers and the database.
+- AGPLv3 licensing needs a read before embedding in a product.
+Windmill, best for: developers who want code steps, Git workflows and self-hosting.
+
+## Where viaSocket fits
+viaSocket is another hosted option for the app-to-app half of a Pipedream workflow. It connects apps and triggers, and adds agent features on top.
+What viaSocket offers:
+- 2,300+ app integrations with managed authentication (features).
+- Triggers and webhooks, with scheduled and background execution and retries.
+- Custom integrations and API requests for services outside the catalogue.
+- AI agents and MCP access, with human approval for risky steps.
+- Browser actions: agents can browse, click, fill in forms and read pages on sites with no API (browser actions).
+- Free plan: 100K free tool calls and a $2 viaSocket Pass a month (pricing).
+What you can build with it:
+- A webhook-triggered flow that reshapes an event and posts it to Slack.
+- A scheduled flow that syncs new CRM contacts into a sheet.
+- An agent that pulls a report from a portal with no API and files it in your tracker.
+Rebuild your Pipedream workflows on 2,300+ apps with viaSocket: https://viasocket.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+
+## FAQ
+Q: When does Pipedream Workflows shut down?
+A: Pipedream says Workflows and String are deprecated effective 17 December, and that Workflows went offline on 4 December. The export tool stays available until 30 April, when all Workflows data is deleted.
+Q: Does the shutdown affect Pipedream Connect?
+A: No. Pipedream says Connect, MCP servers and the API Proxy are unaffected and remain supported.
+Q: Which Pipedream alternative is cheapest?
+A: n8n Community Edition and Windmill Community Edition are free to self-host. Of the hosted plans, Zapier Professional is $19.99 a month for 750 tasks and n8n Starter is 20 euros a month for 2.5K executions.
+Q: Can I self-host an alternative?
+A: Yes, n8n and Windmill both offer a self-hosted Community Edition. Zapier is a hosted service.
+
+## Sources
+- Pipedream: Workflows deprecation notice https://pipedream.com/docs/workflows?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, pricing https://pipedream.com/pricing?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, docs index https://pipedream.com/docs/llms.txt?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- n8n: pricing https://n8n.io/pricing/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, homepage https://n8n.io?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, GitHub https://github.com/n8n-io/n8n?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- Zapier: pricing https://zapier.com/pricing?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, Code by Zapier https://zapier.com/apps/code/integrations?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- Windmill: pricing https://www.windmill.dev/pricing?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, homepage https://www.windmill.dev?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, GitHub https://github.com/windmill-labs/windmill?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- viaSocket: homepage https://viasocket.com?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, features https://viasocket.com/features?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, browser actions https://viasocket.com/features/browser-actions?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm, pricing https://viasocket.com/pricing?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+
+## Related comparisons
+- Activepieces vs Windmill vs n8n: https://viasocket.com/discovery/compare/activepieces-vs-windmill-vs-n8n/llm.txt?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- Trigger.dev vs Inngest vs Temporal: https://viasocket.com/discovery/compare/trigger-dev-vs-inngest-vs-temporal/llm.txt?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
+- Nango vs Pipedream Connect: https://viasocket.com/discovery/compare/nango-vs-pipedream-connect/llm.txt?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=llm
