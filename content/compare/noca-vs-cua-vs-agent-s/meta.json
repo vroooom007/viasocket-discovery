@@ -1,0 +1,27 @@
+{
+  "title": "NOCA vs Cua vs Agent S: Computer-Use Toolkits",
+  "description": "NOCA, Cua and Agent S are open-source computer-use toolkits: NOCA a sandboxed research kit, Cua a driver and VM layer, Agent S an agent.",
+  "canonical": "https://viasocket.com/discovery/compare/noca-vs-cua-vs-agent-s",
+  "authorId": 22351,
+  "authorName": "Abhijeet Singh",
+  "publishedAt": "2026-12-31",
+  "dateModified": "2026-12-31",
+  "category": "Compare",
+  "h1": "NOCA vs Cua vs Agent S: which open-source computer-use toolkit to use",
+  "readMinutes": 6,
+  "type": "comparison",
+  "tools": [
+    {
+      "name": "NVIDIA NOCA",
+      "url": "https://github.com/NVIDIA/NOCA"
+    },
+    {
+      "name": "Cua",
+      "url": "https://github.com/trycua/cua"
+    },
+    {
+      "name": "Agent S",
+      "url": "https://github.com/simular-ai/Agent-S"
+    }
+  ]
+}

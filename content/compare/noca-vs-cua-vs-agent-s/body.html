@@ -1,0 +1,150 @@
+<p class="answer"><strong>Short answer:</strong> NOCA, Cua and Agent S are free, open-source toolkits for computer-use agents. NVIDIA NOCA (Apache 2.0) is a sandboxed research toolkit. Cua (MIT) is infrastructure: a desktop driver, sandbox SDK and macOS cloud. Agent S (Apache 2.0) is an agent with a desktop app and a hosted option. The key difference is which layer each gives you.</p>
+
+<h2 id="glance">At a glance</h2>
+<div class="glance">
+<div class="gc"><div class="hd"><img src="/discovery/compare-logos/noca.png" alt="NVIDIA NOCA logo" width="36" height="36"><b>NVIDIA NOCA</b></div>
+<div><div class="lab">What it is</div>Sandboxed research toolkit from NVIDIA Labs</div>
+<div><div class="lab">Free plan</div>Free; you pay your model provider</div>
+<div><div class="lab">Paid from</div>No paid tier</div>
+<div><div class="lab">License</div>Apache 2.0, 15,019 GitHub stars</div>
+<a class="btn" href="https://github.com/NVIDIA/NOCA?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=glance" rel="noopener">Visit NVIDIA NOCA</a></div>
+<div class="gc"><div class="hd"><img src="/discovery/compare-logos/cua.png" alt="Cua logo" width="36" height="36"><b>Cua</b></div>
+<div><div class="lab">What it is</div>Desktop driver, sandbox SDK and macOS cloud</div>
+<div><div class="lab">Free plan</div>Free; Spaces Free too</div>
+<div><div class="lab">Paid from</div>Spaces Pro $15 a month billed yearly</div>
+<div><div class="lab">License</div>MIT, 37,471 GitHub stars</div>
+<a class="btn" href="https://github.com/trycua/cua?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=glance" rel="noopener">Visit Cua</a></div>
+<div class="gc"><div class="hd"><img src="/discovery/compare-logos/agent-s.png" alt="Agent S logo" width="36" height="36"><b>Agent S</b></div>
+<div><div class="lab">What it is</div>Computer-use agent framework and desktop app from Simular</div>
+<div><div class="lab">Free plan</div>Free; Sai has a free tier</div>
+<div><div class="lab">Paid from</div>Sai pay as you go, $50 a month</div>
+<div><div class="lab">License</div>Apache 2.0, 13,387 GitHub stars</div>
+<a class="btn" href="https://github.com/simular-ai/Agent-S?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=glance" rel="noopener">Visit Agent S</a></div>
+</div>
+
+<h2 id="features">NVIDIA NOCA vs Cua vs Agent S features</h2>
+<div class="scroll"><table>
+<thead><tr><th>Feature</th><th><span><img src="/discovery/compare-logos/noca.png" alt="NVIDIA NOCA logo" width="36" height="36"> NVIDIA NOCA</span></th><th><span><img src="/discovery/compare-logos/cua.png" alt="Cua logo" width="36" height="36"> Cua</span></th><th><span><img src="/discovery/compare-logos/agent-s.png" alt="Agent S logo" width="36" height="36"> Agent S</span></th></tr></thead>
+<tbody>
+<tr><td>Type</td><td>Research toolkit: CLI, agent, target VMs</td><td>Infrastructure: driver, SDK, VMs, cloud</td><td>Agent framework, desktop app, hosted Sai</td></tr>
+<tr><td>Targets</td><td>Windows, Linux and macOS target machines</td><td>macOS, Windows, Linux X11 and Wayland</td><td>macOS, Windows, Linux</td></tr>
+<tr><td>Where it runs</td><td>Linux, Apple silicon Mac, or WSL2 host</td><td>Local, sandbox, own cloud, Cua Cloud</td><td>Your machine, Linux VM, cloud computer</td></tr>
+<tr><td>Models</td><td>OpenAI-compatible endpoints; none bundled</td><td>Bring your own agent and model</td><td>OpenAI, Anthropic, Gemini, vLLM, Ollama</td></tr>
+<tr><td>Sandboxing</td><td>OpenShell sandbox, approvals, credential router</td><td>gVisor sandboxes, VMs, bounded mode</td><td>Linux VM mode; local code off by default</td></tr>
+<tr><td>MCP</td><td>Agent connects servers; host approves calls</td><td>cua-driver mcp over stdio; remote MCP on Cloud</td><td>Sai API has an MCP server</td></tr>
+<tr><td>Benchmarks (vendor-reported)</td><td>Per NVIDIA: OSWorld 1.0 <b>88.1%</b>, Claude Opus 5.5</td><td>None published in its README</td><td>Per Simular: Agent S3 OSWorld <b>72.6%</b></td></tr>
+<tr><td>Setup effort</td><td>About six stages; Docker, model key</td><td>Install script; five-step quickstart</td><td>App download, or pip install gui-agents</td></tr>
+</tbody></table></div>
+<p class="src">From the three READMEs and docs listed under Sources. Benchmark figures are each vendor's own, on different benchmarks and models, so they do not compare directly.</p>
+
+<h2 id="pricing">NVIDIA NOCA vs Cua vs Agent S pricing</h2>
+<p>All three codebases are free. Your costs are model tokens and, optionally, a hosted computer from Cua or Simular.</p>
+<div class="scroll"><table>
+<thead><tr><th>Plan</th><th><span><img src="/discovery/compare-logos/noca.png" alt="NVIDIA NOCA logo" width="36" height="36"> NVIDIA NOCA</span></th><th><span><img src="/discovery/compare-logos/cua.png" alt="Cua logo" width="36" height="36"> Cua</span></th><th><span><img src="/discovery/compare-logos/agent-s.png" alt="Agent S logo" width="36" height="36"> Agent S</span></th></tr></thead>
+<tbody>
+<tr><td>Open-source price</td><td><b>$0</b>, Apache 2.0</td><td><b>$0</b>, MIT core</td><td><b>$0</b>, Apache 2.0</td></tr>
+<tr><td>Model cost</td><td>Your provider bills API calls</td><td>Bring your own model</td><td>Your provider, or included in Sai</td></tr>
+<tr><td>Entry paid plan</td><td>None</td><td>Spaces Pro <b>$15</b> a month yearly, <b>$18</b> monthly</td><td>Sai pay as you go <b>$50</b> a month</td></tr>
+<tr><td>Higher tier</td><td>None</td><td>Spaces Teams <b>$25</b> per seat a month yearly</td><td>Sai Unlimited <b>$500</b> a month</td></tr>
+<tr><td>Enterprise</td><td>None listed</td><td>Cua Cloud under agreement</td><td>Custom</td></tr>
+</tbody></table></div>
+<p class="src">From <a href="https://cua.ai/pricing?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=pricing" rel="nofollow noopener">Cua pricing</a> and <a href="https://www.simular.ai/pricing?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=pricing" rel="nofollow noopener">Simular pricing</a>. Spaces is Cua's bring-your-own-computer app; Cua Cloud lists no dollar prices. Sai is Simular's hosted agent.</p>
+
+<h2 id="experience">NOCA vs Cua vs Agent S: what they're like to use</h2>
+<p>They are not substitutes. NOCA is built to study agents, Cua to run them, and Agent S to be one.</p>
+
+<h3 style="display:flex;align-items:center;gap:12px"><img src="/discovery/compare-logos/noca.png" alt="NVIDIA NOCA logo" width="36" height="36">NVIDIA NOCA</h3>
+<p>NOCA reads like a lab bench, not a product. You set up a CLI, a sandbox and a target desktop, then inspect every action and approval.</p>
+<p><strong>What I liked</strong></p>
+<ul>
+<li>The agent sandbox is separate from the target machine.</li>
+<li>Every relayed MCP tool call needs approval from the host.</li>
+<li>Planner and executor roles can use different models.</li>
+</ul>
+<p><strong>What I didn't</strong></p>
+<ul>
+<li>Setup has about six stages, from Docker to a sandbox.</li>
+<li>Docs examples use Ubuntu 24.04 and NVIDIA's endpoint.</li>
+<li>It is labelled experimental and the latest release is v0.0.2.</li>
+</ul>
+<p><strong>Best for:</strong> researchers and security teams studying agents under sandbox policies and approvals.</p>
+
+<h3 style="display:flex;align-items:center;gap:12px"><img src="/discovery/compare-logos/cua.png" alt="Cua logo" width="36" height="36">Cua</h3>
+<p>Cua is a set of parts, not one agent. Use the Driver on your machine, the SDK for sandboxes and Cua Cloud for parallel Macs, then pair it with Claude Code, Codex or Cursor.</p>
+<p><strong>What I liked</strong></p>
+<ul>
+<li>Background input leaves your pointer alone, where the OS allows.</li>
+<li>The same MCP tool schema works locally and on Cua Cloud.</li>
+<li>The core covers macOS, Windows and Linux under MIT.</li>
+</ul>
+<p><strong>What I didn't</strong></p>
+<ul>
+<li>Background input has gaps on some Linux compositors.</li>
+<li>Cua Cloud prices are not published; access is by request.</li>
+<li>Several older packages are deprecated, so old tutorials may break.</li>
+</ul>
+<p><strong>Best for:</strong> teams that already have an agent and want a driver, sandboxes or dedicated macOS under it.</p>
+
+<h3 style="display:flex;align-items:center;gap:12px"><img src="/discovery/compare-logos/agent-s.png" alt="Agent S logo" width="36" height="36">Agent S</h3>
+<p>Agent S spans a research-grade agent library and a desktop app. The app can run in a Linux VM on your Mac with a local Ollama model.</p>
+<p><strong>What I liked</strong></p>
+<ul>
+<li>A fully private on-device mode, per Simular.</li>
+<li>Signed macOS and Windows installers, or pip install gui-agents.</li>
+<li>Many model providers, including vLLM for local models.</li>
+</ul>
+<p><strong>What I didn't</strong></p>
+<ul>
+<li>The library needs a separate grounding model such as UI-TARS-1.5-7B.</li>
+<li>The optional local code mode runs Python and Bash on your machine.</li>
+<li>The Windows desktop app is described as a development preview.</li>
+</ul>
+<p><strong>Best for:</strong> people who want a ready agent or desktop app, with a choice of models.</p>
+
+<h2 id="choose">Which to choose</h2>
+<ul>
+<li><b>Choose NVIDIA NOCA</b> if you study agent security and want sandboxes, approvals and recorded actions.</li>
+<li><b>Choose Cua</b> if you have your own agent and need a desktop driver, sandboxes or dedicated macOS.</li>
+<li><b>Choose Agent S</b> if you want a ready agent or desktop app, with a local-model option.</li>
+</ul>
+<p class="fit">If your agent only needs websites, a desktop toolkit is more than you need.</p>
+
+<h2 id="viasocket">Where viaSocket fits</h2>
+<p>NOCA, Cua and Agent S drive whole desktops. viaSocket covers a narrower job: agents that need a browser for sites with no API, mixed with app actions, so it can sit beside any of the three.</p>
+<p><strong>What viaSocket offers</strong></p>
+<ul>
+<li><b>Browser actions:</b> agents browse, click, fill in forms and read pages on sites with no API, using logins the AI never sees (<a href="https://viasocket.com/features/browser-actions?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=fits" rel="noopener">browser actions</a>).</li>
+<li><b>2,300+ app integrations</b> with managed authentication (<a href="https://viasocket.com/features?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=fits" rel="noopener">features</a>).</li>
+<li><b>MCP access,</b> so Claude, Cursor and other AI clients can call your apps as tools.</li>
+<li><b>Human approval, monitoring and replay</b> for each step an agent takes.</li>
+<li><b>Free plan:</b> 100,000 tasks and $2 in credits a month (<a href="https://viasocket.com/pricing?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=fits" rel="noopener">pricing</a>).</li>
+</ul>
+<p><strong>What you can build with it</strong></p>
+<ul>
+<li>An agent that pulls a report from a supplier portal with no API and saves it to a sheet.</li>
+<li>A research agent that reads web pages and posts a summary to Slack.</li>
+<li>A back-office agent that mixes a browser step with a CRM update.</li>
+</ul>
+<a class="btnp" href="https://viasocket.com/features/browser-actions?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=fits">Give your agent a browser and 2,300+ apps with viaSocket &rarr;</a>
+
+<h2 id="faq">FAQ</h2>
+<details><summary>What is the difference between NOCA, Cua and Agent S?</summary><p>NOCA is a sandboxed research toolkit with its own agent. Cua is infrastructure with no agent. Agent S is an agent framework with a desktop app.</p></details>
+<details><summary>Are NOCA, Cua and Agent S free?</summary><p>Yes. NOCA and Agent S are Apache 2.0, and Cua's core is MIT. You pay for model tokens and any hosted products.</p></details>
+<details><summary>Which of them supports MCP?</summary><p>Cua Driver is an MCP server over stdio. NOCA's agent connects MCP servers, with approval per call. Simular's Sai API offers one.</p></details>
+<details><summary>Do they run on Windows and Linux?</summary><p>Yes. All three cover macOS, Windows and Linux, though Agent S's Windows desktop app is a preview.</p></details>
+<details><summary>Can I compare their benchmark scores?</summary><p>Not directly. NVIDIA and Simular report their own results on different benchmarks and models, and Cua publishes none in its README.</p></details>
+
+<h2>Sources</h2>
+<ul class="srcs">
+<li>NVIDIA NOCA: <a href="https://github.com/NVIDIA/NOCA?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="nofollow noopener">GitHub</a>, <a href="https://nvidia-noca.docs.buildwithfern.com/noca/docs/overview?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="nofollow noopener">docs</a>, <a href="https://nvidia-noca.docs.buildwithfern.com/noca/docs/quickstart?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="nofollow noopener">quickstart</a>, <a href="https://github.com/NVIDIA/NOCA/blob/main/docs/mcp-support.md?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="nofollow noopener">MCP support</a></li>
+<li>Cua: <a href="https://github.com/trycua/cua?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="nofollow noopener">GitHub</a>, <a href="https://cua.ai/docs/cua-driver/quickstart?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="nofollow noopener">Cua Driver docs</a>, <a href="https://cua.ai/pricing?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="nofollow noopener">pricing</a></li>
+<li>Agent S: <a href="https://github.com/simular-ai/Agent-S?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="nofollow noopener">GitHub</a>, <a href="https://github.com/simular-ai/Agent-S/blob/main/gui_agents/s3/README.md?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="nofollow noopener">Agent S3 README</a>, <a href="https://www.simular.ai/pricing?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="nofollow noopener">pricing</a></li>
+<li>viaSocket: <a href="https://viasocket.com?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="noopener">homepage</a>, <a href="https://viasocket.com/features?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="noopener">features</a>, <a href="https://viasocket.com/features/browser-actions?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="noopener">browser actions</a>, <a href="https://viasocket.com/pricing?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=sources" rel="noopener">pricing</a></li>
+</ul>
+
+<h2>More comparisons</h2>
+<div class="more">
+<a href="https://viasocket.com/discovery/compare/browser-use-vs-stagehand-vs-skyvern?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=more">Browser Use vs Stagehand vs Skyvern<small>Compare</small></a>
+<a href="https://viasocket.com/discovery/compare/agweb-vs-agent-browser-vs-playwright?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=more">agweb vs agent-browser vs Playwright<small>Compare</small></a>
+<a href="https://viasocket.com/discovery/compare/e2b-vs-daytona-vs-modal?utm_source=viasocket&amp;utm_medium=discovery&amp;utm_campaign=discovery-compare&amp;utm_content=more">E2B vs Daytona vs Modal<small>Compare</small></a>
+</div>

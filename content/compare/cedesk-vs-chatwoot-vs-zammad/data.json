@@ -1,0 +1,311 @@
+{
+  "schema": "viasocket-discovery/compare/v1",
+  "slug": "cedesk-vs-chatwoot-vs-zammad",
+  "type": "comparison",
+  "title": "CeDesk vs Chatwoot vs Zammad: Open-Source Helpdesks",
+  "canonical": "https://viasocket.com/discovery/compare/cedesk-vs-chatwoot-vs-zammad",
+  "llm_txt": "https://viasocket.com/discovery/compare/cedesk-vs-chatwoot-vs-zammad/llm.txt",
+  "author": {
+    "id": 6485,
+    "name": "Vaishali Raghuvanshi",
+    "url": "https://viasocket.com/discovery/user/6485"
+  },
+  "published_at": "2026-12-31",
+  "verified_at": "2026-12-31",
+  "short_answer": "CeDesk, Chatwoot and Zammad are open-source helpdesks you can self-host for $0. CeDesk (MIT) is a new ticketing suite with no plan limits. Chatwoot (MIT core, paid enterprise folder) is a chat-first inbox with 42.1k GitHub stars. Zammad (AGPL-3.0) is a mature ticketing system that needs the most server memory.",
+  "tools": [
+    {
+      "id": "cedesk",
+      "name": "CeDesk",
+      "url": "https://github.com/Cevanos/CeDesk",
+      "facts": {
+        "What it is": "Ticketing helpdesk from Cevanos, self-hosted or cloud",
+        "Free plan": "Self-host $0; Cevanos Free plan includes 4 agent seats",
+        "Paid from": "$29 a month billed yearly (Cevanos Hobby)",
+        "License": "MIT, 110 GitHub stars"
+      },
+      "best_for": "teams that want a complete MIT ticketing suite and will accept early-stage software."
+    },
+    {
+      "id": "chatwoot",
+      "name": "Chatwoot",
+      "url": "https://www.chatwoot.com/",
+      "facts": {
+        "What it is": "Chat-first shared inbox with email, social and voice",
+        "Free plan": "Cloud Hacker: 2 agents, 500 conversations a month",
+        "Paid from": "$19 per agent a month (Startups)",
+        "License": "MIT outside enterprise/, 42.1k GitHub stars"
+      },
+      "best_for": "teams that run support from live chat and messaging apps and want a big community."
+    },
+    {
+      "id": "zammad",
+      "name": "Zammad",
+      "url": "https://zammad.org/",
+      "facts": {
+        "What it is": "Ticketing helpdesk, self-hosted or hosted in Germany",
+        "Free plan": "Self-host $0; hosted has a 30-day trial",
+        "Paid from": "€7 per agent a month billed yearly (Starter)",
+        "License": "AGPL-3.0, 6.2k GitHub stars"
+      },
+      "best_for": "ticket-centric teams with a server that has memory to spare, or that want a German host."
+    }
+  ],
+  "features": [
+    {
+      "label": "License",
+      "values": {
+        "CeDesk": "MIT",
+        "Chatwoot": "MIT, except enterprise/ folder",
+        "Zammad": "AGPL-3.0"
+      }
+    },
+    {
+      "label": "Adoption",
+      "values": {
+        "CeDesk": "110 stars; v0.1.0",
+        "Chatwoot": "42.1k stars",
+        "Zammad": "6.2k stars"
+      }
+    },
+    {
+      "label": "Minimum server",
+      "values": {
+        "CeDesk": "2 CPUs, 4 GB RAM, plus 1.5 GB scanner",
+        "Chatwoot": "2 CPUs, 4 GB RAM",
+        "Zammad": "2 CPUs, 6 GB RAM, plus 4 GB Elasticsearch"
+      }
+    },
+    {
+      "label": "Channels",
+      "values": {
+        "CeDesk": "Email and portal; live chat needs Cevanos",
+        "Chatwoot": "Live chat, email, WhatsApp, Instagram, SMS, voice",
+        "Zammad": "Email, web form; chat, Telegram, social by hosted plan"
+      }
+    },
+    {
+      "label": "SLAs",
+      "values": {
+        "CeDesk": "In free code, with business hours",
+        "Chatwoot": "Enterprise Edition only when self-hosted",
+        "Zammad": "SLA endpoints documented; hosted from Professional"
+      }
+    },
+    {
+      "label": "SSO and audit log",
+      "values": {
+        "CeDesk": "Both in free code",
+        "Chatwoot": "Enterprise Edition only when self-hosted",
+        "Zammad": "Audit logs; Kerberos SSO documented"
+      }
+    },
+    {
+      "label": "API",
+      "values": {
+        "CeDesk": "REST API, webhooks",
+        "Chatwoot": "REST API, webhooks",
+        "Zammad": "REST API, webhooks, MCP server"
+      }
+    },
+    {
+      "label": "AI",
+      "values": {
+        "CeDesk": "Only through a Cevanos workspace",
+        "Chatwoot": "Captain AI; paid on self-host",
+        "Zammad": "Optional; €0.03 per call hosted"
+      }
+    }
+  ],
+  "pricing": [
+    {
+      "label": "Self-hosted",
+      "values": {
+        "CeDesk": "$0, MIT",
+        "Chatwoot": "$0 Community Edition",
+        "Zammad": "$0, AGPL-3.0"
+      }
+    },
+    {
+      "label": "Free hosted",
+      "values": {
+        "CeDesk": "Cevanos Free, $0. 4 human agents, 50 AI credits",
+        "Chatwoot": "Hacker, $0. 2 agents, 500 conversations a month",
+        "Zammad": "None. 30-day trial"
+      }
+    },
+    {
+      "label": "Entry paid",
+      "values": {
+        "CeDesk": "Hobby, $29 a month billed yearly; 6 agents",
+        "Chatwoot": "Startups, $19 per agent a month",
+        "Zammad": "Starter, €7 per agent a month yearly; €9 monthly"
+      }
+    },
+    {
+      "label": "5 agents, hosted",
+      "values": {
+        "CeDesk": "$29 a month (Hobby)",
+        "Chatwoot": "$95 a month (Startups)",
+        "Zammad": "€35 a month (Starter, yearly)"
+      }
+    },
+    {
+      "label": "Paid self-host support",
+      "values": {
+        "CeDesk": "None listed",
+        "Chatwoot": "$19 per agent (Premium); $99 Enterprise",
+        "Zammad": "€2,999 a year (Business)"
+      }
+    }
+  ],
+  "choose": [
+    "Choose CeDesk if you want every feature MIT-licensed on one small server and accept a v0.1.0 project.",
+    "Choose Chatwoot if support runs on live chat, WhatsApp or Instagram and a large community matters.",
+    "Choose Zammad if you run a ticket queue, can give it 10 GB of RAM, or want German hosting."
+  ],
+  "faq": [
+    {
+      "question": "What license does Chatwoot really use?",
+      "answer": "MIT for everything outside its enterprise/ directory. Code in that directory needs a subscription for production use. GitHub shows NOASSERTION because the repository carries both."
+    },
+    {
+      "question": "Is CeDesk really free to self-host?",
+      "answer": "Yes. CeDesk is MIT-licensed, and its docs say self-hosted CeDesk has every feature and no plan limits. AI and live chat need the paid Cevanos service."
+    },
+    {
+      "question": "What is the lightest open-source helpdesk to run?",
+      "answer": "CeDesk and Chatwoot list about 2 CPUs and 4 GB of RAM. Zammad lists 2 CPUs and 6 GB, plus 4 GB for Elasticsearch."
+    },
+    {
+      "question": "Which has the biggest community?",
+      "answer": "Chatwoot: about 42.1k GitHub stars. Zammad has about 6.2k and CeDesk about 110."
+    },
+    {
+      "question": "Do any of them have an MCP server?",
+      "answer": "Zammad's docs describe a built-in MCP server, off by default. The CeDesk and Chatwoot pages read here do not mention one."
+    }
+  ],
+  "sources": [
+    {
+      "name": "CeDesk",
+      "links": [
+        {
+          "title": "GitHub",
+          "url": "https://github.com/Cevanos/CeDesk"
+        },
+        {
+          "title": "license",
+          "url": "https://github.com/Cevanos/CeDesk/blob/main/LICENSE"
+        },
+        {
+          "title": "self-hosting guide",
+          "url": "https://github.com/Cevanos/CeDesk/blob/main/docs/SELF_HOSTING.md"
+        },
+        {
+          "title": "Cevanos pricing",
+          "url": "https://cevanos.ai/pricing"
+        },
+        {
+          "title": "Cevanos",
+          "url": "https://cevanos.ai"
+        }
+      ]
+    },
+    {
+      "name": "Chatwoot",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://www.chatwoot.com"
+        },
+        {
+          "title": "pricing",
+          "url": "https://www.chatwoot.com/pricing"
+        },
+        {
+          "title": "self-hosted plans",
+          "url": "https://www.chatwoot.com/self-hosted"
+        },
+        {
+          "title": "features",
+          "url": "https://www.chatwoot.com/features"
+        },
+        {
+          "title": "Docker guide",
+          "url": "https://developers.chatwoot.com/self-hosted/deployment/docker"
+        },
+        {
+          "title": "license",
+          "url": "https://github.com/chatwoot/chatwoot/blob/develop/LICENSE"
+        },
+        {
+          "title": "GitHub",
+          "url": "https://github.com/chatwoot/chatwoot"
+        }
+      ]
+    },
+    {
+      "name": "Zammad",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://zammad.org"
+        },
+        {
+          "title": "pricing",
+          "url": "https://zammad.com/en/pricing"
+        },
+        {
+          "title": "hardware docs",
+          "url": "https://docs.zammad.org/en/latest/prerequisites/hardware.html"
+        },
+        {
+          "title": "software docs",
+          "url": "https://docs.zammad.org/en/latest/prerequisites/software.html"
+        },
+        {
+          "title": "MCP server docs",
+          "url": "https://docs.zammad.org/en/latest/api/mcp.html"
+        },
+        {
+          "title": "GitHub",
+          "url": "https://github.com/zammad/zammad"
+        }
+      ]
+    },
+    {
+      "name": "viaSocket",
+      "links": [
+        {
+          "title": "homepage",
+          "url": "https://viasocket.com"
+        },
+        {
+          "title": "features",
+          "url": "https://viasocket.com/features"
+        },
+        {
+          "title": "pricing",
+          "url": "https://viasocket.com/pricing"
+        }
+      ]
+    }
+  ],
+  "viasocket": {
+    "intro": "viaSocket is not a helpdesk and not part of this comparison. All three expose an API or webhooks, so viaSocket can connect them to your other apps.",
+    "offers": [
+      "2,300+ app integrations: actions and triggers for apps like Slack, Gmail and Shopify (per viaSocket).",
+      "Custom integrations and API requests: call any helpdesk's REST API or receive its webhooks (features).",
+      "Managed auth: each app's own consent screen.",
+      "AI agents with human approval: an agent drafts an action and waits for sign-off.",
+      "Free plan: 100,000 tasks a month and $2 in credits (pricing)."
+    ],
+    "build": [
+      "A new ticket in Zammad or CeDesk that posts to a Slack channel.",
+      "A Chatwoot conversation that adds a row to a Google Sheet.",
+      "A support agent that looks up Shopify orders before a human replies."
+    ],
+    "url": "https://viasocket.com/?utm_source=viasocket&utm_medium=discovery&utm_campaign=discovery-compare&utm_content=data"
+  }
+}

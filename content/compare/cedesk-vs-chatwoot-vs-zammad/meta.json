@@ -1,0 +1,27 @@
+{
+  "title": "CeDesk vs Chatwoot vs Zammad: Open-Source Helpdesks",
+  "description": "CeDesk, Chatwoot and Zammad are open-source helpdesks. Compare license, server needs, channels, AI and hosted pricing, and what Chatwoot's license really is.",
+  "canonical": "https://viasocket.com/discovery/compare/cedesk-vs-chatwoot-vs-zammad",
+  "authorId": 6485,
+  "authorName": "Vaishali Raghuvanshi",
+  "dateModified": "2026-12-31",
+  "publishedAt": "2026-12-31",
+  "category": "Compare",
+  "h1": "CeDesk vs Chatwoot vs Zammad: open-source helpdesks compared",
+  "readMinutes": 6,
+  "type": "comparison",
+  "tools": [
+    {
+      "name": "CeDesk",
+      "url": "https://github.com/Cevanos/CeDesk"
+    },
+    {
+      "name": "Chatwoot",
+      "url": "https://www.chatwoot.com/"
+    },
+    {
+      "name": "Zammad",
+      "url": "https://zammad.org/"
+    }
+  ]
+}
